@@ -1,7 +1,214 @@
 {
-  "generated_at": "2026-11-30T19:01:00.796751+00:00",
-  "count": 119,
+  "generated_at": "2026-12-02T02:09:44.915633+00:00",
+  "count": 136,
   "items": [
+    {
+      "title": "PostHog · hog 1.0.1",
+      "summary": "hog 1.0.1. hog/README.md describes how to install it, and hog/CHANGELOG.md lists the changes.",
+      "url": "https://github.com/PostHog/posthog/releases/tag/hog/v1.0.1",
+      "domain": "github.com",
+      "published_at": "2026-12-01T23:06:38+00:00",
+      "source": "GitHub Releases",
+      "watch": "PostHog",
+      "source_type": "github-release",
+      "lane": "Web Analytics",
+      "query": "PostHog/posthog",
+      "lane_matches": {
+        "Web Analytics": [
+          "posthog"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "PostHog · Hobby Installer (Latest)",
+      "summary": "Latest hobby installer build - same as hobby-20261201-201421 This is currently experimental and may not work as expected. We believe it to be working correctly, but please make sure you backup your data before using it. Download: `curl -L https://github.com/PostHog/posthog/releases/download/hobby-latest/hobby-installer -o hobby-installer && chmod +x hobby-installer`",
+      "url": "https://github.com/PostHog/posthog/releases/tag/hobby-latest",
+      "domain": "github.com",
+      "published_at": "2026-12-01T20:14:31+00:00",
+      "source": "GitHub Releases",
+      "watch": "PostHog",
+      "source_type": "github-release",
+      "lane": "Web Analytics",
+      "query": "PostHog/posthog",
+      "lane_matches": {
+        "Web Analytics": [
+          "posthog"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "PostHog · phrocs-latest",
+      "summary": "Built from commit 66f6090e5a00ea892f0a01372835a37e6bad7e14",
+      "url": "https://github.com/PostHog/posthog/releases/tag/phrocs-latest",
+      "domain": "github.com",
+      "published_at": "2026-12-01T18:00:10+00:00",
+      "source": "GitHub Releases",
+      "watch": "PostHog",
+      "source_type": "github-release",
+      "lane": "Web Analytics",
+      "query": "PostHog/posthog",
+      "lane_matches": {
+        "Web Analytics": [
+          "posthog"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "How to be heard within the AI search conversation | Google Search Central Blog - Google for Developers",
+      "summary": "How to be heard within the AI search conversation | Google Search Central Blog Google for Developers",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNktaUjhRX010TnlBa3J4YVVTaU9sWXp1akhfU0poVXVqR2s3d1pUdlFvTDl0RmFMemNXcVRuY3FubGtudy1rbHBndlJvYXlhZmxNcmVoQ2RZX1hjUjRTZ0MwajNVeU91emxBeTZKZTY2YTZyUTRjZEZJWmp5a3M5VVF3?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-01T13:57:26+00:00",
+      "source": "Google for Developers",
+      "watch": "Google Search Central",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Google Search Central · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "ai search"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Deeper insights into your Search generative AI and property group performance in Search Console - Google for Developers",
+      "summary": "Deeper insights into your Search generative AI and property group performance in Search Console Google for Developers",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1JDZk12OTdvVTNmV2poMGlyemVPR01OZnVZVzJ0Z3hlSHlmU1ZYTHJWamtONEJ6cGJNdVFNMVlhSW05VDNqSlRpS194bTc0OHRLYXR2R2hNSDJlZ0J5LUg3bFFuS0FHWGk4UmFUODI1a1dkZFRDVDhhQVlkc2hjazVheEUxUQ?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-01T13:34:31+00:00",
+      "source": "Google for Developers",
+      "watch": "Google Search Central",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Google Search Central · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "search console"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Matomo · 6.1.0-b2.20261130180406",
+      "summary": "## Matomo 6.1.0-b2.20261130180406 (Pre-release) We recommend to read [this FAQ](https://matomo.org/faq/how-to-update/faq_159/) before using a pre-release in a production environment. Please use the attached archives for installing or updating Matomo. The source code download is only meant for developers and will require extra work to install it. - Latest stable production release can be found at https://matomo.org/download/ ([learn more](https://matomo.org/docs/installation/)) (recommended) - Beta and Release Candidate releases can be found at https://builds.matomo.org/ ([learn more](https://matomo.org/faq/how-to-update/faq_159/))",
+      "url": "https://github.com/matomo-org/matomo/releases/tag/6.1.0-b2.20261130180406",
+      "domain": "github.com",
+      "published_at": "2026-11-30T18:23:54+00:00",
+      "source": "GitHub Releases",
+      "watch": "Matomo",
+      "source_type": "github-release",
+      "lane": "Web Analytics",
+      "query": "matomo-org/matomo",
+      "lane_matches": {
+        "Web Analytics": [
+          "matomo"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition) - Smashing Magazine",
+      "summary": "A Little Magic In December’s Hustle (2026 Wallpapers Edition) Smashing Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa1RFaXhtX1JzYmJMSm9pQ19ULUswTUtXQjdqTmhnWGQ1bExUeWpEaFdGRXlQX0xTaXBXelpGOWxLc0hMcUh6SjU5c1VhaVpSWkJjVmRtdmlfbEhaQURIWkZoYWtKNEtaUlU3Z3lSWUNjU2RCU3R5RTlrUXhDckhRV2tPcjNMaXhfOXlv?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-30T16:55:23+00:00",
+      "source": "Smashing Magazine",
+      "watch": "Smashing Magazine",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "Smashing Magazine · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 2
+    },
+    {
+      "title": "Matomo · 6.1.0-b2.20261127180340",
+      "summary": "## Matomo 6.1.0-b2.20261127180340 (Pre-release) We recommend to read [this FAQ](https://matomo.org/faq/how-to-update/faq_159/) before using a pre-release in a production environment. Please use the attached archives for installing or updating Matomo. The source code download is only meant for developers and will require extra work to install it. - Latest stable production release can be found at https://matomo.org/download/ ([learn more](https://matomo.org/docs/installation/)) (recommended) - Beta and Release Candidate releases can be found at https://builds.matomo.org/ ([learn more](https://matomo.org/faq/how-to-update/faq_159/))",
+      "url": "https://github.com/matomo-org/matomo/releases/tag/6.1.0-b2.20261127180340",
+      "domain": "github.com",
+      "published_at": "2026-11-27T18:35:58+00:00",
+      "source": "GitHub Releases",
+      "watch": "Matomo",
+      "source_type": "github-release",
+      "lane": "Web Analytics",
+      "query": "matomo-org/matomo",
+      "lane_matches": {
+        "Web Analytics": [
+          "matomo"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Usability Testing 101 - Nielsen Norman Group",
+      "summary": "Usability Testing 101 Nielsen Norman Group",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yZ1F1NnJzYlliYUlHdV8xMHlrYTJuY2xqN1NmWnMxeE9vUGZwLWtwWk5LX0NYR2N3SXFvQnhyYjk3QWhGMDZBYnlyaUh6WXdoNFpDdkdFSms0dGdOLXg3dnJoY05Idw?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-27T08:00:00+00:00",
+      "source": "Nielsen Norman Group",
+      "watch": "Nielsen Norman Group",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "Nielsen Norman Group · source surveillée",
+      "lane_matches": {
+        "UX / UI": [
+          "usability",
+          "usability testing"
+        ]
+      },
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Matomo · 6.1.0-b2.20261126180357",
+      "summary": "## Matomo 6.1.0-b2.20261126180357 (Pre-release) We recommend to read [this FAQ](https://matomo.org/faq/how-to-update/faq_159/) before using a pre-release in a production environment. Please use the attached archives for installing or updating Matomo. The source code download is only meant for developers and will require extra work to install it. - Latest stable production release can be found at https://matomo.org/download/ ([learn more](https://matomo.org/docs/installation/)) (recommended) - Beta and Release Candidate releases can be found at https://builds.matomo.org/ ([learn more](https://matomo.org/faq/how-to-update/faq_159/))",
+      "url": "https://github.com/matomo-org/matomo/releases/tag/6.1.0-b2.20261126180357",
+      "domain": "github.com",
+      "published_at": "2026-11-26T18:38:10+00:00",
+      "source": "GitHub Releases",
+      "watch": "Matomo",
+      "source_type": "github-release",
+      "lane": "Web Analytics",
+      "query": "matomo-org/matomo",
+      "lane_matches": {
+        "Web Analytics": [
+          "matomo"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
     {
       "title": "How to create an internal search engine: a guide - Perplexity",
       "summary": "How to create an internal search engine: a guide Perplexity",
@@ -20,27 +227,6 @@
       },
       "categories": [
         "Web Analytics"
-      ],
-      "score": 3
-    },
-    {
-      "title": "The Figma Agent Is Now Available in FigJam and Slides - Figma",
-      "summary": "The Figma Agent Is Now Available in FigJam and Slides Figma",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EMjBIbVRaalowcjZBV0huejAxVlZ5dWZZUzBjSzhyelRUSEVSbTJZYWd5MFV5Rk1ZTGF6cnFPU05UQmJLVU80d2NKdmdxTklsS2o3M0RmWEZ6N09PbHZFaVFHbGlSbmQ3alZYdjd3Y1NYV3FybFhKMm15UFU?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-11-23T16:51:22+00:00",
-      "source": "Figma",
-      "watch": "Figma",
-      "source_type": "official-watch",
-      "lane": "UX / UI",
-      "query": "Figma · source surveillée",
-      "lane_matches": {
-        "UX / UI": [
-          "figma"
-        ]
-      },
-      "categories": [
-        "UX / UI"
       ],
       "score": 3
     },
@@ -112,36 +298,45 @@
       "score": 3
     },
     {
-      "title": "Meet AI 2027 Conference (Dec 1) - Smashing Magazine",
-      "summary": "Meet AI 2027 Conference (Dec 1) Smashing Magazine",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZTEYzYVRRZGlYcXRWc2syWjV5VkRwbWFXNDBvSlhJU0o5UVJ0X1JiWjd5Z3VuUFQzTkFERUVENDNfYVRobE9uVmlhT3h3M0lCU3V4c3RCSFR5OWNRbTY1UEFuTG80NWNLWFdWRjBaLXotLTZGZmFCXw?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-11-17T08:00:00+00:00",
-      "source": "Smashing Magazine",
-      "watch": "Smashing Magazine",
-      "source_type": "official-watch",
-      "lane": "UX / UI",
-      "query": "Smashing Magazine · source surveillée",
-      "lane_matches": {},
+      "title": "GrowthBook · v5.2.1",
+      "summary": "## Security Patch Release 5.2.1 is a patch release on top of 5.2.0 with security fixes and bug fixes. We recommend all self-hosted users update. ### Security fixes - **Docker image:** zlib 1.4 for CVE-2026-85091 (#7732) - **Dependencies:** zod 4.6 for GHSA-mrhx-c7xc-m3w5, plus next, mongoose, fast-xml-parser, fflate, glob, ddtrace and others bumped to address known vulnerabilities (#7705, #7580, #7704) - **Input handling:** no more super-linear regex backtracking in trailing slash and semicolon checks (#7636) ### Bug fixes - **Experiments:** unlinked experiments can edit traffic and variations again from Make Changes; fixes for funnel in-progress detection, CUPED with low pre-exposure variance, bandit results, and incremental refresh on proportion metrics (#7677, #7670, #7639, #7701, #7610, #7537) - **Performance:** faster `GET /api/v1/experiments` paging; improved idle worker recycling (#7467, #7562) - **UI:** various fixes to results views, popovers, settings and layout (#7574, #7611",
+      "url": "https://github.com/growthbook/growthbook/releases/tag/v5.2.1",
+      "domain": "github.com",
+      "published_at": "2026-11-16T20:32:02+00:00",
+      "source": "GitHub Releases",
+      "watch": "GrowthBook",
+      "source_type": "github-release",
+      "lane": "Convergence",
+      "query": "growthbook/growthbook",
+      "lane_matches": {
+        "Web Analytics": [
+          "tracking",
+          "funnel"
+        ],
+        "Convergence": [
+          "growthbook"
+        ]
+      },
       "categories": [
-        "UX / UI"
+        "Convergence",
+        "Web Analytics"
       ],
-      "score": 2
+      "score": 4
     },
     {
-      "title": "Figma Blog | Shortcut - Figma",
-      "summary": "Figma Blog | Shortcut Figma",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9oQkl5a2JoS1hCVzRKeWpaSVg3SVlSYUZ4SVYzWFd5Tl8tdmE1MmFiOTlaVVE1QlQ1SjFHTHoyZ0w?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-11-12T08:00:00+00:00",
-      "source": "Figma",
-      "watch": "Figma",
-      "source_type": "official-watch",
+      "title": "axe-core · Release 4.14.1",
+      "summary": "This patch release contains only bug fixes. Most of them remove false positives, so issue counts will mostly go down: empty-table-header, link-in-text-block, target-size and aria-valid-attr-value (fewer \"needs review\" results for aria-controls). Two changes can add new issues: - meta-viewport-scale now reports invalid `user-scalable` and `maximum-scale` values. - Elements with `position: absolute` and `fixed` are now placed correctly when axe works out what is on top of what. This can change color-contrast and target-size results in either direction. heading-order now lists the previous heading as a related node; issue counts don't change. If you use `axe.runVirtualRule`, the `after` steps of checks now run, so those results now match `axe.run`. ### Bug Fixes - **aria-valid-attr-value:** don't review aria-controls when the popup exists ([#5408](https://github.com/dequelabs/axe-core/issues/5408)) ([cfd2ea6](https://github.com/dequelabs/axe-core/commit/cfd2ea6004e681a97eaca8bedd3add1c721",
+      "url": "https://github.com/dequelabs/axe-core/releases/tag/v4.14.1",
+      "domain": "github.com",
+      "published_at": "2026-11-16T11:52:32+00:00",
+      "source": "GitHub Releases",
+      "watch": "axe-core",
+      "source_type": "github-release",
       "lane": "UX / UI",
-      "query": "Figma · source surveillée",
+      "query": "dequelabs/axe-core",
       "lane_matches": {
         "UX / UI": [
-          "figma"
+          "axe-core"
         ]
       },
       "categories": [
@@ -150,21 +345,25 @@
       "score": 3
     },
     {
-      "title": "Introducing Businesses in ChatGPT - OpenAI",
-      "summary": "Introducing Businesses in ChatGPT OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QWl94aW1pbWMtLVFmMnN6d3NRdk5zOGFhNUNYVUJ4dkZtaG14dnpwQ1F3blgzN2hvTm5DeHV4cXV3dVdfS3JxbDVVb21MMG9sWG0tS2NYNUJTREIyYTVGNmFFdTZEdzQ?oc=5",
+      "title": "Usability 101: Introduction to Usability - Nielsen Norman Group",
+      "summary": "Usability 101: Introduction to Usability Nielsen Norman Group",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4OEtROUNTVTQwaDVNX0RpS2ZCMzJsSTV5Mk1ZOFhUbWZPdkFISkQ5c3ZpNGdsdmNUVjdjNTJwUkI0aDE3dURsaEFYMjFpZWxOc2Vnal9XYm95SGdQcXFlZWVWamRjS0lmZWh2bWFoYjNGQ0xHa19mUDZudDZjdw?oc=5",
       "domain": "news.google.com",
-      "published_at": "2026-11-10T08:00:00+00:00",
-      "source": "OpenAI",
-      "watch": "OpenAI Search",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "source": "Nielsen Norman Group",
+      "watch": "Nielsen Norman Group",
       "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "OpenAI Search · source surveillée",
-      "lane_matches": {},
+      "lane": "UX / UI",
+      "query": "Nielsen Norman Group · source surveillée",
+      "lane_matches": {
+        "UX / UI": [
+          "usability"
+        ]
+      },
       "categories": [
-        "Web Analytics"
+        "UX / UI"
       ],
-      "score": 2
+      "score": 3
     },
     {
       "title": "The 25 Best AEO/GEO Experts to Follow in 2026 - Ahrefs",
@@ -188,6 +387,31 @@
       "score": 3
     },
     {
+      "title": "GrowthBook · v5.2.0",
+      "summary": "## Highlights **Interleaving Experiments (beta)** - We are the first platform to offer interleaving experiments, which let you test ranking algorithms 50-100x faster than traditional A/B tests. This is a great tool for testing search results, carousels, and news feeds in a wide variety of products and is a critical tool at companies like Netflix, DoorDash, and Airbnb. **Agent API Keys** - New controls to let agents act on your behalf with proper attribution and safety guardrails. Easily restrict which actions agents can do autonomously and use our brand new “Human in the Loop” mode that let agents propose risky changes (like publishing to production) that a human must review and approve in the UI before it is applied. This is available for both our MCP OAuth server and personal access tokens. **Remote Saved Groups** - You can now upload CSVs with millions of ids and use them for feature and experiment targeting without increasing the size of the payload that clients have to download. W",
+      "url": "https://github.com/growthbook/growthbook/releases/tag/v5.2.0",
+      "domain": "github.com",
+      "published_at": "2026-11-03T04:00:13+00:00",
+      "source": "GitHub Releases",
+      "watch": "GrowthBook",
+      "source_type": "github-release",
+      "lane": "Convergence",
+      "query": "growthbook/growthbook",
+      "lane_matches": {
+        "Web Analytics": [
+          "attribution"
+        ],
+        "Convergence": [
+          "growthbook"
+        ]
+      },
+      "categories": [
+        "Convergence",
+        "Web Analytics"
+      ],
+      "score": 4
+    },
+    {
       "title": "Cart Abandonment Rate: 50 Statistics & Why People Abandon (2026) - Baymard",
       "summary": "Cart Abandonment Rate: 50 Statistics & Why People Abandon (2026) Baymard",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tTGJ1amxEZmVzeHdqcU02M0ZfRzRTbnFlMHJzdFV3SlA5My1tSDVfaVg1aEd3VWVRZ2pNX3o2YXRyZE1sT0N5enNyY1hJN0FaNU51a1BsU2ZEZw?oc=5",
@@ -203,6 +427,27 @@
         "UX / UI"
       ],
       "score": 2
+    },
+    {
+      "title": "Lighthouse · v13.6.0",
+      "summary": "# 13.6.0 (2026-10-27) [Full Changelog](https://github.com/GoogleChrome/lighthouse/compare/v13.5.0...v13.6.0) We expect this release to ship in the DevTools of [Chrome 159](https://chromiumdash.appspot.com/schedule), and to PageSpeed Insights within a week. ## New contributors Thanks to our new contributors 👽🐷🐰🐯🐻! - Nikolay Vitkov @Lightning00Blade - MohammadHossein Jahanbakhsh @MHJahanbakhsh - Rafe Blandford @rafeblandford - Roman @gameroman - Ivan Akulov @iamakulov - Francesco Marinoni Moretto @frmoretto ## Notable Changes * **CLI bulk URL auditing**: The CLI now supports auditing multiple URLs sequentially in a single command—either by passing multiple URL arguments or via `--url-file` (with `--fail-fast` to abort on the first failure) ([#17404](https://github.com/GoogleChrome/lighthouse/pull/17404)). Default report filenames now include the URL pathname (` - _ `) to avoid collisions across pages on the same host ([#17405](https://github.com/GoogleChrome/lighthouse/pull/17405), [#174",
+      "url": "https://github.com/GoogleChrome/lighthouse/releases/tag/v13.6.0",
+      "domain": "github.com",
+      "published_at": "2026-10-27T21:32:12+00:00",
+      "source": "GitHub Releases",
+      "watch": "Lighthouse",
+      "source_type": "github-release",
+      "lane": "UX / UI",
+      "query": "GoogleChrome/lighthouse",
+      "lane_matches": {
+        "UX / UI": [
+          "lighthouse"
+        ]
+      },
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 3
     },
     {
       "title": "Do you really know what your website is sharing? The hidden risks of third-party tracking - Matomo",
@@ -223,6 +468,27 @@
       },
       "categories": [
         "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Digital Accessibility Foundations - Free Online Course | Web Accessibility Initiative (WAI) - W3C",
+      "summary": "Digital Accessibility Foundations - Free Online Course | Web Accessibility Initiative (WAI) W3C",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEdXlwc2U2eWtaN2REUjE2djdKcExlVmxzUm1NV0Nmd1FpelZ6OG5jLTBldDdNaFBNM29YdVJCYTZPWVZ4X3RRZ3Y5TURrOTJGUV9uZlZhOVVYTjlCV0xV?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-22T07:00:00+00:00",
+      "source": "W3C",
+      "watch": "W3C WAI",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "W3C WAI · source surveillée",
+      "lane_matches": {
+        "UX / UI": [
+          "accessibility"
+        ]
+      },
+      "categories": [
+        "UX / UI"
       ],
       "score": 3
     },
@@ -266,6 +532,27 @@
       "categories": [
         "Convergence",
         "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Lighthouse · Lantern Test Data",
+      "summary": "Golden trace datasets used by `yarn test-lantern` in CI.",
+      "url": "https://github.com/GoogleChrome/lighthouse/releases/tag/lantern-test-data",
+      "domain": "github.com",
+      "published_at": "2026-10-09T22:45:13+00:00",
+      "source": "GitHub Releases",
+      "watch": "Lighthouse",
+      "source_type": "github-release",
+      "lane": "UX / UI",
+      "query": "GoogleChrome/lighthouse",
+      "lane_matches": {
+        "UX / UI": [
+          "lighthouse"
+        ]
+      },
+      "categories": [
+        "UX / UI"
       ],
       "score": 3
     },
@@ -331,6 +618,27 @@
       "score": 2
     },
     {
+      "title": "axe-core · Release 4.14.0",
+      "summary": "This release enables a new rule, and introduces new violations in some existing rules. These can cause the issue totals to go up from a previous version. Similarly we've included various bug fixes to false positives which may see the issue count go down as well. This release focused on various performance improvements which should speed runs up 20% - 40% on most pages. On especially large pages we've measured a 15x performance improvement. ### Features - add EN 301 549 v4 tags to target-size ([#5361](https://github.com/dequelabs/axe-core/issues/5361)) ([8200d2b](https://github.com/dequelabs/axe-core/commit/8200d2b81f3fd41f6287423c326fb663afa85fb3)), closes [#5311](https://github.com/dequelabs/axe-core/issues/5311) - **i18n:** add Azerbaijani locale ([#5385](https://github.com/dequelabs/axe-core/issues/5385)) ([02e5fd4](https://github.com/dequelabs/axe-core/commit/02e5fd446a2b53196dff25026bff6a9be47fdc22)) - **label-content-name-mismatch:** Enable rule by default ([#5421](https://github",
+      "url": "https://github.com/dequelabs/axe-core/releases/tag/v4.14.0",
+      "domain": "github.com",
+      "published_at": "2026-10-05T17:40:39+00:00",
+      "source": "GitHub Releases",
+      "watch": "axe-core",
+      "source_type": "github-release",
+      "lane": "UX / UI",
+      "query": "dequelabs/axe-core",
+      "lane_matches": {
+        "UX / UI": [
+          "axe-core"
+        ]
+      },
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 3
+    },
+    {
       "title": "Optimizely Agent Platform - October 2026 State of Play - Optimizely World",
       "summary": "Optimizely Agent Platform - October 2026 State of Play Optimizely World",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRzVKUjhlaUthc3F3MkNVZzVyOGQ2eXdoWVg2ekpYTnpkWFhrb1o1b3N0cGRLcHNEV3FVWTlJQk5wbHV1aG9fOTYxcGRIS3g4dk1oMjBXTWxEWXlyUndEZ3BqeGZpYm9QdGIyb3RfYjQyMW9BY21sQ1dBVG5lRzIwTHZkSURGZWI4M21LNnJ0OUJXVkZCU3RRUk54c0hFa2VGUmVDZUJ1b3B5V0F6VTNPRWM3OWtQZw?oc=5",
@@ -352,12 +660,60 @@
       "score": 3
     },
     {
-      "title": "Axe-con 2027 registration is now open! - Deque",
-      "summary": "Axe-con 2027 registration is now open! Deque",
+      "title": "GrowthBook · v5.1.0",
+      "summary": "GrowthBook 5.1 includes over 400 commits touching almost every part of the product. Below are some of the highlights. ## Highlights **Contextual Bandits (beta)** - One size doesn’t fit all. Contextual Bandits let you run personalization experiments to find the best performing variant for each group of users. The bandit continuously learns and updates weights as it runs and helps you pick out the signal from the noise. **Saved Learnings** - Document deeper learnings about your users that you’ve discovered through experimentation. Let our agent automatically scan your past tests to get you started or use our new API endpoints and agent skills to build your own workflows around this invaluable data. **Funnel Metrics** - Easily measure funnel completion in your experiments and see where users are dropping off. Perfect for testing marketing funnels, onboarding flows, and anything else where users progress through a series of steps. **Hosted MCP + OAuth** - Users on GrowthBook Cloud can now ",
+      "url": "https://github.com/growthbook/growthbook/releases/tag/v5.1.0",
+      "domain": "github.com",
+      "published_at": "2026-09-22T03:07:54+00:00",
+      "source": "GitHub Releases",
+      "watch": "GrowthBook",
+      "source_type": "github-release",
+      "lane": "Convergence",
+      "query": "growthbook/growthbook",
+      "lane_matches": {
+        "Web Analytics": [
+          "funnel"
+        ],
+        "Convergence": [
+          "experimentation",
+          "growthbook",
+          "personalization"
+        ]
+      },
+      "categories": [
+        "Convergence",
+        "Web Analytics"
+      ],
+      "score": 5
+    },
+    {
+      "title": "Lighthouse · v13.5.0",
+      "summary": "[Full Changelog](https://github.com/GoogleChrome/lighthouse/compare/v13.4.1...v13.5.0) We expect this release to ship in the DevTools of [Chrome 156](https://chromiumdash.appspot.com/schedule), and to PageSpeed Insights within 2 weeks. ## New contributors Thanks to our new contributors 👽🐷🐰🐯🐻! * NickNojiri @NickNojiri * Alina Varkki @AlinaVarkki ## New Audits * ard-schema: add Agent Resource Discovery audit ([#17168](https://github.com/GoogleChrome/lighthouse/pull/17168)) ## Core * centralize and enforce plugin category validation ([#17243](https://github.com/GoogleChrome/lighthouse/pull/17243)) * add plugin version to LHR credits ([#17232](https://github.com/GoogleChrome/lighthouse/pull/17232)) * config: group llms.txt and ARD audits under agent discovery ([#17210](https://github.com/GoogleChrome/lighthouse/pull/17210)) * deprecations: handle new column offset ([#17234](https://github.com/GoogleChrome/lighthouse/pull/17234)) * fetcher: add response header capture support ([#17167](http",
+      "url": "https://github.com/GoogleChrome/lighthouse/releases/tag/v13.5.0",
+      "domain": "github.com",
+      "published_at": "2026-09-18T16:18:20+00:00",
+      "source": "GitHub Releases",
+      "watch": "Lighthouse",
+      "source_type": "github-release",
+      "lane": "UX / UI",
+      "query": "GoogleChrome/lighthouse",
+      "lane_matches": {
+        "UX / UI": [
+          "lighthouse"
+        ]
+      },
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Axe-con 2027 registration is now open! - Deque Systems",
+      "summary": "Axe-con 2027 registration is now open! Deque Systems",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GZU1SZWVkUlVYM3RaSGp1c3ZmXzcwTkpGUHEtakctTjhhdzJ4djBCejJSaUx0RmFwMXAwLWdsT05HSEdYbGg3RGE1T0VvNUdVLU9OWngtRkU2Z1ZKcVBuNk1TdG01VjYzY05jTE55Vks1bTA?oc=5",
       "domain": "news.google.com",
       "published_at": "2026-09-17T07:00:00+00:00",
-      "source": "Deque",
+      "source": "Deque Systems",
       "watch": "Deque",
       "source_type": "official-watch",
       "lane": "UX / UI",
@@ -432,6 +788,28 @@
       "score": 3
     },
     {
+      "title": "axe-core · Release 4.13.0",
+      "summary": "In summary, this release adds: 1. Support Element Internals: A modern way for building accessible component libraries Axe-core is the first accessibility tool to support this major new web feature! Thanks to RedHat and Adobe for working with us to figure out the right way forward. 2. A new Swedish translation, thanks to our a community contribution 3. A new Finish contribution (not open source), thanks to our Scandinavian partner 4. 10 False positives closed, including all the critical ones! 5. And 13 updates to get Axe-core consistent with the latest web standards This release is one of the bigger changes we've done in a few years, so likely issue numbers are going to change in adopting this version. ### Features - **aria-actions:** add aria-actions to allowed ARIA attributes ([#5200](https://github.com/dequelabs/axe-core/issues/5200)) ([029655d](https://github.com/dequelabs/axe-core/commit/029655dcd41b5405b7ba138d29cec28392977184)), closes [#4584](https://github.com/dequelabs/axe-cor",
+      "url": "https://github.com/dequelabs/axe-core/releases/tag/v4.13.0",
+      "domain": "github.com",
+      "published_at": "2026-08-05T16:52:19+00:00",
+      "source": "GitHub Releases",
+      "watch": "axe-core",
+      "source_type": "github-release",
+      "lane": "UX / UI",
+      "query": "dequelabs/axe-core",
+      "lane_matches": {
+        "UX / UI": [
+          "accessibility",
+          "axe-core"
+        ]
+      },
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 3
+    },
+    {
       "title": "Product Analytics: GA with GrowthBook 5.0 | GrowthBook Blog - GrowthBook",
       "summary": "Product Analytics: GA with GrowthBook 5.0 | GrowthBook Blog GrowthBook",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMXc5enNTM2hzOUY0UFpzWTc2R1pSWExkZXE3bW9NdUxkcDVOMFEzZnNuV19IcWJiTDdJOFkwczdEelNNbFhkVmE3QjFfRkZkQ0NFUnF1UGxFMF90Wl93ZzRKb2tuc3dIUXVZOTMwc3F4TmU3MDVWVE0wVGdjN1RsZDZ2SjBhYmx4SDFfeGFrTUpqRVct?oc=5",
@@ -495,6 +873,48 @@
       },
       "categories": [
         "Convergence"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Contentsquare Partners With Dust To Power AI Agents With Customer Experience & Digital Performance Data - Contentsquare",
+      "summary": "Contentsquare Partners With Dust To Power AI Agents With Customer Experience & Digital Performance Data Contentsquare",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vVE1pcV9qRm5IMEdOMERzNVBhaEhvMWFrOHZILWt5UnhWSU9NbHh4VnZJMnBNZFRaR2NlLUNrX0FuZFBxX01NX1ptd2l0b2xwTUpGbFdnTnkwUXlUb2hKVzJOLUNqT0ZoMWZXQi16VTFRalZYSTRqQXFDd2k?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-06-24T07:00:00+00:00",
+      "source": "Contentsquare",
+      "watch": "Contentsquare",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Contentsquare · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "contentsquare"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Figma's 2026 AI report: Can AI help us collaborate better? - Figma",
+      "summary": "Figma's 2026 AI report: Can AI help us collaborate better? Figma",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RWDlFTDh6VUxIVFF5Q2FrUDB4MmFWWGxoSVRIMEQ1Z29wYkpHSjVYRUJ4cHRlN1FCMmR3bC1mcFVoSGZINUdsLVRXWngzeVNOTUtmSw?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-06-24T07:00:00+00:00",
+      "source": "Figma",
+      "watch": "Figma",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "Figma · source surveillée",
+      "lane_matches": {
+        "UX / UI": [
+          "figma"
+        ]
+      },
+      "categories": [
+        "UX / UI"
       ],
       "score": 3
     },
@@ -673,6 +1093,27 @@
       "score": 3
     },
     {
+      "title": "The Figma design agent is here - Figma",
+      "summary": "The Figma design agent is here Figma",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NWF9WQ1V2RG44VEZId0lFVFlCSTlJdlRRXzVsUTNUajJCSjk3UjdBSXNSc0tYOW5BMktKVmxFbEttZF9rU0w0WXhWazU4NF82LWlUQlJLR2h6c1ZmUlVzUw?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-05-20T07:00:00+00:00",
+      "source": "Figma",
+      "watch": "Figma",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "Figma · source surveillée",
+      "lane_matches": {
+        "UX / UI": [
+          "figma"
+        ]
+      },
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 3
+    },
+    {
       "title": "Expanding Prompt-based Experimentation with PBX Ideate - Kameleoon",
       "summary": "Expanding Prompt-based Experimentation with PBX Ideate Kameleoon",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzNRa0RVX3VqSHFNcGpnZEpjVGNPaHN4RVJyRnk1Q1BLb0tLSzhVSHNCZUVHOHYxZjNOTkFtd2c5UTUxbDhBNHNueEE1WEpCVDFYZTJrX3VCUFIzM0ZhQktvYXJyWHVBSVVkNl9zWUZQaW4takZ6Z3pLZ05Hcld2Q2U0T2pZYkRMM1ZVbEZB?oc=5",
@@ -842,12 +1283,12 @@
       "score": 3
     },
     {
-      "title": "Looking beyond Google Analytics? Piano makes the 2026 shortlist - Piano.io",
-      "summary": "Looking beyond Google Analytics? Piano makes the 2026 shortlist Piano.io",
+      "title": "Looking beyond Google Analytics? Piano makes the 2026 shortlist - Piano Software",
+      "summary": "Looking beyond Google Analytics? Piano makes the 2026 shortlist Piano Software",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeUJ2R3haOWhwWXJiLVFwb1ZqNXZkalVXYlQ4Q2lTbi1rWXhwRG9LbGo5S3AzXzNyMExjbE5wZHM5aVl1NGxRT25WY2JLZlllSjR2VGRLYmFjRGFzdHYyWTlPaWQ5bGg0WVZGQ21GY19NNzZzZ0VjWWtIZFVvSEVLaGw3UmhWaC0xcXBhc0J0V1RhTW1QLUVRSw?oc=5",
       "domain": "news.google.com",
       "published_at": "2026-03-24T07:00:00+00:00",
-      "source": "Piano.io",
+      "source": "Piano Software",
       "watch": "Piano Analytics",
       "source_type": "official-watch",
       "lane": "Web Analytics",
@@ -1100,6 +1541,23 @@
       "score": 3
     },
     {
+      "title": "MCP servers | OpenAI API - OpenAI Developers",
+      "summary": "MCP servers | OpenAI API OpenAI Developers",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XVWJmOF8xUHltOURXS1RLZ1IwS19PaGpBbm4yQk0yak9naElZM2ZCRGZRNzBvLXcyblpmYmJzc1RYelJwSkpNdTl0eEFvOUY5V1lkbWozaVVxUk1JVU5FeDRDTkNacWdvbXlVdHlCR3BIQ2hz?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-02-09T19:14:28+00:00",
+      "source": "OpenAI Developers",
+      "watch": "OpenAI Search",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "OpenAI Search · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 2
+    },
+    {
       "title": "Pricing - OpenAI Developers",
       "summary": "Pricing OpenAI Developers",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Cam4tM0lKT0E1Uk1VLWdMdk9TLUlnSHdRYTZNZTdjRUhhckFZZGQyMWFFVnIxY3l6dTdIWWlpNElYSEtrS3o0ckpveHBxTTQ3LUNBcWM0VVliZw?oc=5",
@@ -1267,6 +1725,28 @@
       "score": 3
     },
     {
+      "title": "How Agent-to-Agent Testing Improves A/B tests and Drives Results at Scale - Contentsquare",
+      "summary": "How Agent-to-Agent Testing Improves A/B tests and Drives Results at Scale Contentsquare",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NclNMbHJmZ25qUW1UUElISXZvZmJfcWJkaUhNUnJGTXBlUXUtUDNKRTVVR2YtcHBNQXExS3NDNjdhQ0hfZ2d4cGp0eFEyQURZRzVDM0s5SzJqY25Wb0ZvVWlOMmw4dWR5?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2025-11-04T08:00:00+00:00",
+      "source": "Contentsquare",
+      "watch": "Contentsquare Experience",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "Contentsquare Experience · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "contentsquare"
+        ]
+      },
+      "categories": [
+        "Convergence",
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
       "title": "From A/B tests to vibes: a brief history of CRO - Kameleoon",
       "summary": "From A/B tests to vibes: a brief history of CRO Kameleoon",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wRWY2S2d3NTlfdXBlTE1tOFdkWmJpbFBoOFJlM2c1N1pJNjFBd2ZLeTFPTUpuMmhkRHFQLTlaOHdCM2xCU21zSVNycW81SkNJWEQ2X19fMkFJNy1abzNNd2JlSQ?oc=5",
@@ -1412,6 +1892,23 @@
       "score": 3
     },
     {
+      "title": "A Research Agenda for Generative AI in UX - Nielsen Norman Group",
+      "summary": "A Research Agenda for Generative AI in UX Nielsen Norman Group",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93UDM1bmtVYlJ6ZDJJZHpsWXFqbEhoMVJ0U0ZSbEp2aklkaDRJMXhEb0l6UnJTS3Q2NmtHV3BPTzhMcU81OWlpZFp4V3duYTV0czIwamZ1cVNnMTBwWF9iY29RZmQ4RGpzcEE?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2025-06-20T07:00:00+00:00",
+      "source": "Nielsen Norman Group",
+      "watch": "Nielsen Norman Group",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "Nielsen Norman Group · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 2
+    },
+    {
       "title": "An Analysis of AI Overview Brand Visibility Factors (75K Brands Studied) - Ahrefs",
       "summary": "An Analysis of AI Overview Brand Visibility Factors (75K Brands Studied) Ahrefs",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MRTk5aWxfNWlBMTZZdWhCTDl3STJTVEszNVVSb0pQODI0czBmYU1lbi1kZW5jQndtWHFhZ1A0eDNhU3kydUdWdVVIS2RVQkNDWDZNQ2pHSjFLWU4zdlZRVTUwYXY?oc=5",
@@ -1514,27 +2011,6 @@
       "score": 3
     },
     {
-      "title": "Accessibility Fundamentals Overview | Web Accessibility Initiative (WAI) - W3C",
-      "summary": "Accessibility Fundamentals Overview | Web Accessibility Initiative (WAI) W3C",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnMmZVblAzOFNaQ0VJUVFHRXgySXNuMW1HbGFUMDBOeWlYT3dKc0d5Z1JHaEVxWG1OMEM0TlQ3WHU2SWZHbFNTM1NUQ2k?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2025-04-03T07:00:00+00:00",
-      "source": "W3C",
-      "watch": "W3C WAI",
-      "source_type": "official-watch",
-      "lane": "UX / UI",
-      "query": "W3C WAI · source surveillée",
-      "lane_matches": {
-        "UX / UI": [
-          "accessibility"
-        ]
-      },
-      "categories": [
-        "UX / UI"
-      ],
-      "score": 3
-    },
-    {
       "title": "Designer and Developer 2025 Trends - Figma",
       "summary": "Designer and Developer 2025 Trends Figma",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FUHduMXdwLTlMbS1EV21ZUjZMTExlMW9LMTNwR054Tncwb25wM3VVODBXYWlSWXlJc2ppNmZydC1MZW9Zc1ZnTlZhSHRrOTBLVVAyTWM2bUpNZEpQMUtYcWcyamlvYjA?oc=5",
@@ -1570,27 +2046,6 @@
         "Web Analytics": [
           "matomo",
           "privacy"
-        ]
-      },
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 3
-    },
-    {
-      "title": "Contentsquare Pricing: Pick Your Plan and Platform - Contentsquare",
-      "summary": "Contentsquare Pricing: Pick Your Plan and Platform Contentsquare",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB4OGZMQmE0WmpHNnZZSUkwdWxTYjVCZ09VUkdZYmFxcHp0T2VTQWlRZW1DMzVaNjlRMURqWlFBOUtDRmMzbnlRaDln?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2024-11-05T17:29:04+00:00",
-      "source": "Contentsquare",
-      "watch": "Contentsquare",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Contentsquare · source surveillée",
-      "lane_matches": {
-        "Web Analytics": [
-          "contentsquare"
         ]
       },
       "categories": [
@@ -1809,6 +2264,27 @@
       "score": 3
     },
     {
+      "title": "AI-Powered Tools for UX Research in 2023 - Nielsen Norman Group",
+      "summary": "AI-Powered Tools for UX Research in 2023 Nielsen Norman Group",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3R0RON0kyakwtbVlnTFZ6TlF5cnhtS283V3ZDR1ZjWlhEN1dIUVk4Yi1oc1pFLTc4UDdVa1dLOVhLY2ViUmpYSTBVOXFueXBRSzFpNk1CYU5Yam5OTEp4R0dyQnpJR2xZNjFnZGNpRQ?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2023-07-02T07:00:00+00:00",
+      "source": "Nielsen Norman Group",
+      "watch": "Nielsen Norman Group",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "Nielsen Norman Group · source surveillée",
+      "lane_matches": {
+        "UX / UI": [
+          "ux research"
+        ]
+      },
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 3
+    },
+    {
       "title": "Beyond Load Rules: Leveraging Consent Integrations for Compliance - Tealium",
       "summary": "Beyond Load Rules: Leveraging Consent Integrations for Compliance Tealium",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVdkcDB4ZjI0TUN4TFZZdnJpZG01WVEtbkxaODk5cUFsOWx1V2hnX3dKQXdCeGc5YjVQcllib1Y1UkItNTBpMFVnZ2VZUHE0WUFKUDlUTjQtTEN1TXFjNU53dWRHX2w3WDlHN1J0UF9ZZ2stTUk1Y2RYQlQtNExZNExsb3J1bUhhTGpFaTJXM3I0SktaVHAtb3hVc1VxcFpNSVVXZ2Y0N0lzNF9acWo3eGgxQWY?oc=5",
@@ -1856,7 +2332,7 @@
       "summary": "Google Search's guidance about AI-generated content | Google Search Central Blog Google for Developers",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObXBEUEluTVp0WTdsRGpNM0VfNWlpRl9KVVdNVlFDY2pCU2thNnN0U0JLclBmSnk5S1pReS1qY3pXTWhhczlNZW5iamlEN1JRY0Jxb0xLQURhRkg1X1ZSZTZwajlYX0F5cEx2Vk5aN0Q2bldEcC0xYWUxUDZGZmY5N3pqdzM?oc=5",
       "domain": "news.google.com",
-      "published_at": "2023-02-08T17:14:40+00:00",
+      "published_at": "2023-02-08T08:00:00+00:00",
       "source": "Google for Developers",
       "watch": "Google Search Central",
       "source_type": "official-watch",
@@ -1905,61 +2381,6 @@
         "Web Analytics"
       ],
       "score": 2
-    },
-    {
-      "title": "Psychology for UX: Study Guide - Nielsen Norman Group",
-      "summary": "Psychology for UX: Study Guide Nielsen Norman Group",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRSUNrZGhIVDVkWGJmWmFZcTR0R1ZxWFdEN01VbUNIMkctZ2NOeTgwLVQ4NGZjempBZS04RzdZeV9QcmF1UTZlZUUwNGd2em43X1I4NlNEZGZqUWE3VlVjOW5lMnFXOGs?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2022-10-16T16:22:04+00:00",
-      "source": "Nielsen Norman Group",
-      "watch": "Nielsen Norman Group",
-      "source_type": "official-watch",
-      "lane": "UX / UI",
-      "query": "Nielsen Norman Group · source surveillée",
-      "lane_matches": {},
-      "categories": [
-        "UX / UI"
-      ],
-      "score": 2
-    },
-    {
-      "title": "When to Use Which User-Experience Research Methods - Nielsen Norman Group",
-      "summary": "When to Use Which User-Experience Research Methods Nielsen Norman Group",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wMFJraUhuTGhtWnhjRV8tUEk1VEh6X2M4UHlrM1RpbFRfdTA0M0gxRGRhQkVQY3ZLcjY2OWJ4NjROaU9mblpLZ1JXTVlDSTFKamFTdjVVckkwb0pLWnFkbFVtcjNXOXVuOWdN?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2022-07-17T07:00:00+00:00",
-      "source": "Nielsen Norman Group",
-      "watch": "Nielsen Norman Group",
-      "source_type": "official-watch",
-      "lane": "UX / UI",
-      "query": "Nielsen Norman Group · source surveillée",
-      "lane_matches": {},
-      "categories": [
-        "UX / UI"
-      ],
-      "score": 2
-    },
-    {
-      "title": "Measurement ID - Google Help",
-      "summary": "Measurement ID Google Help",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiS3YyY0dqYjJHZ0d5YmlQNUtQTEw0eF9pM3R0RnpoSjN0VC0wRklZUHlBcnhvT24tZXB5ZjFld2owSWlCcXB4bG1uNTBEV2JGNzZ3V3FSUzVwd2pVNldtbWhZYzduWENYNVE?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2022-06-10T06:40:55+00:00",
-      "source": "Google Help",
-      "watch": "Google Analytics Help",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Google Analytics Help · source surveillée",
-      "lane_matches": {
-        "Web Analytics": [
-          "measurement"
-        ]
-      },
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 3
     },
     {
       "title": "Prepare for the future with Google Analytics 4 - blog.google",
@@ -2091,40 +2512,6 @@
       "score": 3
     },
     {
-      "title": "Visual Hierarchy in UX: Definition - Nielsen Norman Group",
-      "summary": "Visual Hierarchy in UX: Definition Nielsen Norman Group",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTWTRhYzdGQkt6a09vaUVUYXN1LUpxOFJvMVVaNDMxdW1NMVlTMTE2aUZ2eVI4WHlsU2NCdS1uWW5KTFh1ckhZNzZzTC05Xzh3MzRRaERZZjc2UUdNTWhKYXMtem00Q2s2emk4bHdURDdtUQ?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2021-01-17T08:00:00+00:00",
-      "source": "Nielsen Norman Group",
-      "watch": "Nielsen Norman Group",
-      "source_type": "official-watch",
-      "lane": "UX / UI",
-      "query": "Nielsen Norman Group · source surveillée",
-      "lane_matches": {},
-      "categories": [
-        "UX / UI"
-      ],
-      "score": 2
-    },
-    {
-      "title": "Search and SEO Blog | Google Search Central | Google Search Central Blog - Google for Developers",
-      "summary": "Search and SEO Blog | Google Search Central | Google Search Central Blog Google for Developers",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kM09CN29jWE9JcmQ5NlVtRC04QzIyRTgzcGdFcnBxem9mWVRjVDYyTlhDQXg5RFZTVDVmNWhoTFZ4cUwzNEJWZTdra3ZuTEY5N1dr?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2020-11-11T16:26:25+00:00",
-      "source": "Google for Developers",
-      "watch": "Google Search Central",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Google Search Central · source surveillée",
-      "lane_matches": {},
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 2
-    },
-    {
       "title": "Introducing the new Google Analytics - blog.google",
       "summary": "Introducing the new Google Analytics blog.google",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWWN2T1JHR1VQaTBtN09ZdFoxNmlHWllHY0k0NjJfUWpvZGdvMDE2Q2RxMC0yRTFVdXdHX25LVnl3ZWNrVmpRLUJpa1I4V0JFT245aUxRYXVJUGdoMVdtcWMyNnhOeC0zUWhqNHlkV3RnRGJtREVFTGdSTHRCUmN1eWZDTm4?oc=5",
@@ -2168,27 +2555,6 @@
       "score": 3
     },
     {
-      "title": "Q&A with An Zheng, Sr. Program Manager of Accessibility at Expedia - Deque",
-      "summary": "Q&A with An Zheng, Sr. Program Manager of Accessibility at Expedia Deque",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CMEJlTUZlTEpUX1RVMHNqaGhETWpjc2VydGFTbTNraVpyVV9wX1dvSFYxOXVCQVJJYms5dkpzamkzVHlpajJENzkwNkdJdkNHT3BMczRDNFBnQmg2SjRYYVdScXVWeG11?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2020-05-21T07:00:00+00:00",
-      "source": "Deque",
-      "watch": "Deque",
-      "source_type": "official-watch",
-      "lane": "UX / UI",
-      "query": "Deque · source surveillée",
-      "lane_matches": {
-        "UX / UI": [
-          "accessibility"
-        ]
-      },
-      "categories": [
-        "UX / UI"
-      ],
-      "score": 3
-    },
-    {
       "title": "Top 5 Most Common Accessibility Annotations - Deque Systems",
       "summary": "Top 5 Most Common Accessibility Annotations Deque Systems",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DSzlTc3JkVDhEMWRna1pIQzFJa1ZvUWRFLXQ4ZDM2SHBDVFVYclRrVlhRSGhTOHhJZmN4bDNrQlNsN3U0cHFOcTFOa0FVRU1Bd3g1LTFkVTdHWGExQ3hsY1hRQnVMNEh0a2VIVTVIaUwwVjdONjhwR2N5bw?oc=5",
@@ -2210,23 +2576,6 @@
       "score": 3
     },
     {
-      "title": "5 Principles of Visual Design in UX - Nielsen Norman Group",
-      "summary": "5 Principles of Visual Design in UX Nielsen Norman Group",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKN2Jra2JLd0l0eDdDc3hwVkpRTEx5X1Noa1p6VGdoaWVHdUlkNFpTV3dXSEZmNVFraVUyc3JIbjdqS05neTFuVkt3ajdwLURPLVh1R21OWkhyeTZYX1haNGljV0xCcjNmcEE?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2020-03-01T08:00:00+00:00",
-      "source": "Nielsen Norman Group",
-      "watch": "Nielsen Norman Group",
-      "source_type": "official-watch",
-      "lane": "UX / UI",
-      "query": "Nielsen Norman Group · source surveillée",
-      "lane_matches": {},
-      "categories": [
-        "UX / UI"
-      ],
-      "score": 2
-    },
-    {
       "title": "[GA4] Recommended events - Google Help",
       "summary": "[GA4] Recommended events Google Help",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlS2w3UVc5SmoxRW13aHdMNzFjcHk3bjFycHpBU294UmlvZGFZMGthVE5mdW5FamNZb0dzSnlIQUVlcFdScWFubks0ODAxNVZSYzdwMEVGV0M3OGtXLURfWmRHaHNaVk1P?oc=5",
@@ -2240,6 +2589,27 @@
       "lane_matches": {
         "Web Analytics": [
           "ga4"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Enhanced measurement events - Google Help",
+      "summary": "Enhanced measurement events Google Help",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Cd1E3WFJMNjM4dGUzendEc0hDQk5TWFdXblU1cW8wNzdKWjlKNFh0c2ZxTDJKWmJBNVg3aHNBRGFSWTNxdTFwWVBJQUhES0ZhSWFjOHBoMU1fdE1xVloxWnoyZURjQnZt?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2019-07-31T14:16:58+00:00",
+      "source": "Google Help",
+      "watch": "Google Analytics Help",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Google Analytics Help · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "measurement"
         ]
       },
       "categories": [
@@ -2364,6 +2734,23 @@
       "lane_matches": {},
       "categories": [
         "Web Analytics"
+      ],
+      "score": 2
+    },
+    {
+      "title": "Inclusive Design Tips: Presenting Information in Multiple Ways - Deque",
+      "summary": "Inclusive Design Tips: Presenting Information in Multiple Ways Deque",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcGMxMnllTmoxUFN0Qm5wT0RyWWZWdjhTT0l0WlBwWkJtNDdwMGFBQ296OTBpNlM3T3V3RDhPSzc3emFoNnQwYmxRX3ZWSk42QjJYRDB1T1lwSzlEZlRoWlNmal9VWWhRUGk0cFpaQXo1Ui1vVXY3TjFoQTVPMGd5cDNhU2l2ZWlWNU5yV3RnTQ?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2017-01-04T08:00:00+00:00",
+      "source": "Deque",
+      "watch": "Deque",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "Deque · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "UX / UI"
       ],
       "score": 2
     },

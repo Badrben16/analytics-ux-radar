@@ -259,6 +259,7 @@ k5.metric("Skills détectées", len(skills))
     trends_tab,
     learning_tab,
     sources_tab,
+    jobs_tab,
 ) = st.tabs(
     [
         "Radar",
@@ -269,6 +270,7 @@ k5.metric("Skills détectées", len(skills))
         "Trends Monde",
         "Skills & Formations",
         "Sources",
+        "Jobs & Concurrents",
     ]
 )
 
@@ -504,3 +506,8 @@ with sources_tab:
     for idx, term in enumerate(LINKEDIN_WATCH_TERMS):
         with cols[idx % 4]:
             st.link_button(term, linkedin_search_url(term), use_container_width=True)
+
+
+with jobs_tab:
+    from jobs_ui import render_jobs
+    render_jobs()

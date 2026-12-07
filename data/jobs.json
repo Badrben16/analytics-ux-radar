@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T14:15:21.500695+00:00",
+  "generated_at": "2026-12-07T14:28:55.652201+00:00",
   "sources": [
     {
       "company": "Artefact",
       "status": "OK",
-      "count": 9
+      "count": 7
     },
     {
       "company": "fifty-five",
@@ -14,27 +14,27 @@
     {
       "company": "Converteo",
       "status": "OK",
-      "count": 11
+      "count": 16
     },
     {
       "company": "Keyrus",
       "status": "OK",
-      "count": 6
+      "count": 16
     },
     {
       "company": "Hubvisory",
       "status": "OK",
-      "count": 16
+      "count": 14
     },
     {
       "company": "NEXTON",
       "status": "OK",
-      "count": 60
+      "count": 62
     },
     {
       "company": "Talan",
       "status": "OK",
-      "count": 72
+      "count": 69
     },
     {
       "company": "VO2 Group",
@@ -56,7 +56,7 @@
       "location": "9th arrondissement of Paris, 75009, Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -76,7 +76,7 @@
       "location": "9th arrondissement of Paris, 75009, Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -95,7 +95,7 @@
       "location": "9th arrondissement of Paris, 75009, Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -117,7 +117,7 @@
       "location": "9th arrondissement of Paris, 75009, Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -136,7 +136,7 @@
       "location": "9th arrondissement of Paris, 75009, Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -159,7 +159,7 @@
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -175,7 +175,7 @@
       "location": "9th arrondissement of Paris, 75009, Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -192,7 +192,7 @@
       "location": "9th arrondissement of Paris, 75009, Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -213,7 +213,7 @@
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -229,7 +229,7 @@
       "location": "London",
       "published_at": "2026-11-12",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -246,7 +246,7 @@
       "location": "Paris",
       "published_at": "2026-11-27",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -263,7 +263,7 @@
       "location": "London",
       "published_at": "2026-11-12",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -280,7 +280,7 @@
       "location": "London",
       "published_at": "2026-10-02",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -297,7 +297,7 @@
       "location": "London",
       "published_at": "2025-02-28",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -314,7 +314,7 @@
       "location": "Paris",
       "published_at": "2026-12-04",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -334,7 +334,7 @@
       "location": "Geneva",
       "published_at": "2026-12-04",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -351,7 +351,7 @@
       "location": "Paris",
       "published_at": "2026-12-04",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -368,7 +368,7 @@
       "location": "Paris",
       "published_at": "2026-12-04",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -385,10 +385,11 @@
       "location": "Paris",
       "published_at": "2026-11-27",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
-        "Analytics / Tracking"
+        "Analytics / Tracking",
+        "MarTech / CRM / GEO"
       ],
       "skills": [],
       "description_available": false,
@@ -402,10 +403,11 @@
       "location": "London",
       "published_at": "2026-05-14",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
-        "Analytics / Tracking"
+        "Analytics / Tracking",
+        "MarTech / CRM / GEO"
       ],
       "skills": [],
       "description_available": false,
@@ -419,7 +421,7 @@
       "location": "London",
       "published_at": "2026-05-21",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -436,7 +438,7 @@
       "location": "Paris",
       "published_at": "2026-11-27",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -453,7 +455,7 @@
       "location": "Taipei",
       "published_at": "2026-07-07",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -470,7 +472,7 @@
       "location": "Geneva",
       "published_at": "2026-12-04",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -487,7 +489,7 @@
       "location": "London",
       "published_at": "2026-10-29",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -504,7 +506,7 @@
       "location": "Paris",
       "published_at": "2026-11-23",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -523,7 +525,7 @@
       "location": "Geneva",
       "published_at": "2026-09-09",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -542,7 +544,7 @@
       "location": "Paris",
       "published_at": "2026-10-28",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -554,14 +556,14 @@
       "description_excerpt": ""
     },
     {
-      "id": "Converteo:https://jobs.converteo.com/it/jobs/8817301-ai-engineering-manager-generative-agentic-ai-m-f",
+      "id": "Converteo:8817301",
       "company": "Converteo",
       "title": "AI Engineering Manager – Generative & Agentic AI (M/F)",
       "url": "https://jobs.converteo.com/it/jobs/8817301-ai-engineering-manager-generative-agentic-ai-m-f",
       "location": "[{'@type': 'Place', 'address': {'streetAddress': 'Metro-Wagner', 'addressLocality': 'Milan', 'postalCode': '20145', 'addressCountry': 'IT', 'addressRegion': 'Italia', '@type': 'PostalAddress'}}]",
       "published_at": "2026-12-01T08:26:04+01:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -576,14 +578,14 @@
       "description_excerpt": "Chi siamo Converteo è una società di consulenza internazionale specializzata in Data, AI e Digital Transformation. Supportiamo grandi aziende nel trasformare dati e innovazione tec"
     },
     {
-      "id": "Converteo:https://jobs.converteo.com/jobs/3140339-senior-product-manager-h-f-cdi",
+      "id": "Converteo:3140339",
       "company": "Converteo",
       "title": "Senior Product Manager H/F - CDI",
       "url": "https://jobs.converteo.com/jobs/3140339-senior-product-manager-h-f-cdi",
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2023-09-06T15:32:53+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -598,14 +600,14 @@
       "description_excerpt": "Description de l'entreprise Converteo est une société de conseil et de services technologiques qui pilote la transformation de ses clients grâce à la Data, l'IA et l'Agentique. De "
     },
     {
-      "id": "Converteo:https://jobs.converteo.com/jobs/3491554-ai-product-manager-h-f-cdi",
+      "id": "Converteo:3491554",
       "company": "Converteo",
       "title": "AI Product Manager H/F - CDI",
       "url": "https://jobs.converteo.com/jobs/3491554-ai-product-manager-h-f-cdi",
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2024-01-04T16:19:50+01:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -620,17 +622,18 @@
       "description_excerpt": "Description de l'entreprise Converteo est une société de conseil et de services technologiques qui pilote la transformation de ses clients grâce à la Data, l'IA et l'Agentique. De "
     },
     {
-      "id": "Converteo:https://jobs.converteo.com/jobs/6907429-ai-product-builder-h-f-cdi",
+      "id": "Converteo:6907429",
       "company": "Converteo",
       "title": "AI Product Builder H/F - CDI",
       "url": "https://jobs.converteo.com/jobs/6907429-ai-product-builder-h-f-cdi",
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2025-12-10T10:22:18+01:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
-        "UX / UI / Design"
+        "UX / UI / Design",
+        "Product"
       ],
       "skills": [
         "Prototypage",
@@ -641,14 +644,14 @@
       "description_excerpt": "Description de l'entreprise Converteo est une société de conseil et de services technologiques qui pilote la transformation de ses clients grâce à la Data, l'IA et l'Agentique. De "
     },
     {
-      "id": "Converteo:https://jobs.converteo.com/jobs/7535461-consultant-tracking-et-web-analytics-h-f-cdi",
+      "id": "Converteo:7535461",
       "company": "Converteo",
       "title": "Consultant Tracking et Web Analytics H/F - CDI",
       "url": "https://jobs.converteo.com/jobs/7535461-consultant-tracking-et-web-analytics-h-f-cdi",
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2026-04-09T11:26:45+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -671,14 +674,14 @@
       "description_excerpt": "Description de l'entreprise Converteo est une société de conseil et de services technologiques qui pilote la transformation de ses clients grâce à la Data, l'IA et l'Agentique. De "
     },
     {
-      "id": "Converteo:https://jobs.converteo.com/jobs/7555499-consultant-senior-tracking-et-web-analytics-h-f-cdi",
+      "id": "Converteo:7555499",
       "company": "Converteo",
       "title": "Consultant Senior Tracking et Web Analytics H/F - CDI",
       "url": "https://jobs.converteo.com/jobs/7555499-consultant-senior-tracking-et-web-analytics-h-f-cdi",
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2026-04-13T13:55:41+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -701,14 +704,14 @@
       "description_excerpt": "Description de l'entreprise Converteo est une société de conseil et de services technologiques qui pilote la transformation de ses clients grâce à la Data, l'IA et l'Agentique. De "
     },
     {
-      "id": "Converteo:https://jobs.converteo.com/jobs/7573021-ai-engineer-h-f-stage-alternance-2027",
+      "id": "Converteo:7573021",
       "company": "Converteo",
       "title": "AI Engineer H/F - Stage / Alternance 2027",
       "url": "https://jobs.converteo.com/jobs/7573021-ai-engineer-h-f-stage-alternance-2027",
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2026-04-15T14:14:37+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -722,14 +725,14 @@
       "description_excerpt": "Description de l'entreprise Converteo est une société de conseil et de services technologiques qui pilote la transformation de ses clients grâce à la Data, l'IA et l'Agentique. De "
     },
     {
-      "id": "Converteo:https://jobs.converteo.com/jobs/7808198-senior-ai-engineer-h-f-cdi",
+      "id": "Converteo:7808198",
       "company": "Converteo",
       "title": "Senior AI Engineer H/F - CDI",
       "url": "https://jobs.converteo.com/jobs/7808198-senior-ai-engineer-h-f-cdi",
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2026-05-27T19:03:16+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -743,19 +746,23 @@
       "description_excerpt": "Description de l'entreprise Converteo est une société de conseil et de services technologiques qui pilote la transformation de ses clients grâce à la Data, l'IA et l'Agentique. De "
     },
     {
-      "id": "Converteo:https://jobs.converteo.com/jobs/8460441-stage-de-fin-d-etudes-consultant-data-architecture-martech-h-f",
+      "id": "Converteo:8460441",
       "company": "Converteo",
       "title": "Stage de Fin d’Études – Consultant Data, Architecture & MarTech (H/F)",
       "url": "https://jobs.converteo.com/jobs/8460441-stage-de-fin-d-etudes-consultant-data-architecture-martech-h-f",
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2026-09-25T23:14:13+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
-        "Data / IA"
+        "Data / IA",
+        "MarTech / CRM / GEO"
       ],
       "skills": [
+        "MarTech",
+        "CRM",
+        "MMM",
         "SQL",
         "CRO",
         "IA générative"
@@ -764,14 +771,14 @@
       "description_excerpt": "Description de l'entreprise Converteo est une société de conseil et de services technologiques qui pilote la transformation de ses clients grâce à la Data, l'IA et l'Agentique. De "
     },
     {
-      "id": "Converteo:https://jobs.converteo.com/jobs/8477172-senior-data-engineer-h-f-cdi",
+      "id": "Converteo:8477172",
       "company": "Converteo",
       "title": "Senior Data Engineer H/F - CDI",
       "url": "https://jobs.converteo.com/jobs/8477172-senior-data-engineer-h-f-cdi",
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2026-09-30T10:08:22+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -785,14 +792,14 @@
       "description_excerpt": "Description de l'entreprise Converteo est une société de conseil et de services technologiques qui pilote la transformation de ses clients grâce à la Data, l'IA et l'Agentique. De "
     },
     {
-      "id": "Converteo:https://jobs.converteo.com/jobs/8636669-ai-engineer-h-f-cdi",
+      "id": "Converteo:8636669",
       "company": "Converteo",
       "title": "AI Engineer - H/F - CDI",
       "url": "https://jobs.converteo.com/jobs/8636669-ai-engineer-h-f-cdi",
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2026-10-29T14:07:06+01:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -806,14 +813,14 @@
       "description_excerpt": "Description de l'entreprise Converteo est une société de conseil et de services technologiques qui pilote la transformation de ses clients grâce à la Data, l'IA et l'Agentique. De "
     },
     {
-      "id": "Keyrus:https://jobs.keyrus.fr/jobs/8046405-data-engineer-h-f-nb",
+      "id": "Keyrus:8046405",
       "company": "Keyrus",
       "title": "Data Engineer (H/F/NB)",
       "url": "https://jobs.keyrus.fr/jobs/8046405-data-engineer-h-f-nb",
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '79 Bd de Stalingrad', 'addressLocality': 'Villeurbanne', 'postalCode': '69100', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2026-07-09T13:46:45+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -829,19 +836,20 @@
       "description_excerpt": "Pourquoi rejoindre Keyrus aujourd'hui ? Keyrus est un groupe international de 2 800 consultants et experts présents dans 28 pays , porté par une conviction forte : ce n'est pas l'i"
     },
     {
-      "id": "Keyrus:https://jobs.keyrus.fr/jobs/8046425-ai-engineer-aws-h-f-nb",
+      "id": "Keyrus:8046425",
       "company": "Keyrus",
       "title": "AI Engineer - AWS (H/F/NB)",
       "url": "https://jobs.keyrus.fr/jobs/8046425-ai-engineer-aws-h-f-nb",
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '79 Bd de Stalingrad', 'addressLocality': 'Villeurbanne', 'postalCode': '69100', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2026-07-09T13:49:49+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
       ],
       "skills": [
+        "CRM",
         "Python",
         "Prototypage",
         "IA générative"
@@ -850,19 +858,20 @@
       "description_excerpt": "Pourquoi rejoindre Keyrus aujourd'hui ? Keyrus est un groupe international de 2 800 consultants et experts présents dans 28 pays , porté par une conviction forte : ce n'est pas l'i"
     },
     {
-      "id": "Keyrus:https://jobs.keyrus.fr/jobs/8070755-ai-engineer-h-f-nb",
+      "id": "Keyrus:8070755",
       "company": "Keyrus",
       "title": "AI engineer (H/F/NB)",
       "url": "https://jobs.keyrus.fr/jobs/8070755-ai-engineer-h-f-nb",
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '235 Rue Denis Papin, Le Tourillon Bât. C', 'addressLocality': 'Aix-en-Provence', 'postalCode': '13290', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': '400 Avenue de Roumanille - B.P. 309', 'addressLocality': 'Sophia-Antipolis', 'postalCode': '06906', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2026-07-15T11:09:18+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
       ],
       "skills": [
+        "CRM",
         "SQL",
         "BigQuery",
         "Python",
@@ -873,14 +882,14 @@
       "description_excerpt": "Pourquoi rejoindre Keyrus aujourd'hui ? Keyrus est un groupe international de 2 800 consultants et experts présents dans 28 pays , porté par une conviction forte : ce n'est pas l'i"
     },
     {
-      "id": "Keyrus:https://jobs.keyrus.fr/jobs/8070956-ai-engineer-h-f-nb",
+      "id": "Keyrus:8070956",
       "company": "Keyrus",
       "title": "AI engineer (H/F/NB)",
       "url": "https://jobs.keyrus.fr/jobs/8070956-ai-engineer-h-f-nb",
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '235 Rue Denis Papin, Le Tourillon Bât. C', 'addressLocality': 'Aix-en-Provence', 'postalCode': '13290', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': '400 Avenue de Roumanille - B.P. 309', 'addressLocality': 'Sophia-Antipolis', 'postalCode': '06906', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2026-07-15T11:27:51+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -892,14 +901,14 @@
       "description_excerpt": "Pourquoi rejoindre Keyrus aujourd'hui ? Keyrus est un groupe international de 2 800 consultants et experts présents dans 28 pays , porté par une conviction forte : ce n'est pas l'i"
     },
     {
-      "id": "Keyrus:https://jobs.keyrus.fr/jobs/8241027-data-engineer-h-f-nb",
+      "id": "Keyrus:8241027",
       "company": "Keyrus",
       "title": "Data Engineer (H/F/NB)",
       "url": "https://jobs.keyrus.fr/jobs/8241027-data-engineer-h-f-nb",
       "location": "[{'@type': 'Place', 'address': {'streetAddress': 'Hangar 15, Quai des Chartrons (Now Coworking)', 'addressLocality': 'Bordeaux', 'postalCode': '33300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': \"2 Rue de l'Allier (Vacouva)\", 'addressLocality': 'Nantes', 'postalCode': '44000', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2026-08-19T12:32:06+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -915,19 +924,20 @@
       "description_excerpt": "Pourquoi rejoindre Keyrus aujourd'hui ? Keyrus est un groupe international de 2 800 consultants et experts présents dans 28 pays , porté par une conviction forte : ce n'est pas l'i"
     },
     {
-      "id": "Keyrus:https://jobs.keyrus.fr/jobs/8241043-ai-engineer-h-f-nb",
+      "id": "Keyrus:8241043",
       "company": "Keyrus",
       "title": "AI Engineer (H/F/NB)",
       "url": "https://jobs.keyrus.fr/jobs/8241043-ai-engineer-h-f-nb",
       "location": "[{'@type': 'Place', 'address': {'streetAddress': 'Hangar 15, Quai des Chartrons (Now Coworking)', 'addressLocality': 'Bordeaux', 'postalCode': '33300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': \"2 Rue de l'Allier (Vacouva)\", 'addressLocality': 'Nantes', 'postalCode': '44000', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2026-08-19T12:34:53+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
       ],
       "skills": [
+        "CRM",
         "SQL",
         "BigQuery",
         "Python",
@@ -945,7 +955,7 @@
       "location": "Paris",
       "published_at": "2026-12-02 16:52:07 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -965,7 +975,7 @@
       "location": "Paris",
       "published_at": "2026-11-24 10:38:33 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -991,7 +1001,7 @@
       "published_at": "2026-11-23 17:11:05 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -1007,7 +1017,7 @@
       "location": "Paris",
       "published_at": "2026-11-23 17:02:31 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1027,7 +1037,7 @@
       "published_at": "2026-11-30 16:56:47 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -1043,7 +1053,7 @@
       "location": "Paris",
       "published_at": "2026-11-17 10:54:04 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1064,7 +1074,7 @@
       "location": "Paris",
       "published_at": "2026-11-16 14:01:12 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1083,7 +1093,7 @@
       "location": "Paris",
       "published_at": "2026-11-06 14:04:52 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1107,7 +1117,7 @@
       "location": "Paris",
       "published_at": "2026-11-30 16:59:12 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1127,7 +1137,7 @@
       "location": "Lille",
       "published_at": "2026-11-03 13:35:02 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1146,7 +1156,7 @@
       "location": "Lille",
       "published_at": "2026-10-06 08:22:56 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1166,7 +1176,7 @@
       "location": "Paris",
       "published_at": "2026-09-08 07:56:14 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1185,7 +1195,7 @@
       "location": "Lille",
       "published_at": "2026-08-31 08:21:18 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1206,7 +1216,7 @@
       "location": "Paris",
       "published_at": "2026-08-18 11:56:34 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1227,7 +1237,7 @@
       "location": "Paris",
       "published_at": "2026-03-23 16:30:42 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1248,7 +1258,7 @@
       "location": "Paris",
       "published_at": "2026-03-23 16:21:44 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1267,7 +1277,7 @@
       "location": "Lille",
       "published_at": "2026-12-07T10:30:05.639Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1288,7 +1298,7 @@
       "location": "Paris",
       "published_at": "2026-12-04T15:27:07.671Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1309,7 +1319,7 @@
       "location": "Paris",
       "published_at": "2026-12-04T15:25:29.191Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1330,7 +1340,7 @@
       "location": "Dubai",
       "published_at": "2026-12-03T14:24:46.164Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1351,7 +1361,7 @@
       "location": "Dubai",
       "published_at": "2026-12-03T10:16:20.780Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1372,7 +1382,7 @@
       "location": "Paris",
       "published_at": "2026-12-02T13:25:18.474Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -1393,7 +1403,7 @@
       "location": "Paris",
       "published_at": "2026-12-02T13:20:40.433Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1410,7 +1420,7 @@
       "location": "Bordeaux",
       "published_at": "2026-12-02T08:17:35.994Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1431,7 +1441,7 @@
       "location": "Bordeaux",
       "published_at": "2026-12-02T08:14:37.209Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1450,7 +1460,7 @@
       "location": "Paris",
       "published_at": "2026-12-01T16:07:22.460Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1472,7 +1482,7 @@
       "location": "Paris",
       "published_at": "2026-11-30T15:11:45.154Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1493,7 +1503,7 @@
       "location": "Paris",
       "published_at": "2026-11-30T15:07:52.113Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1514,7 +1524,7 @@
       "location": "Paris",
       "published_at": "2026-11-30T15:00:49.788Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design",
@@ -1535,7 +1545,7 @@
       "location": "Lyon",
       "published_at": "2026-11-27T16:18:34.568Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1558,7 +1568,7 @@
       "location": "Lyon",
       "published_at": "2026-11-27T16:08:25.974Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1575,7 +1585,7 @@
       "location": "Lyon",
       "published_at": "2026-11-27T15:56:22.692Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1595,7 +1605,7 @@
       "location": "Lille",
       "published_at": "2026-11-27T15:48:40.170Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1612,7 +1622,7 @@
       "location": "Lille",
       "published_at": "2026-11-27T14:41:35.352Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1632,7 +1642,7 @@
       "location": "Paris",
       "published_at": "2026-11-27T11:29:44.884Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1651,7 +1661,7 @@
       "location": "Paris",
       "published_at": "2026-11-27T11:26:29.246Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1671,7 +1681,7 @@
       "location": "Paris",
       "published_at": "2026-11-26T13:53:27.126Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1688,7 +1698,7 @@
       "location": "Paris",
       "published_at": "2026-11-26T13:22:13.663Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1709,7 +1719,7 @@
       "location": "Paris",
       "published_at": "2026-11-25T15:58:28.933Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1726,7 +1736,7 @@
       "location": "Bordeaux",
       "published_at": "2026-11-25T14:18:01.112Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1746,7 +1756,7 @@
       "location": "Paris",
       "published_at": "2026-11-25T09:19:47.203Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1765,7 +1775,7 @@
       "location": "Paris",
       "published_at": "2026-11-25T09:12:45.692Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1786,10 +1796,11 @@
       "location": "Paris",
       "published_at": "2026-11-23T15:31:12.777Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
-        "UX / UI / Design"
+        "UX / UI / Design",
+        "Product"
       ],
       "skills": [
         "Figma",
@@ -1808,7 +1819,7 @@
       "location": "Paris",
       "published_at": "2026-11-23T10:40:35.439Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1828,7 +1839,7 @@
       "location": "Paris",
       "published_at": "2026-11-23T10:38:27.732Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1845,7 +1856,7 @@
       "location": "Paris",
       "published_at": "2026-11-23T10:21:48.706Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1866,7 +1877,7 @@
       "location": "Paris",
       "published_at": "2026-11-20T12:52:33.120Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1883,7 +1894,7 @@
       "location": "Paris",
       "published_at": "2026-11-20T10:59:46.779Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1904,7 +1915,7 @@
       "location": "Paris",
       "published_at": "2026-11-20T10:30:57.753Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1925,7 +1936,7 @@
       "location": "Paris",
       "published_at": "2026-11-20T10:24:13.254Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1946,7 +1957,7 @@
       "published_at": "2026-11-20T10:20:06.182Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -1966,7 +1977,7 @@
       "location": "Lille",
       "published_at": "2026-11-19T15:41:14.828Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1988,7 +1999,7 @@
       "location": "Bordeaux",
       "published_at": "2026-11-16T16:17:15.826Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2008,7 +2019,7 @@
       "location": "Paris",
       "published_at": "2026-11-16T13:44:03.566Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -2027,7 +2038,7 @@
       "location": "Paris",
       "published_at": "2026-11-16T13:41:12.190Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -2048,7 +2059,7 @@
       "location": "Paris",
       "published_at": "2026-11-16T13:38:53.281Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -2065,7 +2076,7 @@
       "location": "Paris",
       "published_at": "2026-11-13T14:30:19.045Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -2084,7 +2095,7 @@
       "location": "Paris",
       "published_at": "2026-11-13T14:28:28.050Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -2103,7 +2114,7 @@
       "location": "Paris",
       "published_at": "2026-11-13T14:27:52.067Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -2123,7 +2134,7 @@
       "location": "Paris",
       "published_at": "2026-11-13T14:23:38.736Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -2140,7 +2151,7 @@
       "location": "Paris",
       "published_at": "2026-11-13T14:21:54.901Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -2161,12 +2172,13 @@
       "location": "Paris",
       "published_at": "2026-11-13T13:53:08.162Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
       ],
       "skills": [
+        "CRM",
         "Figma",
         "Design System",
         "Prototypage"
@@ -2182,7 +2194,7 @@
       "location": "Paris",
       "published_at": "2026-11-13T10:10:14.142Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -2203,7 +2215,7 @@
       "location": "Paris",
       "published_at": "2026-11-12T16:25:32.964Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2225,7 +2237,7 @@
       "location": "Paris",
       "published_at": "2026-11-12T16:05:09.069Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -2248,7 +2260,7 @@
       "location": "Paris",
       "published_at": "2026-11-12T14:54:29.430Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2267,7 +2279,7 @@
       "location": "Paris",
       "published_at": "2026-11-10T16:31:54.520Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -2286,7 +2298,7 @@
       "location": "Paris",
       "published_at": "2026-11-10T16:19:10.194Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2305,7 +2317,7 @@
       "location": "Lille",
       "published_at": "2026-11-10T15:57:26.737Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -2322,7 +2334,7 @@
       "location": "Lille",
       "published_at": "2026-11-10T15:49:25.726Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2343,7 +2355,7 @@
       "location": "Lille",
       "published_at": "2026-11-10T15:02:40.114Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2363,7 +2375,7 @@
       "location": "Paris",
       "published_at": "2026-11-04T12:45:48.843Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2383,7 +2395,7 @@
       "location": "Paris",
       "published_at": "2026-09-28T14:19:21.269Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -2405,7 +2417,7 @@
       "location": "Paris",
       "published_at": "2026-09-18T17:09:04.333Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -2425,7 +2437,7 @@
       "location": "Paris",
       "published_at": "2026-06-04T12:51:36.958Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -2445,7 +2457,7 @@
       "location": "Paris",
       "published_at": "2026-02-13T12:45:44.156Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -2467,7 +2479,7 @@
       "published_at": "2026-12-07T09:22:54.231Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -2485,7 +2497,7 @@
       "location": "Paris",
       "published_at": "2026-12-04T17:52:22.864Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2504,7 +2516,7 @@
       "location": "Niort",
       "published_at": "2026-12-03T17:39:04.958Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -2523,7 +2535,7 @@
       "location": "Paris",
       "published_at": "2026-12-03T14:46:29.331Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -2542,7 +2554,7 @@
       "location": "Toulouse",
       "published_at": "2026-12-03T10:15:47.556Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2562,7 +2574,7 @@
       "location": "Nantes",
       "published_at": "2026-12-02T16:42:42.008Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2581,7 +2593,7 @@
       "location": "Lyon",
       "published_at": "2026-12-01T15:43:34.417Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -2604,7 +2616,7 @@
       "published_at": "2026-12-01T11:01:08.381Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -2622,7 +2634,7 @@
       "location": "Nantes",
       "published_at": "2026-12-01T09:41:52.688Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -2643,7 +2655,7 @@
       "location": "Paris",
       "published_at": "2026-11-30T09:20:13.443Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -2661,7 +2673,7 @@
       "published_at": "2026-11-30T09:19:14.772Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -2680,7 +2692,7 @@
       "published_at": "2026-11-30T09:18:35.295Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -2696,7 +2708,7 @@
       "location": "Paris",
       "published_at": "2026-11-30T08:54:45.960Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2716,7 +2728,7 @@
       "published_at": "2026-11-25T07:24:35.159Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -2733,7 +2745,7 @@
       "published_at": "2026-11-23T16:18:06.604Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -2751,7 +2763,7 @@
       "location": "Bordeaux",
       "published_at": "2026-11-23T10:47:29.416Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2773,7 +2785,7 @@
       "published_at": "2026-11-19T09:32:26.594Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -2789,7 +2801,7 @@
       "location": "Aix-en-Provence",
       "published_at": "2026-11-17T16:10:34.247Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2806,7 +2818,7 @@
       "location": "Paris",
       "published_at": "2026-11-17T15:49:00.580Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -2828,7 +2840,7 @@
       "location": "Paris",
       "published_at": "2026-11-17T15:46:33.485Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2848,7 +2860,7 @@
       "location": "Paris",
       "published_at": "2026-11-16T09:18:57.400Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -2865,7 +2877,7 @@
       "location": "Marseille",
       "published_at": "2026-11-12T11:42:00.728Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2886,7 +2898,7 @@
       "location": "Aix-en-Provence",
       "published_at": "2026-11-12T11:08:15.052Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2906,7 +2918,7 @@
       "location": "Aix-en-Provence",
       "published_at": "2026-11-12T10:57:16.159Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2925,7 +2937,7 @@
       "location": "Warsaw",
       "published_at": "2026-11-11T08:32:43.176Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2947,7 +2959,7 @@
       "location": "Madrid",
       "published_at": "2026-11-11T08:32:04.689Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2969,7 +2981,7 @@
       "location": "Paris",
       "published_at": "2026-11-10T15:02:08.607Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2989,7 +3001,7 @@
       "location": "Houston",
       "published_at": "2026-11-06T14:50:02.823Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3010,7 +3022,7 @@
       "location": "Lille",
       "published_at": "2026-11-05T07:19:23.303Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3029,7 +3041,7 @@
       "location": "Lille",
       "published_at": "2026-11-05T07:18:55.623Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3050,7 +3062,7 @@
       "location": "Marseille",
       "published_at": "2026-11-04T15:37:48.055Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -3071,7 +3083,7 @@
       "location": "Marseille",
       "published_at": "2026-11-04T15:20:09.617Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3094,7 +3106,7 @@
       "published_at": "2026-10-29T09:26:01.363Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -3111,7 +3123,7 @@
       "published_at": "2026-10-22T15:46:12.282Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -3127,7 +3139,7 @@
       "location": "Luxembourg",
       "published_at": "2026-10-22T10:04:06.840Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3146,10 +3158,9 @@
       "location": "Luxembourg",
       "published_at": "2026-10-22T09:59:54.403Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
-        "UX / UI / Design",
         "Data / IA"
       ],
       "skills": [
@@ -3167,10 +3178,9 @@
       "location": "Luxembourg",
       "published_at": "2026-10-22T09:59:25.476Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
-        "UX / UI / Design",
         "Data / IA"
       ],
       "skills": [
@@ -3189,7 +3199,7 @@
       "location": "Aix-en-Provence",
       "published_at": "2026-10-22T07:46:03.190Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3213,7 +3223,7 @@
       "published_at": "2026-10-21T14:46:43.579Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -3229,7 +3239,7 @@
       "location": "Lyon",
       "published_at": "2026-10-21T06:46:12.888Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3249,7 +3259,7 @@
       "location": "Paris",
       "published_at": "2026-10-20T10:05:16.428Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -3266,7 +3276,7 @@
       "location": "Paris",
       "published_at": "2026-10-20T09:56:27.273Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -3287,7 +3297,7 @@
       "location": "Paris",
       "published_at": "2026-10-20T09:43:25.710Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -3304,7 +3314,7 @@
       "location": "Nantes",
       "published_at": "2026-10-14T11:59:31.345Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3325,7 +3335,7 @@
       "published_at": "2026-10-13T09:24:09.521Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -3341,7 +3351,7 @@
       "location": "Warsaw",
       "published_at": "2026-10-09T08:52:30.946Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -3364,7 +3374,7 @@
       "location": "Paris",
       "published_at": "2026-10-06T14:36:04.374Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3384,10 +3394,10 @@
       "location": "Paris",
       "published_at": "2026-10-06T08:38:46.976Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
-        "UX / UI / Design"
+        "CRO"
       ],
       "skills": [],
       "description_available": true,
@@ -3402,7 +3412,7 @@
       "published_at": "2026-09-22T08:57:27.505Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -3419,7 +3429,7 @@
       "published_at": "2026-09-22T08:52:26.911Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -3436,7 +3446,7 @@
       "published_at": "2026-09-22T08:40:25.325Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -3455,7 +3465,7 @@
       "published_at": "2026-09-22T08:34:15.304Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -3473,7 +3483,7 @@
       "location": "Nantes",
       "published_at": "2026-09-10T12:59:50.111Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3494,7 +3504,7 @@
       "location": "Paris",
       "published_at": "2026-09-09T08:54:04.886Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3514,7 +3524,7 @@
       "published_at": "2026-09-03T06:26:24.427Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -3532,7 +3542,7 @@
       "location": "Paris",
       "published_at": "2026-07-28T15:44:30.803Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3554,7 +3564,7 @@
       "location": "Paris",
       "published_at": "2026-07-25T16:14:55.474Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -3578,7 +3588,7 @@
       "location": "Paris",
       "published_at": "2026-07-10T11:59:33.054Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3598,7 +3608,7 @@
       "location": "UK Wide (London, Edinburgh, Manchester, Leeds, Birmingham)",
       "published_at": "2026-07-02T15:47:15.253Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3620,7 +3630,7 @@
       "published_at": "2026-07-02T12:54:54.396Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -3639,7 +3649,7 @@
       "published_at": "2026-06-03T08:28:49.089Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -3657,7 +3667,7 @@
       "location": "Brussels",
       "published_at": "2026-04-29T07:04:56.306Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking",
@@ -3675,7 +3685,7 @@
       "location": "Nantes",
       "published_at": "2026-04-10T13:56:40.458Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -3692,7 +3702,7 @@
       "location": "Luxembourg",
       "published_at": "2026-04-10T12:43:25.232Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3712,7 +3722,7 @@
       "location": "Paris",
       "published_at": "2026-04-10T09:09:26.526Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -3734,7 +3744,7 @@
       "published_at": "2026-04-09T09:53:12.055Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -3753,7 +3763,7 @@
       "location": "Luxembourg",
       "published_at": "2026-04-01T14:09:01.212Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3772,7 +3782,7 @@
       "location": "Paris",
       "published_at": "2026-03-23T15:59:15.596Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3792,7 +3802,7 @@
       "location": "Luxembourg",
       "published_at": "2026-03-18T09:38:41.533Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3813,7 +3823,7 @@
       "published_at": "2026-02-25T10:16:59.580Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -3832,7 +3842,7 @@
       "published_at": "2026-02-03T08:32:32.753Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -3849,7 +3859,7 @@
       "published_at": "2026-02-03T08:27:59.917Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-07T14:15:21.500695+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -3870,7 +3880,7 @@
       "location": "Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -3894,7 +3904,7 @@
       "location": "New York, NY",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -3919,7 +3929,7 @@
       "location": "Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -3945,7 +3955,7 @@
       "location": "Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -3966,7 +3976,7 @@
       "location": "New York, NY",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-07T14:15:21.500695+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -3978,6 +3988,734 @@
       ],
       "description_available": true,
       "description_excerpt": "About Dashlane Dashlane is transforming credential security for the modern enterprise. Built on the Dashlane Secure Cloud and powered by a proprietary AI model, the Dashlane Omnix®"
+    },
+    {
+      "id": "Converteo:8845286",
+      "company": "Converteo",
+      "title": "Digital Marketing / CRM Consultant, North America",
+      "url": "https://jobs.converteo.com/en/jobs/8845286-digital-marketing-crm-consultant-north-america",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '30 Adelaide St E', 'addressLocality': 'Toronto', 'postalCode': 'M5C 3G6', 'addressCountry': 'CA', 'addressRegion': 'Canada', '@type': 'PostalAddress'}}]",
+      "published_at": "2026-12-05T00:18:52+01:00",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "MarTech / CRM / GEO"
+      ],
+      "skills": [
+        "MarTech",
+        "CRM"
+      ],
+      "description_available": true,
+      "description_excerpt": "About Converteo Converteo is a leading hybrid consultancy specializing in data, AI, and digital transformation. We operate at the intersection of business strategy and cutting-edge"
+    },
+    {
+      "id": "Converteo:2265555",
+      "company": "Converteo",
+      "title": "Consultant SEO / GEO confirmé H/F - CDI",
+      "url": "https://jobs.converteo.com/jobs/2265555-consultant-seo-geo-confirme-h-f-cdi",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
+      "published_at": "2022-12-01T19:13:55+01:00",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "MarTech / CRM / GEO"
+      ],
+      "skills": [
+        "CRM",
+        "MMM",
+        "SEO",
+        "GA4",
+        "Tracking",
+        "CRO",
+        "GEO"
+      ],
+      "description_available": true,
+      "description_excerpt": "Description de l’entreprise Converteo est une société de conseil et de services technologiques qui pilote la transformation de ses clients grâce à la Data, l’IA et l’Agentique. De "
+    },
+    {
+      "id": "Converteo:2267837",
+      "company": "Converteo",
+      "title": "Consultant CRM H/F - CDI",
+      "url": "https://jobs.converteo.com/jobs/2267837-consultant-crm-h-f-cdi",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
+      "published_at": "2022-12-02T14:36:39+01:00",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "MarTech / CRM / GEO"
+      ],
+      "skills": [
+        "CRM",
+        "MMM",
+        "CRO"
+      ],
+      "description_available": true,
+      "description_excerpt": "Description de l'entreprise Converteo est une société de conseil et de services technologiques qui pilote la transformation de ses clients grâce à la Data, l'IA et l'Agentique. De "
+    },
+    {
+      "id": "Converteo:8103880",
+      "company": "Converteo",
+      "title": "Consultant Senior Modélisation Marketing Mix Modeling H/F - CDI",
+      "url": "https://jobs.converteo.com/jobs/8103880-consultant-senior-modelisation-marketing-mix-modeling-h-f-cdi",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
+      "published_at": "2026-07-21T15:23:27+02:00",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "MMM",
+        "Python"
+      ],
+      "description_available": true,
+      "description_excerpt": "Description de l'entreprise Converteo est une société de conseil et de services technologiques qui pilote la transformation de ses clients grâce à la Data, l'IA et l'Agentique. De "
+    },
+    {
+      "id": "Converteo:8655388",
+      "company": "Converteo",
+      "title": "Lead MarTech F/H",
+      "url": "https://jobs.converteo.com/jobs/8655388-lead-martech-f-h",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
+      "published_at": "2026-11-03T09:09:58+01:00",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "MarTech / CRM / GEO"
+      ],
+      "skills": [
+        "MarTech",
+        "CRM",
+        "SQL",
+        "BigQuery",
+        "CRO"
+      ],
+      "description_available": true,
+      "description_excerpt": "Description de l'entreprise Converteo est une société de conseil et de services technologiques qui pilote la transformation de ses clients grâce à la Data, l'IA et l'Agentique. De "
+    },
+    {
+      "id": "Keyrus:1118631",
+      "company": "Keyrus",
+      "title": "IA Engineer Sénior (H/F/NB)",
+      "url": "https://jobs.keyrus.fr/jobs/1118631-ia-engineer-senior-h-f-nb",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '157 Rue Anatole France', 'addressLocality': 'Levallois-Perret', 'postalCode': '92300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
+      "published_at": "2021-03-23T09:21:58+01:00",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "IA générative"
+      ],
+      "description_available": true,
+      "description_excerpt": "Qui sommes-nous ? Une success story dans la Data et le Digital ! Notre mission : Concevoir et déployer des projets à forte valeur ajoutée afin d’améliorer la performance et la comp"
+    },
+    {
+      "id": "Keyrus:1152310",
+      "company": "Keyrus",
+      "title": "Data Engineer Snowflake Senior (H/F/NB)",
+      "url": "https://jobs.keyrus.fr/jobs/1152310-data-engineer-snowflake-senior-h-f-nb",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '157 Rue Anatole France', 'addressLocality': 'Levallois-Perret', 'postalCode': '92300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
+      "published_at": "2023-06-09T00:00:00+02:00",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "BigQuery",
+        "Python",
+        "JavaScript"
+      ],
+      "description_available": true,
+      "description_excerpt": "Qui sommes-nous ? Une success story dans la Data et le Digital ! Notre mission ? Des projets à forte valeur ajoutée pour accroître la performance et la compétitivité des entreprise"
+    },
+    {
+      "id": "Keyrus:1691450",
+      "company": "Keyrus",
+      "title": "Data Analyst expérimenté (H/F/NB)",
+      "url": "https://jobs.keyrus.fr/jobs/1691450-data-analyst-experimente-h-f-nb",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '235 Rue Denis Papin, Le Tourillon Bât. C', 'addressLocality': 'Aix-en-Provence', 'postalCode': '13290', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
+      "published_at": "2022-04-04T16:26:46+02:00",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "CRO",
+        "Data / IA"
+      ],
+      "skills": [],
+      "description_available": true,
+      "description_excerpt": "Qui sommes-nous ? Une success story dans la Data et le Digital ! Notre mission ? Des projets à forte valeur ajoutée pour accroître la performance et la compétitivité des entreprise"
+    },
+    {
+      "id": "Keyrus:2177532",
+      "company": "Keyrus",
+      "title": "Cloud Data Engineer (H/F/NB)",
+      "url": "https://jobs.keyrus.fr/jobs/2177532-cloud-data-engineer-h-f-nb",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '157 Rue Anatole France', 'addressLocality': 'Levallois-Perret', 'postalCode': '92300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
+      "published_at": "2023-06-09T00:00:00+02:00",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true,
+      "description_excerpt": "Pourquoi rejoindre Keyrus aujourd'hui ? Keyrus est un groupe international de 2 800 consultants et experts présents dans 28 pays , porté par une conviction forte : ce n'est pas l'i"
+    },
+    {
+      "id": "Keyrus:2177536",
+      "company": "Keyrus",
+      "title": "Data Engineer DataBricks (H/F/NB)",
+      "url": "https://jobs.keyrus.fr/jobs/2177536-data-engineer-databricks-h-f-nb",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '157 Rue Anatole France', 'addressLocality': 'Levallois-Perret', 'postalCode': '92300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
+      "published_at": "2022-10-29T22:03:29+02:00",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true,
+      "description_excerpt": "Qui sommes-nous ? Une success story dans la Data et le Digital ! Notre mission ? Des projets à forte valeur ajoutée pour accroître la performance et la compétitivité des entreprise"
+    },
+    {
+      "id": "Keyrus:8041731",
+      "company": "Keyrus",
+      "title": "Data Engineer (H/F/NB)",
+      "url": "https://jobs.keyrus.fr/jobs/8041731-data-engineer-h-f-nb",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '157 Rue Anatole France', 'addressLocality': 'Levallois-Perret', 'postalCode': '92300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
+      "published_at": "2026-07-08T17:52:13+02:00",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "BigQuery",
+        "Python",
+        "Prototypage",
+        "IA générative"
+      ],
+      "description_available": true,
+      "description_excerpt": "Pourquoi rejoindre Keyrus aujourd'hui ? Keyrus est un groupe international de 2 800 consultants et experts présents dans 28 pays , porté par une conviction forte : ce n'est pas l'i"
+    },
+    {
+      "id": "Keyrus:8041734",
+      "company": "Keyrus",
+      "title": "AI Engineer (H/F/NB)",
+      "url": "https://jobs.keyrus.fr/jobs/8041734-ai-engineer-h-f-nb",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '157 Rue Anatole France', 'addressLocality': 'Levallois-Perret', 'postalCode': '92300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
+      "published_at": "2026-07-08T17:52:18+02:00",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "CRM",
+        "SQL",
+        "BigQuery",
+        "Python",
+        "Prototypage",
+        "IA générative"
+      ],
+      "description_available": true,
+      "description_excerpt": "Pourquoi rejoindre Keyrus aujourd'hui ? Keyrus est un groupe international de 2 800 consultants et experts présents dans 28 pays , porté par une conviction forte : ce n'est pas l'i"
+    },
+    {
+      "id": "Keyrus:8071910",
+      "company": "Keyrus",
+      "title": "Consultant expérimenté Fabric (H/F/NB)",
+      "url": "https://jobs.keyrus.fr/jobs/8071910-consultant-experimente-fabric-h-f-nb",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '235 Rue Denis Papin, Le Tourillon Bât. C', 'addressLocality': 'Aix-en-Provence', 'postalCode': '13290', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': '400 Avenue de Roumanille - B.P. 309', 'addressLocality': 'Sophia-Antipolis', 'postalCode': '06906', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
+      "published_at": "2026-07-15T13:27:48+02:00",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "CRO"
+      ],
+      "skills": [
+        "SQL",
+        "Data Quality",
+        "Python",
+        "Power BI"
+      ],
+      "description_available": true,
+      "description_excerpt": "Pourquoi rejoindre Keyrus aujourd'hui ? Keyrus est un groupe international de 2 800 consultants et experts présents dans 28 pays , porté par une conviction forte : ce n'est pas l'i"
+    },
+    {
+      "id": "Keyrus:8241063",
+      "company": "Keyrus",
+      "title": "Data analyst H/F/NB",
+      "url": "https://jobs.keyrus.fr/jobs/8241063-data-analyst-h-f-nb",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': 'Hangar 15, Quai des Chartrons (Now Coworking)', 'addressLocality': 'Bordeaux', 'postalCode': '33300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': \"2 Rue de l'Allier (Vacouva)\", 'addressLocality': 'Nantes', 'postalCode': '44000', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
+      "published_at": "2026-08-19T12:38:30+02:00",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "BigQuery",
+        "Python",
+        "Power BI"
+      ],
+      "description_available": true,
+      "description_excerpt": "Pourquoi rejoindre Keyrus aujourd'hui ? Keyrus est un groupe international de 2 800 consultants et experts présents dans 28 pays, porté par une conviction forte : ce n'est pas l'in"
+    },
+    {
+      "id": "Keyrus:8367235",
+      "company": "Keyrus",
+      "title": "Data Engineer Databricks (H/F/NB)",
+      "url": "https://jobs.keyrus.fr/jobs/8367235-data-engineer-databricks-h-f-nb",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '235 Rue Denis Papin, Le Tourillon Bât. C', 'addressLocality': 'Aix-en-Provence', 'postalCode': '13290', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': '400 Avenue de Roumanille - B.P. 309', 'addressLocality': 'Sophia-Antipolis', 'postalCode': '06906', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
+      "published_at": "2026-09-11T15:27:08+02:00",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true,
+      "description_excerpt": "Qui sommes-nous ? Une success story dans la Data et le Digital ! Notre mission ? Des projets à forte valeur ajoutée pour accroître la performance et la compétitivité des entreprise"
+    },
+    {
+      "id": "NEXTON:744000161786060",
+      "company": "NEXTON",
+      "title": "Développeur Microsoft Dynamics 365 CRM H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000161786060",
+      "location": "Paris",
+      "published_at": "2026-11-16T11:40:18.289Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "MarTech / CRM / GEO"
+      ],
+      "skills": [
+        "CRM",
+        "JavaScript",
+        "IA générative"
+      ],
+      "description_available": true,
+      "description_excerpt": "Qui sommes-nous ? Rejoindre NEXTON, c'est intégrer une entreprise où convergent l'esprit d'un cabinet de conseil, la créativité d'une Factory et la dynamique d'une ESN ! Grâce à no"
+    },
+    {
+      "id": "NEXTON:744000154379899",
+      "company": "NEXTON",
+      "title": "Chef de projet CRM & Engagement H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000154379899",
+      "location": "Paris",
+      "published_at": "2026-10-08T08:55:30.868Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "MarTech / CRM / GEO"
+      ],
+      "skills": [
+        "CRM"
+      ],
+      "description_available": true,
+      "description_excerpt": "Qui sommes-nous ? Rejoindre NEXTON, c'est intégrer une entreprise où convergent l'esprit d'un cabinet de conseil, la créativité d'une agence et la dynamique d'une ESN ! Grâce à not"
+    },
+    {
+      "id": "NEXTON:744000151546029",
+      "company": "NEXTON",
+      "title": "Chef de projet CRM H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000151546029",
+      "location": "Paris",
+      "published_at": "2026-09-24T07:31:48.218Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "MarTech / CRM / GEO"
+      ],
+      "skills": [
+        "CRM"
+      ],
+      "description_available": true,
+      "description_excerpt": "Qui sommes-nous ? Rejoindre NEXTON, c'est intégrer une entreprise où convergent l'esprit d'un cabinet de conseil, la créativité d'une Factory et la dynamique d'une ESN ! Grâce à no"
+    },
+    {
+      "id": "Talan:744000160886284",
+      "company": "Talan",
+      "title": "Consultant Senior / Chef de projet CRM",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000160886284",
+      "location": "Paris",
+      "published_at": "2026-11-10T14:14:25.506Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "MarTech / CRM / GEO"
+      ],
+      "skills": [
+        "CRM",
+        "Privacy"
+      ],
+      "description_available": true,
+      "description_excerpt": "Talan est un groupe international de conseil et d’expertise technologique en forte croissance, présent sur plusieurs continents. Nous accompagnons les entreprises dans leurs transf"
+    },
+    {
+      "id": "Talan:744000157084090",
+      "company": "Talan",
+      "title": "Consultant Technique Senior Microsoft Dynamics CRM  H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000157084090",
+      "location": "Montpellier",
+      "published_at": "2026-10-22T09:43:45.185Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "MarTech / CRM / GEO"
+      ],
+      "skills": [
+        "CRM",
+        "JavaScript",
+        "Power BI"
+      ],
+      "description_available": true,
+      "description_excerpt": "Talan est un groupe international de conseil et d’expertise technologique en forte croissance, présent sur plusieurs continents. Nous accompagnons les entreprises dans leurs transf"
+    },
+    {
+      "id": "Talan:744000155040168",
+      "company": "Talan",
+      "title": "Chef de projet expérimenté - Mobilité / Transport intelligent F/H",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000155040168",
+      "location": "Lyon",
+      "published_at": "2026-10-12T14:27:29.879Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "CRO"
+      ],
+      "skills": [],
+      "description_available": true,
+      "description_excerpt": "Le groupe Coexya, leader du numérique et multi-spécialiste (conseil, intégration & développement), compte plus de 950 collaborateurs présents sur les sites de Lyon, Paris, Rennes, "
+    },
+    {
+      "id": "Talan:744000150969330",
+      "company": "Talan",
+      "title": "Expert Microsoft Dynamics 365 CRM",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000150969330",
+      "location": "Paris",
+      "published_at": "2026-09-22T08:49:03.015Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "MarTech / CRM / GEO"
+      ],
+      "skills": [
+        "CRM",
+        "JavaScript",
+        "Power BI"
+      ],
+      "description_available": true,
+      "description_excerpt": "Talan est un groupe international de conseil et d’expertises technologiques qui accélère la transformation de ses clients par les leviers de l'innovation, la technologie et la data"
+    },
+    {
+      "id": "Talan:744000150967710",
+      "company": "Talan",
+      "title": "Consultant Technique Microsoft Dynamics CRM - H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000150967710",
+      "location": "Paris",
+      "published_at": "2026-09-22T08:42:31.440Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "MarTech / CRM / GEO"
+      ],
+      "skills": [
+        "CRM"
+      ],
+      "description_available": true,
+      "description_excerpt": "Talan est un groupe international de conseil et d’expertises technologiques qui accélère la transformation de ses clients par les leviers de l'innovation, la technologie et la data"
+    },
+    {
+      "id": "Talan:744000148765379",
+      "company": "Talan",
+      "title": "Consultant SAP Finance/Controlling expérimenté- H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000148765379",
+      "location": "Lyon",
+      "published_at": "2026-09-10T12:39:25.403Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "CRO"
+      ],
+      "skills": [],
+      "description_available": true,
+      "description_excerpt": "Talan est un groupe international de conseil et d’expertise technologique en forte croissance, présent sur plusieurs continents. Nous accompagnons les entreprises dans leurs transf"
+    },
+    {
+      "id": "Talan:744000148763546",
+      "company": "Talan",
+      "title": "Consultant SAP Finance/Controlling expérimenté- H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000148763546",
+      "location": "Bordeaux",
+      "published_at": "2026-09-10T12:38:41.403Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "CRO"
+      ],
+      "skills": [],
+      "description_available": true,
+      "description_excerpt": "Talan est un groupe international de conseil et d’expertise technologique en forte croissance, présent sur plusieurs continents. Nous accompagnons les entreprises dans leurs transf"
+    },
+    {
+      "id": "Talan:744000148764950",
+      "company": "Talan",
+      "title": "Consultant SAP Finance/Controlling expérimenté- H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000148764950",
+      "location": "Nantes",
+      "published_at": "2026-09-10T12:38:08.071Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "CRO"
+      ],
+      "skills": [],
+      "description_available": true,
+      "description_excerpt": "Talan est un groupe international de conseil et d’expertise technologique en forte croissance, présent sur plusieurs continents. Nous accompagnons les entreprises dans leurs transf"
+    },
+    {
+      "id": "Talan:744000148761565",
+      "company": "Talan",
+      "title": "Consultant SAP Finance/Controlling expérimenté- H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000148761565",
+      "location": "Toulouse",
+      "published_at": "2026-09-10T12:37:18.608Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "CRO"
+      ],
+      "skills": [],
+      "description_available": true,
+      "description_excerpt": "Talan est un groupe international de conseil et d’expertise technologique en forte croissance, présent sur plusieurs continents. Nous accompagnons les entreprises dans leurs transf"
+    },
+    {
+      "id": "Talan:744000148764549",
+      "company": "Talan",
+      "title": "Consultant SAP Finance/Controlling expérimenté- H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000148764549",
+      "location": "Lille",
+      "published_at": "2026-09-10T12:36:54.916Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "CRO"
+      ],
+      "skills": [],
+      "description_available": true,
+      "description_excerpt": "Talan est un groupe international de conseil et d’expertise technologique en forte croissance, présent sur plusieurs continents. Nous accompagnons les entreprises dans leurs transf"
+    },
+    {
+      "id": "Talan:744000148763919",
+      "company": "Talan",
+      "title": "Consultant SAP Finance/Controlling expérimenté- H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000148763919",
+      "location": "Paris",
+      "published_at": "2026-09-10T12:34:40.166Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "CRO"
+      ],
+      "skills": [],
+      "description_available": true,
+      "description_excerpt": "Talan est un groupe international de conseil et d’expertise technologique en forte croissance, présent sur plusieurs continents. Nous accompagnons les entreprises dans leurs transf"
+    },
+    {
+      "id": "Talan:744000143261427",
+      "company": "Talan",
+      "title": "Développeur Java expérimenté F/H",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000143261427",
+      "location": "Lyon",
+      "published_at": "2026-08-13T08:56:04.741Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "CRO"
+      ],
+      "skills": [],
+      "description_available": true,
+      "description_excerpt": "Le groupe Coexya, leader du numérique et multi-spécialiste (conseil, intégration & développement), compte plus de 950 collaborateurs présents sur les sites de Lyon, Paris, Rennes, "
+    },
+    {
+      "id": "Talan:744000139988758",
+      "company": "Talan",
+      "title": "Chef de Projet ECM expérimenté - Expert F/H",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000139988758",
+      "location": "Paris",
+      "published_at": "2026-07-27T12:10:28.301Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "CRO"
+      ],
+      "skills": [],
+      "description_available": true,
+      "description_excerpt": "Le groupe Coexya , acteur indépendant du numérique et multi spécialiste (conseil, intégration & software), compte plus de 1 000 collaborateurs et accompagne les entreprises et orga"
+    },
+    {
+      "id": "Talan:744000139988498",
+      "company": "Talan",
+      "title": "Développeur FME expérimenté F/H",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000139988498",
+      "location": "Paris",
+      "published_at": "2026-07-27T12:07:56.326Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "CRO"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true,
+      "description_excerpt": "Le groupe Coexya , leader du numérique et multi-spécialiste (conseil, intégration & développement), compte plus de 950 collaborateurs présents sur les sites de Lyon, Paris, Rennes,"
+    },
+    {
+      "id": "Talan:744000139598252",
+      "company": "Talan",
+      "title": "Développeur géomaticien FME expérimenté F/H",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000139598252",
+      "location": "Lyon",
+      "published_at": "2026-07-24T12:52:27.487Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "CRO"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true,
+      "description_excerpt": "Le groupe Coexya, leader du numérique et multi-spécialiste (conseil, intégration & développement), compte plus de 950 collaborateurs présents sur les sites de Lyon, Paris, Rennes, "
+    },
+    {
+      "id": "Talan:744000135494789",
+      "company": "Talan",
+      "title": "Consultant Technique Microsoft Dynamics CRM - H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000135494789",
+      "location": "Toulouse",
+      "published_at": "2026-07-02T12:50:25.770Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "MarTech / CRM / GEO"
+      ],
+      "skills": [
+        "CRM"
+      ],
+      "description_available": true,
+      "description_excerpt": "Talan est un groupe international de conseil en transformation et en innovation par la technologie, créé en 2002. Nos 5000 consultantes et consultants partagent à travers le monde "
+    },
+    {
+      "id": "Talan:744000133632894",
+      "company": "Talan",
+      "title": "Ingénieur d'affaires SAP Expérimenté",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000133632894",
+      "location": "Nantes",
+      "published_at": "2026-06-23T15:05:50.075Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "CRO"
+      ],
+      "skills": [],
+      "description_available": true,
+      "description_excerpt": "Talan est un groupe international de conseil et d’expertise technologique en forte croissance, présent sur plusieurs continents. Nous accompagnons les entreprises dans leurs transf"
+    },
+    {
+      "id": "Talan:744000126993139",
+      "company": "Talan",
+      "title": "Consultant Technique Microsoft Dynamics CRM - H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000126993139",
+      "location": "Montpellier",
+      "published_at": "2026-05-18T13:01:40.424Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "MarTech / CRM / GEO"
+      ],
+      "skills": [
+        "CRM"
+      ],
+      "description_available": true,
+      "description_excerpt": "Talan est un groupe international de conseil en transformation et en innovation par la technologie, créé en 2002. Nos 5000 consultantes et consultants partagent à travers le monde "
+    },
+    {
+      "id": "Talan:744000119587487",
+      "company": "Talan",
+      "title": "Lead Technique Microsoft Dynamics CRM - H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000119587487",
+      "location": "Paris",
+      "published_at": "2026-04-09T12:13:25.407Z",
+      "first_seen": "2026-12-07T14:28:55.652201+00:00",
+      "last_seen": "2026-12-07T14:28:55.652201+00:00",
+      "active": true,
+      "lanes": [
+        "MarTech / CRM / GEO"
+      ],
+      "skills": [
+        "CRM",
+        "JavaScript",
+        "Power BI"
+      ],
+      "description_available": true,
+      "description_excerpt": "Talan est un groupe international de conseil et d’expertises technologiques qui accélère la transformation de ses clients par les leviers de l'innovation, la technologie et la data"
     }
   ]
 }

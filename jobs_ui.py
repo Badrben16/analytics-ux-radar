@@ -41,7 +41,7 @@ def render_jobs():
     search=st.text_input("Rechercher un poste, une entreprise ou une compétence",placeholder="Product Designer, Converteo, Figma…").casefold()
     cutoff=(datetime.now(timezone.utc)-timedelta(days=days)) if days else None
     affinity={
-        "Analytics / Tracking":{"GA4","BigQuery","Server-side","Tracking","Data Quality","Tealium","GTM","Piano Analytics","Contentsquare","Amplitude","Mixpanel","MMM","GEO"},
+        "Analytics / Tracking":{"GA4","BigQuery","Server-side","Tracking","Data Quality","Tealium","GTM","Piano Analytics","Contentsquare","Amplitude","Mixpanel","MMM","GEO","MarTech","CRO","A/B Testing","Expérimentation","Google Analytics","Adobe Analytics"},
         "UX / UI / Design":{"Figma","Design System","UX Research","Accessibilité","Prototypage","Service Design"},
         "CRO":{"CRO","A/B Testing","Kameleoon","AB Tasty"},
         "Product":{"Product Discovery","Amplitude","Mixpanel"},
@@ -97,7 +97,7 @@ def render_jobs():
                     if lanes and not set(lanes)&set(job["lanes"]): st.caption("Métier proche · compétences communes")
                     st.subheader(job["title"],anchor=False)
                     st.write("**Compétences :** "+(", ".join(job["skills"]) or "Non renseignées"))
-                    st.caption("Publication : "+str(job.get("published_at") or "Non renseignée")+" · Observée le "+job["first_seen"][:10])
+                    st.caption("Publication : "+str(job.get("published_at") or "Non renseignée")+" · Référencée le "+job["first_seen"][:10]+(" · "+job["source"] if job.get("source") else ""))
                     excerpt=html.unescape(job.get("description_excerpt") or "")
                     excerpt=re.sub(r"<[^>]*>"," ",excerpt)
                     excerpt=re.sub(r"\\s+"," ",excerpt).strip()
@@ -106,18 +106,21 @@ def render_jobs():
                     st.link_button("Consulter la fiche de poste originale" if job.get("active") else "Consulter la référence externe",job["url"],type="primary")
         if section=="Évolution des profils":
             st.subheader("Évolution des profils observés")
-            trend=pd.DataFrame([{"Date":pd.Timestamp(j["first_seen"]).tz_convert("Europe/Paris").tz_localize(None).normalize(),"Métier":lane} for j in rows for lane in j["lanes"]])
+            basis=st.radio("Axe temporel",["Date de publication connue","Première observation automatique"],horizontal=True,key="trend_basis")
+            field="published_at" if basis=="Date de publication connue" else "first_seen"
+            dated=[(j,pd.to_datetime(j.get(field),utc=True,errors="coerce")) for j in rows if field=="published_at" or not j.get("source")]
+            trend=pd.DataFrame([{"Date":dt.tz_convert("Europe/Paris").tz_localize(None).normalize(),"Métier":lane} for j,dt in dated if not pd.isna(dt) for lane in j["lanes"]],columns=["Date","Métier"])
             daily=trend.groupby(["Date","Métier"]).size().reset_index(name="Nouvelles offres")
             dates=sorted(daily["Date"].unique())
             if len(dates)<2:
-                st.info("Une seule journée de collecte disponible pour ces filtres. Une courbe nécessite au moins deux dates réelles.")
+                st.info("Moins de deux dates connues pour ces filtres. Une courbe nécessite au moins deux dates réelles.")
                 st.dataframe(daily,hide_index=True)
             else:
                 grid=pd.MultiIndex.from_product([dates,sorted(daily["Métier"].unique())],names=["Date","Métier"])
                 daily=daily.set_index(["Date","Métier"]).reindex(grid,fill_value=0).reset_index()
-                chart=alt.Chart(daily).mark_line(point=False,strokeWidth=3).encode(x=alt.X("Date:T",title="Première observation"),y=alt.Y("Nouvelles offres:Q",title="Nouvelles offres",scale=alt.Scale(zero=True)),color=alt.Color("Métier:N"),tooltip=["Date:T","Métier:N","Nouvelles offres:Q"]).interactive()
+                chart=alt.Chart(daily).mark_line(point=False,strokeWidth=3).encode(x=alt.X("Date:T",title=basis),y=alt.Y("Nouvelles offres:Q",title="Nouvelles offres",scale=alt.Scale(zero=True)),color=alt.Color("Métier:N"),tooltip=["Date:T","Métier:N","Nouvelles offres:Q"]).interactive()
                 st.altair_chart(chart,use_container_width=True)
-            st.caption("Nouvelles offres par date de première observation, et non par date de publication. Seules les dates avec des offres dans ce périmètre sont tracées. Une offre peut relever de plusieurs métiers. Désactive le filtre des offres actives pour inclure les offres archivées.")
+            st.caption("Les courbes représentent uniquement les annonces connues dans le corpus, pas le volume exhaustif de recrutements. Les dates absentes ne sont pas inventées. Une offre peut relever de plusieurs métiers.")
         if section=="Formations recommandées":
             st.subheader("Formations proposées selon les offres")
             for m in recommend_modules([selected] if counts and selected!="Toutes les compétences" else [s for s,n in counts.most_common()],limit=6):

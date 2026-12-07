@@ -20,13 +20,15 @@ SOURCES = [
 ]
 WATCH = ["Hub’Sales","Elevate","Equancy / DigitaLinkers","Cartelis","Optimal Ways","UX-Republic","Usabilis","Niji","frog","Accenture Song","Sia Experience","LunaWeb","Scalian"]
 ROLES = {
-    "UX / UI / Design": r"ux|ui|product design|service design|design system|user research|designer|ergonom",
-    "Analytics / Tracking": r"analytics|web analyst|digital analyst|tracking|tagging|measurement|product analyst",
-    "CRO": r"\bcro\b|conversion|experiment",
-    "Product": r"product manager|product owner|product lead",
-    "Data / IA": r"data analyst|data engineer|data scientist|ai engineer|ia engineer|machine learning|consultant data|consultant ia",
+    "UX / UI / Design": r"\bux\b|\bui\b|product design|service design|design system|user research|designer|ergonom|product builder",
+    "Analytics / Tracking": r"analytics|web analyst|digital analyst|tracking|tagging|measurement|product analyst|mesure d.audience",
+    "CRO": r"\bcro\b|conversion|experiment|expériment",
+    "Product": r"product manager|product owner|product lead|product builder|chef de produit",
+    "Data / IA": r"data analyst|data engineer|data scientist|ai engineer|ia engineer|machine learning|consultant data|consultant ia|modélisation|marketing mix modeling|\bmmm\b",
+    "MarTech / CRM / GEO": r"martech|\bcrm\b|\bgeo\b|\bseo\b|digital marketing|marketing automation",
 }
 SKILLS = {
+    "MarTech": r"martech|marketing technolog", "CRM": r"\bcrm\b", "MMM": r"marketing mix modeling|\bmmm\b|modélisation marketing", "Air360": r"air360", "SEO": r"\bseo\b",
     "GA4": r"\bga4\b|google analytics", "SQL": r"\bsql\b", "BigQuery": r"\bbigquery\b",
     "Server-side": r"server.side|côté serveur", "Tracking": r"\btracking\b|tagging|plan de marquage",
     "Data Quality": r"data quality|qualité des données", "Privacy": r"rgpd|gdpr|privacy|first.party",
@@ -80,9 +82,20 @@ def collect(kind, slug):
             r.raise_for_status()
             return BeautifulSoup(r.text,"html.parser")
         links=set()
-        for a in page(base+"/jobs").select("a[href]"):
-            u=urljoin(base,a["href"])
-            if urlparse(u).netloc==slug and re.search(r"/jobs/\d+",urlparse(u).path): links.add(u.split("?")[0])
+        # Follow listing pagination and canonicalize localized links by job ID.
+        listing=base+"/jobs"
+        by_id={}
+        for number in range(1,21):
+            before=len(by_id)
+            soup=page(listing if number==1 else listing+"?page="+str(number))
+            for a in soup.select("a[href]"):
+                u=urljoin(base,a["href"])
+                match=re.search(r"/jobs/(\d+)(?:-[^/]+)?$",urlparse(u).path.rstrip("/"))
+                if urlparse(u).netloc==slug and match:
+                    canonical=base+urlparse(u).path[urlparse(u).path.index("/jobs/"):]
+                    by_id[match.group(1)]=canonical
+            if len(by_id)==before: break
+        links=set(by_id.values())
         if not links: raise ValueError("No job links detected; source requires review")
         for u in sorted(links):
             for tag in page(u).select('script[type="application/ld+json"]'):
@@ -91,14 +104,20 @@ def collect(kind, slug):
                 for j in (obj if isinstance(obj,list) else obj.get("@graph",[obj])):
                     if j.get("@type")!="JobPosting": continue
                     loc=j.get("jobLocation",{})
-                    yield u,j.get("title",""),u,j.get("description"),j.get("datePosted"),plain(loc)
+                    yield re.search(r"/jobs/(\d+)",u).group(1),j.get("title",""),u,j.get("description"),j.get("datePosted"),plain(loc)
 def load():
     if PATH.exists(): return json.loads(PATH.read_text(encoding="utf-8"))
     return {"jobs":[],"sources":[],"generated_at":None}
 def refresh():
     old=load()
     now=datetime.now(timezone.utc).isoformat()
-    jobs={j["id"]:j for j in old["jobs"]}
+    jobs={}
+    teamtailor_companies={company for company,kind,slug in SOURCES if kind=="teamtailor"}
+    for j in old["jobs"]:
+        if j["company"] in teamtailor_companies:
+            match=re.search(r"/jobs/(\d+)",j.get("url",""))
+            if match: j={**j,"id":j["company"]+":"+match.group(1)}
+        jobs[j["id"]]=j
     status=[]
     for company,kind,slug in SOURCES:
         seen=set()

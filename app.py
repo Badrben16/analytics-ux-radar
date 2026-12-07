@@ -227,14 +227,14 @@ with st.sidebar:
     logo=Path(__file__).resolve().parent/"assets"/"ace_logo.svg"
     st.markdown('<img alt="ACE by Orange Business" style="width:100%;height:auto;max-width:290px;display:block;margin:0 0 16px" src="data:image/svg+xml;base64,'+base64.b64encode(logo.read_bytes()).decode()+'">',unsafe_allow_html=True)
     st.markdown("## RadarV369")
-    st.caption("Veille & Upskilling · V6")
+    st.caption("Veille & Upskilling · V7")
     page=st.radio("Navigation",["Jobs & Concurrents","Web Analytics","UX / UI","CRO & Convergence","Formations","Évolution métiers","Trends","Sources & mises à jour","À propos du Radar"],label_visibility="collapsed")
     st.divider()
     if st.button("Actualiser les données",use_container_width=True):
         snapshot.clear()
         st.rerun()
     st.link_button("Collectes automatiques", "https://github.com/Badrben16/analytics-ux-radar/actions")
-    st.caption("V6 · données actualisées au rechargement, cache 5 min.")
+    st.caption("V7 · données actualisées au rechargement, cache 5 min.")
 if page=="Jobs & Concurrents":
     from jobs_ui import render_jobs
     render_jobs()

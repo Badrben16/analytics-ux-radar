@@ -42,7 +42,7 @@ SKILLS = {
     "Amplitude": r"\bamplitude\b", "Mixpanel": r"mixpanel", "Power BI": r"power bi",
 }
 def plain(s):
-    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]*>", " ", str(s or "")))).strip()
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]*>", " ", html.unescape(str(s or "")))).strip()
 def get(url, **params):
     r=requests.get(url, params=params, timeout=20, headers={"User-Agent":"RadarV369/3.0"})
     r.raise_for_status()

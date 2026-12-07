@@ -29,14 +29,14 @@ def _clean_html(value: str | None) -> str:
 
 def _parse_date(value: str | None) -> str:
     if not value:
-        return datetime.now(timezone.utc).isoformat()
+        return ""
     try:
         dt = date_parser.parse(value)
         if not dt.tzinfo:
             dt = dt.replace(tzinfo=timezone.utc)
         return dt.astimezone(timezone.utc).isoformat()
     except Exception:
-        return datetime.now(timezone.utc).isoformat()
+        return ""
 
 
 def _domain(url: str) -> str:
@@ -243,10 +243,10 @@ def scan_github_releases(max_per_repo: int = 3) -> list[dict]:
 
 
 def dedupe(items: Iterable[dict]) -> list[dict]:
-    best: dict[str, dict] = {}
+    best: dict[tuple[str, str], dict] = {}
     for item in items:
         title_key = re.sub(r"[^a-z0-9]+", "", item.get("title", "").lower())[:220]
-        key = title_key or item.get("url", "")
+        key = (item.get("lane", ""), title_key or item.get("url", ""))
         if not key:
             continue
         current = best.get(key)

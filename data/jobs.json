@@ -1,0 +1,3785 @@
+{
+  "generated_at": "2026-12-07T12:38:33.615845+00:00",
+  "sources": [
+    {
+      "company": "Artefact",
+      "status": "OK",
+      "count": 9
+    },
+    {
+      "company": "fifty-five",
+      "status": "OK",
+      "count": 19
+    },
+    {
+      "company": "Converteo",
+      "status": "OK",
+      "count": 11
+    },
+    {
+      "company": "Keyrus",
+      "status": "OK",
+      "count": 6
+    },
+    {
+      "company": "Hubvisory",
+      "status": "OK",
+      "count": 16
+    },
+    {
+      "company": "NEXTON",
+      "status": "OK",
+      "count": 60
+    },
+    {
+      "company": "Talan",
+      "status": "OK",
+      "count": 72
+    },
+    {
+      "company": "VO2 Group",
+      "status": "Erreur / à vérifier",
+      "detail": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/vo2group?mode=json"
+    },
+    {
+      "company": "Dashlane",
+      "status": "OK",
+      "count": 5
+    }
+  ],
+  "jobs": [
+    {
+      "id": "Artefact:8810222002",
+      "company": "Artefact",
+      "title": "CDI - AI Designer  Motion & Génératif  - Artefact 3000 - Paris",
+      "url": "https://job-boards.greenhouse.io/artefactjobs/jobs/8810222002",
+      "location": "9th arrondissement of Paris, 75009, Paris, France",
+      "published_at": null,
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Artefact:8956071002",
+      "company": "Artefact",
+      "title": "CDI - AI Engineer Manager - Paris",
+      "url": "https://job-boards.greenhouse.io/artefactjobs/jobs/8956071002",
+      "location": "9th arrondissement of Paris, 75009, Paris, France",
+      "published_at": null,
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Artefact:8952118002",
+      "company": "Artefact",
+      "title": "CDI - Context & Analytics Engineer Manager - Paris",
+      "url": "https://job-boards.greenhouse.io/artefactjobs/jobs/8952118002",
+      "location": "9th arrondissement of Paris, 75009, Paris, France",
+      "published_at": null,
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [
+        "SQL",
+        "BigQuery",
+        "Data Quality",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Artefact:8956073002",
+      "company": "Artefact",
+      "title": "CDI - Senior AI Engineer - Paris",
+      "url": "https://job-boards.greenhouse.io/artefactjobs/jobs/8956073002",
+      "location": "9th arrondissement of Paris, 75009, Paris, France",
+      "published_at": null,
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Artefact:8952111002",
+      "company": "Artefact",
+      "title": "CDI - Senior Context & Analytics Engineer - Paris",
+      "url": "https://job-boards.greenhouse.io/artefactjobs/jobs/8952111002",
+      "location": "9th arrondissement of Paris, 75009, Paris, France",
+      "published_at": null,
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [
+        "SQL",
+        "BigQuery",
+        "Data Quality",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Artefact:8830088002",
+      "company": "Artefact",
+      "title": "CDI - Senior Talent Acquisition Specialist - Strategy & Consulting - Paris",
+      "url": "https://job-boards.greenhouse.io/artefactjobs/jobs/8830088002",
+      "location": "9th arrondissement of Paris, 75009, Paris, France",
+      "published_at": null,
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Artefact:8785637002",
+      "company": "Artefact",
+      "title": "Data Scientist Intern - Paris",
+      "url": "https://job-boards.greenhouse.io/artefactjobs/jobs/8785637002",
+      "location": "9th arrondissement of Paris, 75009, Paris, France",
+      "published_at": null,
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Artefact:8795539002",
+      "company": "Artefact",
+      "title": "Intern Data Analyst - Paris ",
+      "url": "https://job-boards.greenhouse.io/artefactjobs/jobs/8795539002",
+      "location": "9th arrondissement of Paris, 75009, Paris, France",
+      "published_at": null,
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Artefact:8949658002",
+      "company": "Artefact",
+      "title": "Stage – Assistant·e chargé·e de communication orienté.e contenus digitaux (F/H)",
+      "url": "https://job-boards.greenhouse.io/artefactjobs/jobs/8949658002",
+      "location": "9th arrondissement of Paris, 75009, Paris, France",
+      "published_at": null,
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "fifty-five:02118F04CB",
+      "company": "fifty-five",
+      "title": "Analytics Engineer",
+      "url": "https://apply.workable.com/j/02118F04CB",
+      "location": "London",
+      "published_at": "2026-11-12",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:D8F4443694",
+      "company": "fifty-five",
+      "title": "Data Analyst Consultant Intern (H/F)",
+      "url": "https://apply.workable.com/j/D8F4443694",
+      "location": "Paris",
+      "published_at": "2026-11-27",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:A267C0EF86",
+      "company": "fifty-five",
+      "title": "Data Engineer",
+      "url": "https://apply.workable.com/j/A267C0EF86",
+      "location": "London",
+      "published_at": "2026-11-12",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:90C9B6B1E0",
+      "company": "fifty-five",
+      "title": "Data Engineer (Data and AI)",
+      "url": "https://apply.workable.com/j/90C9B6B1E0",
+      "location": "London",
+      "published_at": "2026-10-02",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:F21A38FE9E",
+      "company": "fifty-five",
+      "title": "Digital Analytics Associate Consultant",
+      "url": "https://apply.workable.com/j/F21A38FE9E",
+      "location": "London",
+      "published_at": "2025-02-28",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:7BDBDFAA64",
+      "company": "fifty-five",
+      "title": "Digital Analytics Consultant (Piano Analytics, Google Tag Manager) H/F - Paris",
+      "url": "https://apply.workable.com/j/7BDBDFAA64",
+      "location": "Paris",
+      "published_at": "2026-12-04",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [
+        "GTM",
+        "Piano Analytics"
+      ],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:9F7BF46AC8",
+      "company": "fifty-five",
+      "title": "Digital Analytics Consultant - Geneva (H/F)",
+      "url": "https://apply.workable.com/j/9F7BF46AC8",
+      "location": "Geneva",
+      "published_at": "2026-12-04",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:0B8CB6F240",
+      "company": "fifty-five",
+      "title": "Digital Analytics Consultant - Paris (H/F)",
+      "url": "https://apply.workable.com/j/0B8CB6F240",
+      "location": "Paris",
+      "published_at": "2026-12-04",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:5E038F85EA",
+      "company": "fifty-five",
+      "title": "Digital Analytics Consultant Intern - Paris (H/F)",
+      "url": "https://apply.workable.com/j/5E038F85EA",
+      "location": "Paris",
+      "published_at": "2026-12-04",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:D7C9ACAFBA",
+      "company": "fifty-five",
+      "title": "Project Lead, Digital Marketing Analytics",
+      "url": "https://apply.workable.com/j/D7C9ACAFBA",
+      "location": "Paris",
+      "published_at": "2026-11-27",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:37C85B4E03",
+      "company": "fifty-five",
+      "title": "Project Lead, Digital Marketing Analytics",
+      "url": "https://apply.workable.com/j/37C85B4E03",
+      "location": "London",
+      "published_at": "2026-05-14",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:FDD70A633E",
+      "company": "fifty-five",
+      "title": "Senior Digital Analytics Consultant",
+      "url": "https://apply.workable.com/j/FDD70A633E",
+      "location": "London",
+      "published_at": "2026-05-21",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:FDF4D34B18",
+      "company": "fifty-five",
+      "title": "Senior Digital Analytics Consultant (H/F) Paris",
+      "url": "https://apply.workable.com/j/FDF4D34B18",
+      "location": "Paris",
+      "published_at": "2026-11-27",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:00A676FBA8",
+      "company": "fifty-five",
+      "title": "Senior Digital Analytics Consultant - Taiwan",
+      "url": "https://apply.workable.com/j/00A676FBA8",
+      "location": "Taipei",
+      "published_at": "2026-07-07",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:B5D8D1400F",
+      "company": "fifty-five",
+      "title": "Senior Digital Analytics Consultant H/F (Geneva)",
+      "url": "https://apply.workable.com/j/B5D8D1400F",
+      "location": "Geneva",
+      "published_at": "2026-12-04",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:A905D58018",
+      "company": "fifty-five",
+      "title": "Senior Digital Media Measurement Consultant",
+      "url": "https://apply.workable.com/j/A905D58018",
+      "location": "London",
+      "published_at": "2026-10-29",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:1DAB06E2BD",
+      "company": "fifty-five",
+      "title": "Senior Product Manager Data - Delivery Data & Power BI (H/F)",
+      "url": "https://apply.workable.com/j/1DAB06E2BD",
+      "location": "Paris",
+      "published_at": "2026-11-23",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Power BI"
+      ],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:9654ADBCBC",
+      "company": "fifty-five",
+      "title": "Tracking and Analytics Specialist (Web Intégrateur) H/F",
+      "url": "https://apply.workable.com/j/9654ADBCBC",
+      "location": "Geneva",
+      "published_at": "2026-09-09",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [
+        "Tracking"
+      ],
+      "description_available": false
+    },
+    {
+      "id": "fifty-five:6C9C579626",
+      "company": "fifty-five",
+      "title": "Tracking and Analytics Specialist H/F (Paris)",
+      "url": "https://apply.workable.com/j/6C9C579626",
+      "location": "Paris",
+      "published_at": "2026-10-28",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [
+        "Tracking"
+      ],
+      "description_available": false
+    },
+    {
+      "id": "Converteo:https://jobs.converteo.com/it/jobs/8817301-ai-engineering-manager-generative-agentic-ai-m-f",
+      "company": "Converteo",
+      "title": "AI Engineering Manager – Generative & Agentic AI (M/F)",
+      "url": "https://jobs.converteo.com/it/jobs/8817301-ai-engineering-manager-generative-agentic-ai-m-f",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': 'Metro-Wagner', 'addressLocality': 'Milan', 'postalCode': '20145', 'addressCountry': 'IT', 'addressRegion': 'Italia', '@type': 'PostalAddress'}}]",
+      "published_at": "2026-12-01T08:26:04+01:00",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "Privacy",
+        "Python",
+        "IA générative",
+        "IA agentique"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Converteo:https://jobs.converteo.com/jobs/3140339-senior-product-manager-h-f-cdi",
+      "company": "Converteo",
+      "title": "Senior Product Manager H/F - CDI",
+      "url": "https://jobs.converteo.com/jobs/3140339-senior-product-manager-h-f-cdi",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
+      "published_at": "2023-09-06T15:32:53+02:00",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Figma",
+        "Product Discovery",
+        "A/B Testing",
+        "IA agentique"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Converteo:https://jobs.converteo.com/jobs/3491554-ai-product-manager-h-f-cdi",
+      "company": "Converteo",
+      "title": "AI Product Manager H/F - CDI",
+      "url": "https://jobs.converteo.com/jobs/3491554-ai-product-manager-h-f-cdi",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
+      "published_at": "2024-01-04T16:19:50+01:00",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Python",
+        "Product Discovery",
+        "A/B Testing",
+        "IA agentique"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Converteo:https://jobs.converteo.com/jobs/6907429-ai-product-builder-h-f-cdi",
+      "company": "Converteo",
+      "title": "AI Product Builder H/F - CDI",
+      "url": "https://jobs.converteo.com/jobs/6907429-ai-product-builder-h-f-cdi",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
+      "published_at": "2025-12-10T10:22:18+01:00",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Prototypage",
+        "A/B Testing",
+        "IA agentique"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Converteo:https://jobs.converteo.com/jobs/7535461-consultant-tracking-et-web-analytics-h-f-cdi",
+      "company": "Converteo",
+      "title": "Consultant Tracking et Web Analytics H/F - CDI",
+      "url": "https://jobs.converteo.com/jobs/7535461-consultant-tracking-et-web-analytics-h-f-cdi",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
+      "published_at": "2026-04-09T11:26:45+02:00",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [
+        "GA4",
+        "BigQuery",
+        "Server-side",
+        "Tracking",
+        "Data Quality",
+        "Privacy",
+        "Tealium",
+        "GTM",
+        "Piano Analytics",
+        "Amplitude",
+        "Mixpanel",
+        "Power BI"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Converteo:https://jobs.converteo.com/jobs/7555499-consultant-senior-tracking-et-web-analytics-h-f-cdi",
+      "company": "Converteo",
+      "title": "Consultant Senior Tracking et Web Analytics H/F - CDI",
+      "url": "https://jobs.converteo.com/jobs/7555499-consultant-senior-tracking-et-web-analytics-h-f-cdi",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
+      "published_at": "2026-04-13T13:55:41+02:00",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [
+        "GA4",
+        "BigQuery",
+        "Server-side",
+        "Tracking",
+        "Data Quality",
+        "Privacy",
+        "Tealium",
+        "GTM",
+        "Piano Analytics",
+        "Amplitude",
+        "Mixpanel",
+        "Power BI"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Converteo:https://jobs.converteo.com/jobs/7573021-ai-engineer-h-f-stage-alternance-2027",
+      "company": "Converteo",
+      "title": "AI Engineer H/F - Stage / Alternance 2027",
+      "url": "https://jobs.converteo.com/jobs/7573021-ai-engineer-h-f-stage-alternance-2027",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
+      "published_at": "2026-04-15T14:14:37+02:00",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "Python",
+        "Prototypage",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Converteo:https://jobs.converteo.com/jobs/7808198-senior-ai-engineer-h-f-cdi",
+      "company": "Converteo",
+      "title": "Senior AI Engineer H/F - CDI",
+      "url": "https://jobs.converteo.com/jobs/7808198-senior-ai-engineer-h-f-cdi",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
+      "published_at": "2026-05-27T19:03:16+02:00",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "Python",
+        "IA générative",
+        "IA agentique"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Converteo:https://jobs.converteo.com/jobs/8460441-stage-de-fin-d-etudes-consultant-data-architecture-martech-h-f",
+      "company": "Converteo",
+      "title": "Stage de Fin d’Études – Consultant Data, Architecture & MarTech (H/F)",
+      "url": "https://jobs.converteo.com/jobs/8460441-stage-de-fin-d-etudes-consultant-data-architecture-martech-h-f",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
+      "published_at": "2026-09-25T23:14:13+02:00",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "CRO",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Converteo:https://jobs.converteo.com/jobs/8477172-senior-data-engineer-h-f-cdi",
+      "company": "Converteo",
+      "title": "Senior Data Engineer H/F - CDI",
+      "url": "https://jobs.converteo.com/jobs/8477172-senior-data-engineer-h-f-cdi",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
+      "published_at": "2026-09-30T10:08:22+02:00",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Data Quality",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Converteo:https://jobs.converteo.com/jobs/8636669-ai-engineer-h-f-cdi",
+      "company": "Converteo",
+      "title": "AI Engineer - H/F - CDI",
+      "url": "https://jobs.converteo.com/jobs/8636669-ai-engineer-h-f-cdi",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
+      "published_at": "2026-10-29T14:07:06+01:00",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "Python",
+        "IA générative",
+        "IA agentique"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Keyrus:https://jobs.keyrus.fr/jobs/8046405-data-engineer-h-f-nb",
+      "company": "Keyrus",
+      "title": "Data Engineer (H/F/NB)",
+      "url": "https://jobs.keyrus.fr/jobs/8046405-data-engineer-h-f-nb",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '79 Bd de Stalingrad', 'addressLocality': 'Villeurbanne', 'postalCode': '69100', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
+      "published_at": "2026-07-09T13:46:45+02:00",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "BigQuery",
+        "Python",
+        "Prototypage",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Keyrus:https://jobs.keyrus.fr/jobs/8046425-ai-engineer-aws-h-f-nb",
+      "company": "Keyrus",
+      "title": "AI Engineer - AWS (H/F/NB)",
+      "url": "https://jobs.keyrus.fr/jobs/8046425-ai-engineer-aws-h-f-nb",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '79 Bd de Stalingrad', 'addressLocality': 'Villeurbanne', 'postalCode': '69100', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
+      "published_at": "2026-07-09T13:49:49+02:00",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "Python",
+        "Prototypage",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Keyrus:https://jobs.keyrus.fr/jobs/8070755-ai-engineer-h-f-nb",
+      "company": "Keyrus",
+      "title": "AI engineer (H/F/NB)",
+      "url": "https://jobs.keyrus.fr/jobs/8070755-ai-engineer-h-f-nb",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '235 Rue Denis Papin, Le Tourillon Bât. C', 'addressLocality': 'Aix-en-Provence', 'postalCode': '13290', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': '400 Avenue de Roumanille - B.P. 309', 'addressLocality': 'Sophia-Antipolis', 'postalCode': '06906', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
+      "published_at": "2026-07-15T11:09:18+02:00",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "BigQuery",
+        "Python",
+        "Prototypage",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Keyrus:https://jobs.keyrus.fr/jobs/8070956-ai-engineer-h-f-nb",
+      "company": "Keyrus",
+      "title": "AI engineer (H/F/NB)",
+      "url": "https://jobs.keyrus.fr/jobs/8070956-ai-engineer-h-f-nb",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': '235 Rue Denis Papin, Le Tourillon Bât. C', 'addressLocality': 'Aix-en-Provence', 'postalCode': '13290', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': '400 Avenue de Roumanille - B.P. 309', 'addressLocality': 'Sophia-Antipolis', 'postalCode': '06906', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
+      "published_at": "2026-07-15T11:27:51+02:00",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "Privacy"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Keyrus:https://jobs.keyrus.fr/jobs/8241027-data-engineer-h-f-nb",
+      "company": "Keyrus",
+      "title": "Data Engineer (H/F/NB)",
+      "url": "https://jobs.keyrus.fr/jobs/8241027-data-engineer-h-f-nb",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': 'Hangar 15, Quai des Chartrons (Now Coworking)', 'addressLocality': 'Bordeaux', 'postalCode': '33300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': \"2 Rue de l'Allier (Vacouva)\", 'addressLocality': 'Nantes', 'postalCode': '44000', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
+      "published_at": "2026-08-19T12:32:06+02:00",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "BigQuery",
+        "Python",
+        "Prototypage",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Keyrus:https://jobs.keyrus.fr/jobs/8241043-ai-engineer-h-f-nb",
+      "company": "Keyrus",
+      "title": "AI Engineer (H/F/NB)",
+      "url": "https://jobs.keyrus.fr/jobs/8241043-ai-engineer-h-f-nb",
+      "location": "[{'@type': 'Place', 'address': {'streetAddress': 'Hangar 15, Quai des Chartrons (Now Coworking)', 'addressLocality': 'Bordeaux', 'postalCode': '33300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': \"2 Rue de l'Allier (Vacouva)\", 'addressLocality': 'Nantes', 'postalCode': '44000', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
+      "published_at": "2026-08-19T12:34:53+02:00",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "BigQuery",
+        "Python",
+        "Prototypage",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Hubvisory:2852335",
+      "company": "Hubvisory",
+      "title": "Product Manager Junior - H/F",
+      "url": "https://hubvisory.recruitee.com/o/product-manager-junior-hf",
+      "location": "Paris",
+      "published_at": "2026-12-02 16:52:07 UTC",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Prototypage",
+        "Product Discovery"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Hubvisory:2838583",
+      "company": "Hubvisory",
+      "title": "Product Manager IA & Data - HF",
+      "url": "https://hubvisory.recruitee.com/o/product-manager-ia-data-hf",
+      "location": "Paris",
+      "published_at": "2026-11-24 10:38:33 UTC",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "SQL",
+        "Data Quality",
+        "Python",
+        "Prototypage",
+        "Product Discovery",
+        "A/B Testing",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Hubvisory:2837863",
+      "company": "Hubvisory",
+      "title": "Lead Consultant - Conduite du changement et transformation digitale F/H",
+      "url": "https://hubvisory.recruitee.com/o/lead-consultant-conduite-du-changement-et-transformation-digitale-fh",
+      "location": "Paris",
+      "published_at": "2026-11-23 17:11:05 UTC",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Hubvisory:2837857",
+      "company": "Hubvisory",
+      "title": "Product Manager F/H",
+      "url": "https://hubvisory.recruitee.com/o/product-manager-fh-4",
+      "location": "Paris",
+      "published_at": "2026-11-23 17:02:31 UTC",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Product Discovery"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Hubvisory:2838985",
+      "company": "Hubvisory",
+      "title": "Consultant·e Senior Transformation Product & Conduite du changement (H/F)",
+      "url": "https://hubvisory.recruitee.com/o/consultante-senior-transformation-product-conduite-du-changement-hf",
+      "location": "Paris",
+      "published_at": "2026-11-30 16:56:47 UTC",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Hubvisory:2830073",
+      "company": "Hubvisory",
+      "title": "Data & IA Product Manager - H/F",
+      "url": "https://hubvisory.recruitee.com/o/data-ia-product-manager-hf",
+      "location": "Paris",
+      "published_at": "2026-11-17 10:54:04 UTC",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "SQL",
+        "Product Discovery",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Hubvisory:2828837",
+      "company": "Hubvisory",
+      "title": "Lead Product Manager - H/F",
+      "url": "https://hubvisory.recruitee.com/o/lead-product-manager-hf-1",
+      "location": "Paris",
+      "published_at": "2026-11-16 14:01:12 UTC",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Product Discovery"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Hubvisory:2818913",
+      "company": "Hubvisory",
+      "title": "Manager Design - Product Design - HF",
+      "url": "https://hubvisory.recruitee.com/o/manager-design-product-design-hf",
+      "location": "Paris",
+      "published_at": "2026-11-06 14:04:52 UTC",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma",
+        "Design System",
+        "UX Research",
+        "Prototypage",
+        "Product Discovery",
+        "Design Ops"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Hubvisory:2829962",
+      "company": "Hubvisory",
+      "title": "Product Manager Confirmé - H/F",
+      "url": "https://hubvisory.recruitee.com/o/product-manager-confirme-hf-1",
+      "location": "Paris",
+      "published_at": "2026-11-30 16:59:12 UTC",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Prototypage",
+        "Product Discovery"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Hubvisory:2813396",
+      "company": "Hubvisory",
+      "title": "Product Manager Supply Chain & Transport - F/H",
+      "url": "https://hubvisory.recruitee.com/o/product-manager-supply-chain-transport-fh",
+      "location": "Lille",
+      "published_at": "2026-11-03 13:35:02 UTC",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Figma"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Hubvisory:2772335",
+      "company": "Hubvisory",
+      "title": "Senior Product Manager - F/H",
+      "url": "https://hubvisory.recruitee.com/o/senior-product-manager-fh-1",
+      "location": "Lille",
+      "published_at": "2026-10-06 08:22:56 UTC",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Product Discovery",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Hubvisory:2737896",
+      "company": "Hubvisory",
+      "title": "Lead Product Manager F/H (Product Operations)",
+      "url": "https://hubvisory.recruitee.com/o/lead-product-manager-fh-product-operations",
+      "location": "Paris",
+      "published_at": "2026-09-08 07:56:14 UTC",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Amplitude"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Hubvisory:2726960",
+      "company": "Hubvisory",
+      "title": "Data & IA Product Manager",
+      "url": "https://hubvisory.recruitee.com/o/data-ia-product-manager",
+      "location": "Lille",
+      "published_at": "2026-08-31 08:21:18 UTC",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Prototypage",
+        "Product Discovery",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Hubvisory:2713976",
+      "company": "Hubvisory",
+      "title": "Senior Data Product Manager - HF",
+      "url": "https://hubvisory.recruitee.com/o/senior-data-product-manager-hf",
+      "location": "Paris",
+      "published_at": "2026-08-18 11:56:34 UTC",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "SQL",
+        "Privacy",
+        "Power BI"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Hubvisory:2537985",
+      "company": "Hubvisory",
+      "title": "Senior AI Product Manager - HF",
+      "url": "https://hubvisory.recruitee.com/o/senior-ai-product-manager-hf",
+      "location": "Paris",
+      "published_at": "2026-03-23 16:30:42 UTC",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "SQL",
+        "Python",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Hubvisory:2537975",
+      "company": "Hubvisory",
+      "title": "Senior Product Manager - H/F",
+      "url": "https://hubvisory.recruitee.com/o/senior-product-manager-hf",
+      "location": "Paris",
+      "published_at": "2026-03-23 16:21:44 UTC",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Product Discovery"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000165719499",
+      "company": "NEXTON",
+      "title": "Product Designer H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000165719499",
+      "location": "Lille",
+      "published_at": "2026-12-07T10:30:05.639Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma",
+        "Design System",
+        "Prototypage"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000165271999",
+      "company": "NEXTON",
+      "title": "Product Owner IA H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000165271999",
+      "location": "Paris",
+      "published_at": "2026-12-04T15:27:07.671Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Privacy",
+        "Prototypage",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000165271369",
+      "company": "NEXTON",
+      "title": "Data Scientist / AI Engineer (Banque) H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000165271369",
+      "location": "Paris",
+      "published_at": "2026-12-04T15:25:29.191Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "Python",
+        "IA générative",
+        "IA agentique"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000165055399",
+      "company": "NEXTON",
+      "title": "Senior Product Designer – Motion (M/F)",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000165055399",
+      "location": "Dubai",
+      "published_at": "2026-12-03T14:24:46.164Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma",
+        "Design System",
+        "Prototypage"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000164995020",
+      "company": "NEXTON",
+      "title": "Product Designer Senior – Motion H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000164995020",
+      "location": "Dubai",
+      "published_at": "2026-12-03T10:16:20.780Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma",
+        "Design System",
+        "Prototypage"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000164793434",
+      "company": "NEXTON",
+      "title": "Développeur Fullstack React/Flutter (CRO / A/B Testing) H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000164793434",
+      "location": "Paris",
+      "published_at": "2026-12-02T13:25:18.474Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "CRO"
+      ],
+      "skills": [
+        "Server-side",
+        "CRO",
+        "A/B Testing"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000164792690",
+      "company": "NEXTON",
+      "title": "Product Owner / Business Analyst ICM et Salesforce H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000164792690",
+      "location": "Paris",
+      "published_at": "2026-12-02T13:20:40.433Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000164739259",
+      "company": "NEXTON",
+      "title": "Product Designer Senior H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000164739259",
+      "location": "Bordeaux",
+      "published_at": "2026-12-02T08:17:35.994Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma",
+        "UX Research",
+        "Prototypage"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000164738244",
+      "company": "NEXTON",
+      "title": "Data Analyst Senior H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000164738244",
+      "location": "Bordeaux",
+      "published_at": "2026-12-02T08:14:37.209Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000164592946",
+      "company": "NEXTON",
+      "title": "Product Owner IA (média) H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000164592946",
+      "location": "Paris",
+      "published_at": "2026-12-01T16:07:22.460Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "SQL",
+        "Privacy",
+        "Python",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000164330199",
+      "company": "NEXTON",
+      "title": "Data Scientist / AI Engineer (Banque) H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000164330199",
+      "location": "Paris",
+      "published_at": "2026-11-30T15:11:45.154Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "Python",
+        "IA générative",
+        "IA agentique"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000164323516",
+      "company": "NEXTON",
+      "title": "Data Engineer IA Générative H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000164323516",
+      "location": "Paris",
+      "published_at": "2026-11-30T15:07:52.113Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000164324881",
+      "company": "NEXTON",
+      "title": "Product Manager Design System H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000164324881",
+      "location": "Paris",
+      "published_at": "2026-11-30T15:00:49.788Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design",
+        "Product"
+      ],
+      "skills": [
+        "Design System",
+        "Product Discovery"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000164071259",
+      "company": "NEXTON",
+      "title": "Product Designer H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000164071259",
+      "location": "Lyon",
+      "published_at": "2026-11-27T16:18:34.568Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma",
+        "Design System",
+        "UX Research",
+        "Accessibilité",
+        "Prototypage"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000164069511",
+      "company": "NEXTON",
+      "title": "Product Owner Sénior H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000164069511",
+      "location": "Lyon",
+      "published_at": "2026-11-27T16:08:25.974Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000164064365",
+      "company": "NEXTON",
+      "title": "UX DESIGNER H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000164064365",
+      "location": "Lyon",
+      "published_at": "2026-11-27T15:56:22.692Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma",
+        "Prototypage"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000164065939",
+      "company": "NEXTON",
+      "title": "Product owner H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000164065939",
+      "location": "Lille",
+      "published_at": "2026-11-27T15:48:40.170Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000164048899",
+      "company": "NEXTON",
+      "title": "Product Manager Data H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000164048899",
+      "location": "Lille",
+      "published_at": "2026-11-27T14:41:35.352Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "SQL",
+        "Product Discovery"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000164015899",
+      "company": "NEXTON",
+      "title": "Product Owner IA Générative H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000164015899",
+      "location": "Paris",
+      "published_at": "2026-11-27T11:29:44.884Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000164015509",
+      "company": "NEXTON",
+      "title": "Data analyst Alteryx / PowerBI données ESG H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000164015509",
+      "location": "Paris",
+      "published_at": "2026-11-27T11:26:29.246Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "Data Quality",
+        "Power BI"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000163875342",
+      "company": "NEXTON",
+      "title": "Product Manager / Entra ID Azure H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000163875342",
+      "location": "Paris",
+      "published_at": "2026-11-26T13:53:27.126Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000163873489",
+      "company": "NEXTON",
+      "title": "Data analyst / Data scientist GCP H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000163873489",
+      "location": "Paris",
+      "published_at": "2026-11-26T13:22:13.663Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "BigQuery",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000163720930",
+      "company": "NEXTON",
+      "title": "Proxy Product Owner Banque  H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000163720930",
+      "location": "Paris",
+      "published_at": "2026-11-25T15:58:28.933Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000163695652",
+      "company": "NEXTON",
+      "title": "Machine Learning Engineer H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000163695652",
+      "location": "Bordeaux",
+      "published_at": "2026-11-25T14:18:01.112Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000163636779",
+      "company": "NEXTON",
+      "title": "Data Scientist H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000163636779",
+      "location": "Paris",
+      "published_at": "2026-11-25T09:19:47.203Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "Privacy"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000163635229",
+      "company": "NEXTON",
+      "title": "Product Owner IA H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000163635229",
+      "location": "Paris",
+      "published_at": "2026-11-25T09:12:45.692Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Privacy",
+        "Prototypage",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000163255639",
+      "company": "NEXTON",
+      "title": "Product Builder H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000163255639",
+      "location": "Paris",
+      "published_at": "2026-11-23T15:31:12.777Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma",
+        "Prototypage",
+        "A/B Testing",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000163190933",
+      "company": "NEXTON",
+      "title": "Data analyst Alteryx / PowerBI H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000163190933",
+      "location": "Paris",
+      "published_at": "2026-11-23T10:40:35.439Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "Data Quality",
+        "Power BI"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000163190130",
+      "company": "NEXTON",
+      "title": "Product Owner Technique H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000163190130",
+      "location": "Paris",
+      "published_at": "2026-11-23T10:38:27.732Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000163186301",
+      "company": "NEXTON",
+      "title": "UI DESIGNER H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000163186301",
+      "location": "Paris",
+      "published_at": "2026-11-23T10:21:48.706Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma",
+        "Design System",
+        "Accessibilité"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000162726232",
+      "company": "NEXTON",
+      "title": "Product Owner banque H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000162726232",
+      "location": "Paris",
+      "published_at": "2026-11-20T12:52:33.120Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000162708149",
+      "company": "NEXTON",
+      "title": "Product Designer Sénior H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000162708149",
+      "location": "Paris",
+      "published_at": "2026-11-20T10:59:46.779Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma",
+        "Design System",
+        "Prototypage"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000162700801",
+      "company": "NEXTON",
+      "title": "Product Designer H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000162700801",
+      "location": "Paris",
+      "published_at": "2026-11-20T10:30:57.753Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma",
+        "Design System",
+        "Prototypage"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000162701089",
+      "company": "NEXTON",
+      "title": "Data Analyst Senior Python / GCP H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000162701089",
+      "location": "Paris",
+      "published_at": "2026-11-20T10:24:13.254Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "BigQuery",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000162700339",
+      "company": "NEXTON",
+      "title": "Chef de Projet Acquisition Digitale / Traffic Manager H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000162700339",
+      "location": "Aix-en-Provence",
+      "published_at": "2026-11-20T10:20:06.182Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "GA4",
+        "Tracking",
+        "GTM"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000162546849",
+      "company": "NEXTON",
+      "title": "Product Designer Senior H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000162546849",
+      "location": "Lille",
+      "published_at": "2026-11-19T15:41:14.828Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma",
+        "Design System",
+        "UX Research",
+        "Prototypage"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000161857649",
+      "company": "NEXTON",
+      "title": "Data Engineer H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000161857649",
+      "location": "Bordeaux",
+      "published_at": "2026-11-16T16:17:15.826Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000161809880",
+      "company": "NEXTON",
+      "title": "Proxy Product Owner H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000161809880",
+      "location": "Paris",
+      "published_at": "2026-11-16T13:44:03.566Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Product Discovery"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000161811599",
+      "company": "NEXTON",
+      "title": "Product Owner Data H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000161811599",
+      "location": "Paris",
+      "published_at": "2026-11-16T13:41:12.190Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Data Quality",
+        "Product Discovery",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000161811019",
+      "company": "NEXTON",
+      "title": "Product Owner H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000161811019",
+      "location": "Paris",
+      "published_at": "2026-11-16T13:38:53.281Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000161501759",
+      "company": "NEXTON",
+      "title": "Product Owner Evaluation GenAI H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000161501759",
+      "location": "Paris",
+      "published_at": "2026-11-13T14:30:19.045Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000161501098",
+      "company": "NEXTON",
+      "title": "Product Owner IA - Agents Conversationnels H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000161501098",
+      "location": "Paris",
+      "published_at": "2026-11-13T14:28:28.050Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "IA agentique"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000161500819",
+      "company": "NEXTON",
+      "title": "Product Owner Data & IA - GCP H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000161500819",
+      "location": "Paris",
+      "published_at": "2026-11-13T14:27:52.067Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "BigQuery",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000161499010",
+      "company": "NEXTON",
+      "title": "QA / Proxy Product Owner - Banque H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000161499010",
+      "location": "Paris",
+      "published_at": "2026-11-13T14:23:38.736Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000161497520",
+      "company": "NEXTON",
+      "title": "Product Owner E-commerce App / Web H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000161497520",
+      "location": "Paris",
+      "published_at": "2026-11-13T14:21:54.901Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "GA4",
+        "CRO",
+        "A/B Testing"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000161490178",
+      "company": "NEXTON",
+      "title": "Product Designer Application Interne H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000161490178",
+      "location": "Paris",
+      "published_at": "2026-11-13T13:53:08.162Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma",
+        "Design System",
+        "Prototypage"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000161455049",
+      "company": "NEXTON",
+      "title": "Product Designer Banque H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000161455049",
+      "location": "Paris",
+      "published_at": "2026-11-13T10:10:14.142Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma",
+        "Design System",
+        "Prototypage"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000161342419",
+      "company": "NEXTON",
+      "title": "AI Engineer H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000161342419",
+      "location": "Paris",
+      "published_at": "2026-11-12T16:25:32.964Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python",
+        "IA générative",
+        "IA agentique"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000161336804",
+      "company": "NEXTON",
+      "title": "Product Designer Senior H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000161336804",
+      "location": "Paris",
+      "published_at": "2026-11-12T16:05:09.069Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma",
+        "Design System",
+        "Prototypage",
+        "Product Discovery",
+        "A/B Testing"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000161318704",
+      "company": "NEXTON",
+      "title": "Data Engineer PySpark H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000161318704",
+      "location": "Paris",
+      "published_at": "2026-11-12T14:54:29.430Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000160923049",
+      "company": "NEXTON",
+      "title": "Motion Designer H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000160923049",
+      "location": "Paris",
+      "published_at": "2026-11-10T16:31:54.520Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000160918310",
+      "company": "NEXTON",
+      "title": "Data Scientist Sénior H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000160918310",
+      "location": "Paris",
+      "published_at": "2026-11-10T16:19:10.194Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "Privacy"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000160915039",
+      "company": "NEXTON",
+      "title": "Product Owner App mobile H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000160915039",
+      "location": "Lille",
+      "published_at": "2026-11-10T15:57:26.737Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000160912589",
+      "company": "NEXTON",
+      "title": "Data Analyst H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000160912589",
+      "location": "Lille",
+      "published_at": "2026-11-10T15:49:25.726Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Data Quality",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000160899389",
+      "company": "NEXTON",
+      "title": "Data Engineer H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000160899389",
+      "location": "Lille",
+      "published_at": "2026-11-10T15:02:40.114Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000159622849",
+      "company": "NEXTON",
+      "title": "Dev/Data engineer DataLake (IP) H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000159622849",
+      "location": "Paris",
+      "published_at": "2026-11-04T12:45:48.843Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000152192439",
+      "company": "NEXTON",
+      "title": "Product Designer - Outils Métiers H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000152192439",
+      "location": "Paris",
+      "published_at": "2026-09-28T14:19:21.269Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Design System",
+        "UX Research",
+        "Prototypage",
+        "Product Discovery"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000150426859",
+      "company": "NEXTON",
+      "title": "Senior Architect Design Systems H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000150426859",
+      "location": "Paris",
+      "published_at": "2026-09-18T17:09:04.333Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Figma",
+        "Design System"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000130210780",
+      "company": "NEXTON",
+      "title": "Service Designer H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000130210780",
+      "location": "Paris",
+      "published_at": "2026-06-04T12:51:36.958Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Prototypage",
+        "Service Design"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "NEXTON:744000109216846",
+      "company": "NEXTON",
+      "title": "Product Designer H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000109216846",
+      "location": "Paris",
+      "published_at": "2026-02-13T12:45:44.156Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "GA4",
+        "Figma",
+        "A/B Testing"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000165703939",
+      "company": "Talan",
+      "title": "Business Analyst Risque de Liquidité ALM - H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000165703939",
+      "location": "Paris",
+      "published_at": "2026-12-07T09:22:54.231Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "SQL"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000165304309",
+      "company": "Talan",
+      "title": "Data Engineer GCP - H/F - CDI",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000165304309",
+      "location": "Paris",
+      "published_at": "2026-12-04T17:52:22.864Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000165099649",
+      "company": "Talan",
+      "title": "Consultant Product Owner Data (F/H) - CDI - Niort",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000165099649",
+      "location": "Niort",
+      "published_at": "2026-12-03T17:39:04.958Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "SQL"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000165057643",
+      "company": "Talan",
+      "title": "Proxy Product Owner / Business Analyst Système d'Information Géographique (SIG) F/H",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000165057643",
+      "location": "Paris",
+      "published_at": "2026-12-03T14:46:29.331Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000164997372",
+      "company": "Talan",
+      "title": "Data Engineer Microsoft Fabric et Power BI (Toulouse - CDI)",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000164997372",
+      "location": "Toulouse",
+      "published_at": "2026-12-03T10:15:47.556Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Power BI"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000164839900",
+      "company": "Talan",
+      "title": "Nantes / Stage de fin d'études - Consultant Data Engineer - H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000164839900",
+      "location": "Nantes",
+      "published_at": "2026-12-02T16:42:42.008Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000164589599",
+      "company": "Talan",
+      "title": "Product Owner Data & IA - CDI - H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000164589599",
+      "location": "Lyon",
+      "published_at": "2026-12-01T15:43:34.417Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "SQL",
+        "Python",
+        "IA générative",
+        "Power BI"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000164527622",
+      "company": "Talan",
+      "title": "Consulting - Consultant Conduite du Changement - Energie & Industrie - Paris H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000164527622",
+      "location": "Paris",
+      "published_at": "2026-12-01T11:01:08.381Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000164513889",
+      "company": "Talan",
+      "title": "Analytics Engineer Confirmé / Sénior (H/F) ",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000164513889",
+      "location": "Nantes",
+      "published_at": "2026-12-01T09:41:52.688Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [
+        "SQL",
+        "Python",
+        "Power BI"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000164253739",
+      "company": "Talan",
+      "title": "Product Manager Sénior – Assurance Vie / Épargne (H/F)",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000164253739",
+      "location": "Paris",
+      "published_at": "2026-11-30T09:20:13.443Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000164253619",
+      "company": "Talan",
+      "title": "Business Analyst Front Office _ taux non linéaires - H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000164253619",
+      "location": "Paris",
+      "published_at": "2026-11-30T09:19:14.772Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "SQL"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000164250425",
+      "company": "Talan",
+      "title": "Expert Business Analyst Equity Delta One - Sophis (H/F)",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000164250425",
+      "location": "Paris",
+      "published_at": "2026-11-30T09:18:35.295Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000164248609",
+      "company": "Talan",
+      "title": "Lead AI Engineer - AI Adoption & SDD Coach",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000164248609",
+      "location": "Paris",
+      "published_at": "2026-11-30T08:54:45.960Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000163618149",
+      "company": "Talan",
+      "title": "Business Analyst l Luxembourg",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000163618149",
+      "location": "Luxembourg",
+      "published_at": "2026-11-25T07:24:35.159Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000163269158",
+      "company": "Talan",
+      "title": " Expert Data/IA / Manager d'équipe  F/H",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000163269158",
+      "location": "Lyon",
+      "published_at": "2026-11-23T16:18:06.604Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000163189140",
+      "company": "Talan",
+      "title": "Data Engineer Cloud GCP / AWS (H/F)",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000163189140",
+      "location": "Bordeaux",
+      "published_at": "2026-11-23T10:47:29.416Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "BigQuery",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000162471269",
+      "company": "Talan",
+      "title": "Consultant en Conduite du changement Digital - H/F - CDI",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000162471269",
+      "location": "Lyon",
+      "published_at": "2026-11-19T09:32:26.594Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000162117724",
+      "company": "Talan",
+      "title": "Data Engineer dbt (confirmé/sénior) - H/F - CDI",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000162117724",
+      "location": "Aix-en-Provence",
+      "published_at": "2026-11-17T16:10:34.247Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000162112349",
+      "company": "Talan",
+      "title": "Data Analytics Engineer - H/F - CDI",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000162112349",
+      "location": "Paris",
+      "published_at": "2026-11-17T15:49:00.580Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [
+        "SQL",
+        "Python",
+        "IA générative",
+        "Power BI"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000162111629",
+      "company": "Talan",
+      "title": "Data Engineer Databricks Senior - H/F - CDI",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000162111629",
+      "location": "Paris",
+      "published_at": "2026-11-17T15:46:33.485Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000161753634",
+      "company": "Talan",
+      "title": "Consultant SAP S/4HANA Conversion – H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000161753634",
+      "location": "Paris",
+      "published_at": "2026-11-16T09:18:57.400Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "CRO"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000161280209",
+      "company": "Talan",
+      "title": "Data Engineer Snowflake / Data Vault 2.0 H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000161280209",
+      "location": "Marseille",
+      "published_at": "2026-11-12T11:42:00.728Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "BigQuery",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000161273100",
+      "company": "Talan",
+      "title": "Data Engineer Snowflake (confirmé/sénior) - H/F - CDI",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000161273100",
+      "location": "Aix-en-Provence",
+      "published_at": "2026-11-12T11:08:15.052Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000161270912",
+      "company": "Talan",
+      "title": "Lead Data Engineer Snowflake H/F - CDI",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000161270912",
+      "location": "Aix-en-Provence",
+      "published_at": "2026-11-12T10:57:16.159Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000161041689",
+      "company": "Talan",
+      "title": "Data Engineer ",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000161041689",
+      "location": "Warsaw",
+      "published_at": "2026-11-11T08:32:43.176Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Data Quality",
+        "Python",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000161039789",
+      "company": "Talan",
+      "title": "Data Engineer ",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000161039789",
+      "location": "Madrid",
+      "published_at": "2026-11-11T08:32:04.689Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Data Quality",
+        "Python",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000160898230",
+      "company": "Talan",
+      "title": "Data Scientist Confirmé - H/F - CDI",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000160898230",
+      "location": "Paris",
+      "published_at": "2026-11-10T15:02:08.607Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000160223462",
+      "company": "Talan",
+      "title": "Senior Data Engineer – Energy Trading & Cloud Data Solutions",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000160223462",
+      "location": "Houston",
+      "published_at": "2026-11-06T14:50:02.823Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Data Quality",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000159794459",
+      "company": "Talan",
+      "title": "Data Engineer Cloud Confirmé / Senior (F/H)",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000159794459",
+      "location": "Lille",
+      "published_at": "2026-11-05T07:19:23.303Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000159794369",
+      "company": "Talan",
+      "title": "Lead Data Engineer (F/H) - Lille",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000159794369",
+      "location": "Lille",
+      "published_at": "2026-11-05T07:18:55.623Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000159666999",
+      "company": "Talan",
+      "title": "Consultant Product Owner IA Senior - H/F - CDI",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000159666999",
+      "location": "Marseille",
+      "published_at": "2026-11-04T15:37:48.055Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Privacy",
+        "Python",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000159660360",
+      "company": "Talan",
+      "title": "AI Engineer - F/H",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000159660360",
+      "location": "Marseille",
+      "published_at": "2026-11-04T15:20:09.617Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "Python",
+        "Prototypage",
+        "IA générative",
+        "IA agentique"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000158467252",
+      "company": "Talan",
+      "title": "Consultant en Conduite du changement - CDI - F/H",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000158467252",
+      "location": "Aix-en-Provence",
+      "published_at": "2026-10-29T09:26:01.363Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000157178499",
+      "company": "Talan",
+      "title": "Consulting - Manager - Transports & Mobilités - Refonte Organisationnelle - Digitalisation - Conduite du changement - CDI - Paris (H/F)",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000157178499",
+      "location": "Paris",
+      "published_at": "2026-10-22T15:46:12.282Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000157091459",
+      "company": "Talan",
+      "title": "Data Engineer | DBT - Snowflake",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000157091459",
+      "location": "Luxembourg",
+      "published_at": "2026-10-22T10:04:06.840Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000157089855",
+      "company": "Talan",
+      "title": "Machine Learning Engineer l Luxembourg ",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000157089855",
+      "location": "Luxembourg",
+      "published_at": "2026-10-22T09:59:54.403Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design",
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000157089804",
+      "company": "Talan",
+      "title": "IA & Data Engineer l Luxembourg",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000157089804",
+      "location": "Luxembourg",
+      "published_at": "2026-10-22T09:59:25.476Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design",
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000157055672",
+      "company": "Talan",
+      "title": "Data Analyst Data & AI Senior - F/H - CDI",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000157055672",
+      "location": "Aix-en-Provence",
+      "published_at": "2026-10-22T07:46:03.190Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "BigQuery",
+        "Data Quality",
+        "IA générative",
+        "Power BI"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000156824851",
+      "company": "Talan",
+      "title": "AMOA SI / Chef de projet SI - Secteur Luxe (H/F)",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000156824851",
+      "location": "Paris",
+      "published_at": "2026-10-21T14:46:43.579Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000156721499",
+      "company": "Talan",
+      "title": "Consultant Data Engineer Databricks - Confirmé - H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000156721499",
+      "location": "Lyon",
+      "published_at": "2026-10-21T06:46:12.888Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000156516677",
+      "company": "Talan",
+      "title": "Product Owner (PO) / Product Manager (PM) – Secteur Energie H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000156516677",
+      "location": "Paris",
+      "published_at": "2026-10-20T10:05:16.428Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000156515335",
+      "company": "Talan",
+      "title": "Product Owner (PO) / Product Manager (PM) – Secteur Public H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000156515335",
+      "location": "Paris",
+      "published_at": "2026-10-20T09:56:27.273Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Privacy",
+        "Accessibilité",
+        "Product Discovery"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000156510450",
+      "company": "Talan",
+      "title": "Product Owner (PO) / Product Manager (PM) – Secteur Transport H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000156510450",
+      "location": "Paris",
+      "published_at": "2026-10-20T09:43:25.710Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000155490454",
+      "company": "Talan",
+      "title": "Consultant IA et développement logiciel - H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000155490454",
+      "location": "Nantes",
+      "published_at": "2026-10-14T11:59:31.345Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "IA générative",
+        "IA agentique"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000155206991",
+      "company": "Talan",
+      "title": "Stage de fin d'études - Merger & Acquisition Strategy (H/F)",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000155206991",
+      "location": "Paris",
+      "published_at": "2026-10-13T09:24:09.521Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000154621734",
+      "company": "Talan",
+      "title": "Senior Product Engineer - Data, AI & Analytics",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000154621734",
+      "location": "Warsaw",
+      "published_at": "2026-10-09T08:52:30.946Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [
+        "SQL",
+        "Data Quality",
+        "Python",
+        "IA générative",
+        "Power BI"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000153784082",
+      "company": "Talan",
+      "title": "Machine Learning Engineer - Expert Dataiku  - CDI - H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000153784082",
+      "location": "Paris",
+      "published_at": "2026-10-06T14:36:04.374Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000153695684",
+      "company": "Talan",
+      "title": "Développeur SAP BTP Intégration Suite Expérimenté - F/H",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000153695684",
+      "location": "Paris",
+      "published_at": "2026-10-06T08:38:46.976Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000150971500",
+      "company": "Talan",
+      "title": "Manager/Stream Leader Fonctionnel ERP Oracle Business Suite/Cloud H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000150971500",
+      "location": "Paris",
+      "published_at": "2026-09-22T08:57:27.505Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000150968255",
+      "company": "Talan",
+      "title": "Consultant fonctionnel Oracle E-Business Suite et/ ou ERP Cloud - H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000150968255",
+      "location": "Paris",
+      "published_at": "2026-09-22T08:52:26.911Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000150967539",
+      "company": "Talan",
+      "title": "Consultant fonctionnel Supply Chain Oracle E-Business Suite et/ ou ERP Cloud - H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000150967539",
+      "location": "Paris",
+      "published_at": "2026-09-22T08:40:25.325Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "SQL"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000150965136",
+      "company": "Talan",
+      "title": "Consultant fonctionnel Finance ERP Oracle E-Business Suite et/ou Cloud H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000150965136",
+      "location": "Paris",
+      "published_at": "2026-09-22T08:34:15.304Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "SQL"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000148769145",
+      "company": "Talan",
+      "title": "Data Engineer Confirmé / Senior (H/F)",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000148769145",
+      "location": "Nantes",
+      "published_at": "2026-09-10T12:59:50.111Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "BigQuery",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000148444989",
+      "company": "Talan",
+      "title": "Consultant Data Gouvernance - H/F - CDI",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000148444989",
+      "location": "Paris",
+      "published_at": "2026-09-09T08:54:04.886Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "Data Quality"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000147154990",
+      "company": "Talan",
+      "title": "Senior Java Developer  | Luxembourg",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000147154990",
+      "location": "Luxembourg",
+      "published_at": "2026-09-03T06:26:24.427Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000140276460",
+      "company": "Talan",
+      "title": "AI Engineer H/F - CDI",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000140276460",
+      "location": "Paris",
+      "published_at": "2026-07-28T15:44:30.803Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "Python",
+        "Prototypage",
+        "IA générative",
+        "IA agentique"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000139827149",
+      "company": "Talan",
+      "title": "Analytics Engineer Data & AI Senior - F/H - CDI",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000139827149",
+      "location": "Paris",
+      "published_at": "2026-07-25T16:14:55.474Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking"
+      ],
+      "skills": [
+        "SQL",
+        "BigQuery",
+        "Data Quality",
+        "Python",
+        "IA générative",
+        "Power BI"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000137115079",
+      "company": "Talan",
+      "title": "Consultant Senior Azure Data Engineer - H/F (CDI)",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000137115079",
+      "location": "Paris",
+      "published_at": "2026-07-10T11:59:33.054Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Data Quality"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000135541189",
+      "company": "Talan",
+      "title": "AI Engineer  (LLMs, Agents & Applied Data Science)",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000135541189",
+      "location": "UK Wide (London, Edinburgh, Manchester, Leeds, Birmingham)",
+      "published_at": "2026-07-02T15:47:15.253Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "Python",
+        "IA générative",
+        "IA agentique"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000135496189",
+      "company": "Talan",
+      "title": "Consultant Technico-fonctionnel ERP Oracle E-Business Suite et/ou ERP Cloud H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000135496189",
+      "location": "Paris",
+      "published_at": "2026-07-02T12:54:54.396Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "SQL"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000129939249",
+      "company": "Talan",
+      "title": "Administrateur Systèmes Linux Senior H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000129939249",
+      "location": "Lille",
+      "published_at": "2026-06-03T08:28:49.089Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000123617769",
+      "company": "Talan",
+      "title": "Consultant Data & Analytics SAP - Datasphere / BDC l Belgium",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000123617769",
+      "location": "Brussels",
+      "published_at": "2026-04-29T07:04:56.306Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Analytics / Tracking",
+        "Data / IA"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000119976738",
+      "company": "Talan",
+      "title": "Product Owner - H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000119976738",
+      "location": "Nantes",
+      "published_at": "2026-04-10T13:56:40.458Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000119959698",
+      "company": "Talan",
+      "title": "Data Engineer | BI",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000119959698",
+      "location": "Luxembourg",
+      "published_at": "2026-04-10T12:43:25.232Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000119910005",
+      "company": "Talan",
+      "title": "Consultant Product Owner IA Senior - H/F - CDI",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000119910005",
+      "location": "Paris",
+      "published_at": "2026-04-10T09:09:26.526Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Privacy",
+        "Python",
+        "IA générative"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000119560609",
+      "company": "Talan",
+      "title": "Développeur Senior .NET | Luxembourg",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000119560609",
+      "location": "Luxembourg",
+      "published_at": "2026-04-09T09:53:12.055Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "SQL",
+        "Server-side"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000118180537",
+      "company": "Talan",
+      "title": "Data Engineer | Microsoft BI & Azure",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000118180537",
+      "location": "Luxembourg",
+      "published_at": "2026-04-01T14:09:01.212Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000116232387",
+      "company": "Talan",
+      "title": "Data Engineer Databricks confirmé - H/F - CDI",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000116232387",
+      "location": "Paris",
+      "published_at": "2026-03-23T15:59:15.596Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000115394457",
+      "company": "Talan",
+      "title": "Data Engineer | Datastage",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000115394457",
+      "location": "Luxembourg",
+      "published_at": "2026-03-18T09:38:41.533Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Data / IA"
+      ],
+      "skills": [
+        "SQL",
+        "Data Quality"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000111338160",
+      "company": "Talan",
+      "title": "Administrateur système Linux SysOps H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000111338160",
+      "location": "Toulouse",
+      "published_at": "2026-02-25T10:16:59.580Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Python"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000107008205",
+      "company": "Talan",
+      "title": "Consultant(e) SI – Expert(e) en conduite du changement - H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000107008205",
+      "location": "Paris",
+      "published_at": "2026-02-03T08:32:32.753Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [],
+      "description_available": true
+    },
+    {
+      "id": "Talan:744000107006671",
+      "company": "Talan",
+      "title": "Appui Technico-Fonctionnel - H/F",
+      "url": "https://jobs.smartrecruiters.com/Talan/744000107006671",
+      "location": "Paris",
+      "published_at": "2026-02-03T08:27:59.917Z",
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "SQL",
+        "Privacy",
+        "Python",
+        "Éco-conception"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Dashlane:8446208",
+      "company": "Dashlane",
+      "title": "Senior Product Designer",
+      "url": "https://job-boards.greenhouse.io/dashlane/jobs/8446208",
+      "location": "Paris, France",
+      "published_at": null,
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Privacy",
+        "Figma",
+        "Design System",
+        "Accessibilité",
+        "Prototypage",
+        "Product Discovery"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Dashlane:8446498",
+      "company": "Dashlane",
+      "title": "Senior Product Designer, AI Agents & Assistants",
+      "url": "https://job-boards.greenhouse.io/dashlane/jobs/8446498",
+      "location": "New York, NY",
+      "published_at": null,
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Privacy",
+        "Figma",
+        "Design System",
+        "Accessibilité",
+        "Prototypage",
+        "Product Discovery",
+        "IA agentique"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Dashlane:8446499",
+      "company": "Dashlane",
+      "title": "Senior Product Designer, AI Agents & Assistants",
+      "url": "https://job-boards.greenhouse.io/dashlane/jobs/8446499",
+      "location": "Paris, France",
+      "published_at": null,
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "UX / UI / Design"
+      ],
+      "skills": [
+        "Privacy",
+        "Figma",
+        "Design System",
+        "UX Research",
+        "Accessibilité",
+        "Prototypage",
+        "Product Discovery",
+        "IA agentique"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Dashlane:8352607",
+      "company": "Dashlane",
+      "title": "Staff Product Manager, AI Agents & Assistants",
+      "url": "https://job-boards.greenhouse.io/dashlane/jobs/8352607",
+      "location": "Paris, France",
+      "published_at": null,
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Prototypage",
+        "Product Discovery",
+        "IA agentique"
+      ],
+      "description_available": true
+    },
+    {
+      "id": "Dashlane:8352606",
+      "company": "Dashlane",
+      "title": "Staff Product Manager, AI Agents & Assistants",
+      "url": "https://job-boards.greenhouse.io/dashlane/jobs/8352606",
+      "location": "New York, NY",
+      "published_at": null,
+      "first_seen": "2026-12-07T12:38:33.615845+00:00",
+      "last_seen": "2026-12-07T12:38:33.615845+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [
+        "Prototypage",
+        "Product Discovery",
+        "IA agentique"
+      ],
+      "description_available": true
+    }
+  ]
+}

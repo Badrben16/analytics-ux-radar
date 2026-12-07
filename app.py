@@ -390,7 +390,8 @@ with sources_tab:
     for kind,label in [("official-watch","Sites & blogs"),("reddit","Forums Reddit"),("github-release","GitHub Releases")]:
         subset=[i for i in items if i.get("source_type")==kind]
         last=max((i.get("published_at") or "" for i in subset),default="")
-        source_rows.append({"Type":label,"Publications":len(subset),"Plus récente (Paris)":paris_stamp(last)})
+        health=stored.get("source_status",{}).get(kind,{})
+        source_rows.append({"Type":label,"Publications":len(subset),"Dernière réponse OK (Paris)":paris_stamp(health.get("last_success")),"Sources OK":health.get("ok"),"Erreurs":health.get("errors"),"Plus récente (Paris)":paris_stamp(last)})
     st.dataframe(pd.DataFrame(source_rows),hide_index=True)
     st.markdown("### Reddit métier")
     st.write(" · ".join(row["name"] for row in REDDIT_FEEDS))

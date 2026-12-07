@@ -1,4 +1,5 @@
 import unittest
+from pathlib import Path
 from unittest.mock import patch
 from streamlit.testing.v1 import AppTest
 from datetime import datetime, timezone
@@ -10,7 +11,7 @@ class NavigationTest(unittest.TestCase):
         jobs={"generated_at":now,"sources":[],"jobs":[{"id":"test","company":"Example","title":"UX Designer","location":"Paris","published_at":now,"first_seen":now,"active":True,"lanes":["UX / UI / Design"],"skills":["Figma"],"url":"https://example.com/job","description_excerpt":"Build accessible interfaces."}]}
         def fixture(name,default): return (jobs if name=="jobs.json" else news,"Test")
         with patch("snapshots.snapshot",side_effect=fixture):
-            app=AppTest.from_file("app.py",default_timeout=30).run()
+            app=AppTest.from_file(str(Path(__file__).resolve().parents[1]/"app.py"),default_timeout=30).run()
             self.assertFalse(app.exception, str(app.exception))
             self.assertTrue(any("UX Designer" in s.value for s in app.subheader))
             app.sidebar.radio[0].set_value("UX / UI").run()

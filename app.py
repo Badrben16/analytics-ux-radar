@@ -201,6 +201,11 @@ min_score = 1
 translate_default = False
 cross_items = [i for i in items if i.get("lane")=="Convergence" or len(set(i.get("categories",[])) & set(LANES))>=2]
 st.caption("Actualités : dernière collecte enregistrée le "+paris_stamp(stored.get("generated_at"))+" (Paris)")
+with st.expander("Dates de mise à jour des sources"):
+    for kind,label in [("official-watch","Sites & blogs"),("reddit","Forums Reddit"),("github-release","GitHub Releases")]:
+        health=stored.get("source_status",{}).get(kind,{})
+        st.write(label+" : "+paris_stamp(health.get("last_success"))+" (dernière réponse OK)")
+    st.caption("Les dates détaillées seront renseignées lors de la prochaine collecte V4.")
 with st.sidebar:
     st.markdown("## RadarV369")
     st.caption("Veille automatisée · consulte les sources et les dates.")

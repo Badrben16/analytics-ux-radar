@@ -1,7 +1,10 @@
 from __future__ import annotations
 
 import html
-from datetime import datetime
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
+from langdetect import detect, DetectorFactory
+DetectorFactory.seed = 0
 
 import pandas as pd
 import streamlit as st
@@ -33,7 +36,7 @@ st.set_page_config(
     page_title="RadarV369 · UX × Web Analytics",
     page_icon="📡",
     layout="wide",
-    initial_sidebar_state="expanded",
+    initial_sidebar_state="collapsed",
 )
 
 LANES = ["Web Analytics", "UX / UI", "Convergence"]
@@ -98,38 +101,6 @@ with head_copy:
         unsafe_allow_html=True,
     )
 
-st.markdown(
-    """
-    <div class="hero">
-      <h2>Suivre comment UX/UI et Web Analytics évoluent — et surtout où les deux métiers se rejoignent.</h2>
-      <p>
-        RadarV369 ne suit plus des tendances grand public. Il observe les sources professionnelles mondiales,
-        détecte les mutations de compétences et relie les signaux UX, Analytics, IA, expérimentation et mesure d’expérience.
-        GEO / AI Search est intégré au métier Web Analytics.
-      </p>
-    </div>
-    <div class="scope-grid">
-      <div class="scope-card">
-        <b>Métier 01</b>
-        <strong>Web Analytics</strong>
-        <p>Measurement, GA4, Product Analytics, data quality, AI/Agentic Analytics, AI Search/GEO et nouveaux parcours humains + agents.</p>
-      </div>
-      <div class="scope-card center">
-        <b>Zone commune</b>
-        <strong>Convergence</strong>
-        <p>Experience Analytics, CRO, experimentation, VoC, friction, personnalisation et boucle insight → design → test → mesure.</p>
-      </div>
-      <div class="scope-card">
-        <b>Métier 02</b>
-        <strong>UX / UI</strong>
-        <p>Research, product design, Figma, accessibility, AI-assisted design, Human–AI Interaction et interfaces agentiques/multimodales.</p>
-      </div>
-    </div>
-    """,
-    unsafe_allow_html=True,
-)
-
-
 @st.cache_data(ttl=1800, show_spinner=False)
 def live_scan(max_per_feed: int, include_reddit: bool, include_releases: bool) -> list[dict]:
     return scan_all(
@@ -151,35 +122,56 @@ def clean(value: str) -> str:
     return html.escape(value or "", quote=False)
 
 
-def render_feed(rows: list[dict], translate: bool, limit: int = 36) -> None:
-    if not rows:
-        st.info("Aucun signal pertinent dans le snapshot actuel. Lance un nouveau scan.")
-        return
-    for item in rows[:limit]:
-        title = item.get("title") or "Sans titre"
-        summary = item.get("summary") or "Résumé non fourni par la source."
-        if translate:
-            title = translate_to_french(title)
-            summary = translate_to_french(summary)
-        source = item.get("watch") or item.get("source") or "Source"
-        categories = "".join(
-            f'<span class="pill orange">{clean(category)}</span>'
-            for category in item.get("categories", [])[:4]
-        )
-        st.markdown(
-            f"""
-            <div class="signal-card">
-              <div class="source-label">{clean(source)} · {fmt_date(item.get('published_at',''))} · pertinence {item.get('score',1)}/5</div>
-              <div class="signal-title">{clean(title)}</div>
-              <div>{categories}</div>
-              <div class="muted" style="margin-top:9px">{clean(summary[:600])}</div>
-            </div>
-            """,
-            unsafe_allow_html=True,
-        )
-        if item.get("url"):
-            st.link_button("Ouvrir la source", item["url"])
+def paris_stamp(value):
+    try:
+        dt=datetime.fromisoformat(value.replace("Z","+00:00"))
+        if dt.tzinfo is None: dt=dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(ZoneInfo("Europe/Paris")).strftime("%d/%m/%Y à %H:%M")
+    except (ValueError,TypeError,AttributeError):
+        return "Non renseignée"
 
+@st.cache_data(show_spinner=False)
+def article_language(title,summary):
+    try:
+        return {"fr":"FR","en":"EN"}.get(detect(title+" "+summary[:500]),"Autre")
+    except Exception:
+        return "Non déterminée"
+
+def render_feed(rows: list[dict], translate: bool = False, limit: int = 40, key: str = "feed") -> None:
+    st.caption("Tri par date de publication décroissante. Les dates absentes restent non renseignées.")
+    kinds={"Tous":"", "Sites & blogs":"official-watch", "Forums Reddit":"reddit", "GitHub Releases":"github-release"}
+    col1,col2,col3=st.columns([1,1,1.3])
+    kind=col1.selectbox("Type de source",list(kinds),key=key+"_kind")
+    language=col2.selectbox("Langue originale",["Toutes","FR","EN","Autre","Non déterminée"],key=key+"_lang")
+    sources=sorted({i.get("watch") or i.get("source") or "Source" for i in rows})
+    source=col3.selectbox("Source",["Toutes"]+sources,key=key+"_source")
+    filtered=[]
+    for item in rows:
+        if kinds[kind] and item.get("source_type")!=kinds[kind]: continue
+        name=item.get("watch") or item.get("source") or "Source"
+        if source!="Toutes" and source!=name: continue
+        title=item.get("title") or "Sans titre"
+        summary=item.get("summary") or ""
+        lang=article_language(title,summary)
+        if language!="Toutes" and language!=lang: continue
+        filtered.append((item,lang,name))
+    filtered.sort(key=lambda row:row[0].get("published_at") or "",reverse=True)
+    st.caption(f"{len(filtered)} publications · langue détectée automatiquement, parfois incertaine")
+    if not filtered:
+        st.info("Aucune publication pour ces filtres dans la dernière collecte.")
+        return
+    for item,lang,name in filtered[:limit]:
+        title=item.get("title") or "Sans titre"
+        summary=item.get("summary") or ""
+        if translate and lang=="EN":
+            title=translate_to_french(title)
+            summary=translate_to_french(summary)
+        st.markdown(f'<div class="source-label">{clean(name)} · {clean(lang)} · {paris_stamp(item.get("published_at"))}</div>',unsafe_allow_html=True)
+        st.markdown(f"**{title}**")
+        if summary: st.caption(summary[:280])
+        url=item.get("url") or ""
+        if url.startswith(("https://","http://")): st.link_button("Lire l’article",url)
+        st.divider()
 
 def skill_options() -> list[str]:
     return sorted({skill for values in SKILL_VOCAB.values() for skill in values}, key=str.lower)
@@ -203,127 +195,30 @@ def evolution_table(lane: str, items: list[dict]) -> pd.DataFrame:
 
 
 stored = load_news()
-if "news_items" not in st.session_state:
-    st.session_state.news_items = [i for i in stored.get("items", []) if i.get("lane") in LANES]
-
+items = [i for i in stored.get("items", []) if i.get("lane") in LANES]
+history = load_history()
+min_score = 1
+translate_default = False
+cross_items = [i for i in items if i.get("lane")=="Convergence" or len(set(i.get("categories",[])) & set(LANES))>=2]
+st.caption("Actualités : dernière collecte enregistrée le "+paris_stamp(stored.get("generated_at"))+" (Paris)")
+with st.expander("Dates de mise à jour des sources"):
+    for kind,label in [("official-watch","Sites & blogs"),("reddit","Forums Reddit"),("github-release","GitHub Releases")]:
+        health=stored.get("source_status",{}).get(kind,{})
+        st.write(label+" : "+paris_stamp(health.get("last_success"))+" (dernière réponse OK)")
+    st.caption("Les dates détaillées seront renseignées lors de la prochaine collecte V4.")
 with st.sidebar:
     st.markdown("## RadarV369")
-    st.caption("UX/UI × Web Analytics · sources métier mondiales")
-    include_reddit = st.toggle("Reddit métier", value=True)
-    include_releases = st.toggle("GitHub Releases", value=True)
-    max_per_feed = st.slider("Profondeur par source", 2, 10, 5)
-    if st.button("Scanner maintenant", type="primary", use_container_width=True):
-        with st.spinner("Scan mondial UX/UI, Web Analytics et Convergence..."):
-            fresh = live_scan(max_per_feed, include_reddit, include_releases)
-            fresh = [i for i in fresh if i.get("lane") in LANES]
-            st.session_state.news_items = fresh
-            try:
-                save_news(fresh)
-                save_history_snapshot(fresh)
-            except Exception:
-                pass
-        st.success(f"{len(fresh)} signaux métier collectés")
-        st.rerun()
+    st.caption("Veille automatisée · consulte les sources et les dates.")
+    translate_default=st.toggle("Traduire les articles anglais",value=False)
+    st.link_button("Actualiser sur GitHub Actions","https://github.com/Badrben16/analytics-ux-radar/actions")
+    st.caption("La mise à jour est exécutée sur GitHub, pas sur ton ordinateur.")
 
-    st.divider()
-    min_score = st.slider("Pertinence minimum", 1, 5, 2)
-    translate_default = st.toggle("Traduire en français", value=False)
-    st.divider()
-    st.caption("Pas de Trending Now grand public. GEO/AI Search est inclus dans Web Analytics.")
-
-items = [i for i in st.session_state.news_items if i.get("lane") in LANES]
-counts = lane_counts(items)
-skills = skill_mentions(items, 40) if items else []
-history = load_history()
-
-cross_items = [
-    item
-    for item in items
-    if item.get("lane") == "Convergence"
-    or len({c for c in item.get("categories", []) if c in LANES}) >= 2
-]
-
-k1, k2, k3, k4, k5 = st.columns(5)
-k1.metric("Signaux", len(items))
-k2.metric("Web Analytics", counts.get("Web Analytics", 0))
-k3.metric("UX / UI", counts.get("UX / UI", 0))
-k4.metric("Convergence", len(cross_items))
-k5.metric("Skills détectées", len(skills))
-
-(
-    overview_tab,
-    analytics_tab,
-    ux_tab,
-    convergence_tab,
-    evolution_tab,
-    trends_tab,
-    learning_tab,
-    sources_tab,
-    jobs_tab,
-) = st.tabs(
-    [
-        "Radar",
-        "Web Analytics",
-        "UX / UI",
-        "Convergence",
-        "Évolution métiers",
-        "Trends Monde",
-        "Skills & Formations",
-        "Sources",
-        "Jobs & Concurrents",
-    ]
+jobs_tab,analytics_tab,ux_tab,convergence_tab,learning_tab,evolution_tab,trends_tab,sources_tab = st.tabs(
+    ["Jobs & Concurrents","Web Analytics","UX / UI","CRO & Convergence","Formations","Évolution métiers","Trends","Sources"]
 )
-
-with overview_tab:
-    st.markdown("<div class='kicker'>Vue métier</div>", unsafe_allow_html=True)
-    st.markdown("<div class='section-title'>Ce qui change maintenant</div>", unsafe_allow_html=True)
-    st.markdown(
-        "<div class='section-desc'>Top signaux professionnels, puis lecture séparée des deux métiers et de leur zone commune.</div>",
-        unsafe_allow_html=True,
-    )
-
-    top = sorted(
-        [i for i in items if i.get("score", 0) >= min_score],
-        key=lambda x: (x.get("score", 0), x.get("published_at", "")),
-        reverse=True,
-    )[:8]
-    if top:
-        cols = st.columns(4)
-        for idx, item in enumerate(top):
-            with cols[idx % 4]:
-                st.markdown(
-                    f"""
-                    <div class="signal-card" style="min-height:190px">
-                      <div class="source-label">{clean(item.get('lane',''))} · {clean(item.get('watch', item.get('source','')))}</div>
-                      <div class="signal-title">{clean(item.get('title','Sans titre')[:155])}</div>
-                      <div class="muted">Pertinence <b>{item.get('score',1)}/5</b> · {fmt_date(item.get('published_at',''))}</div>
-                    </div>
-                    """,
-                    unsafe_allow_html=True,
-                )
-                if item.get("url"):
-                    st.link_button("Voir", item["url"], use_container_width=True)
-
-    st.markdown("### Trois mutations à surveiller")
-    c1, c2, c3 = st.columns(3)
-    with c1:
-        st.markdown(
-            """<div class="orange-line"><b>Web Analytics</b><br>
-            Dashboard → copilots/agents · audience → product analytics · SEO classique → mesure AI Search/GEO · humains → humains + agents.</div>""",
-            unsafe_allow_html=True,
-        )
-    with c2:
-        st.markdown(
-            """<div class="orange-line"><b>UX / UI</b><br>
-            Écrans → interfaces conversationnelles/multimodales · prototype → canvas + code · IA de production → IA de collaboration et décision.</div>""",
-            unsafe_allow_html=True,
-        )
-    with c3:
-        st.markdown(
-            """<div class="orange-line"><b>Convergence</b><br>
-            Observer → comprendre → concevoir → tester → mesurer. La valeur se déplace vers la qualité des hypothèses et de la décision.</div>""",
-            unsafe_allow_html=True,
-        )
+with jobs_tab:
+    from jobs_ui import render_jobs
+    render_jobs()
 
 with analytics_tab:
     st.markdown("<div class='kicker'>Métier 01</div>", unsafe_allow_html=True)
@@ -332,7 +227,7 @@ with analytics_tab:
         "<div class='section-desc'>Measurement, Product Analytics, qualité des données, IA/agents, AI Search/GEO et mesure des nouveaux parcours.</div>",
         unsafe_allow_html=True,
     )
-    render_feed(items_for_lane(items, "Web Analytics", min_score), translate_default)
+    render_feed([i for i in items if i.get("lane")=="Web Analytics"], translate_default, key="analytics")
 
 with ux_tab:
     st.markdown("<div class='kicker'>Métier 02</div>", unsafe_allow_html=True)
@@ -341,7 +236,7 @@ with ux_tab:
         "<div class='section-desc'>Research, design, accessibilité, Figma, AI-assisted design, Human–AI Interaction et nouvelles interfaces.</div>",
         unsafe_allow_html=True,
     )
-    render_feed(items_for_lane(items, "UX / UI", min_score), translate_default)
+    render_feed([i for i in items if i.get("lane")=="UX / UI"], translate_default, key="ux")
 
 with convergence_tab:
     st.markdown("<div class='kicker'>Zone commune</div>", unsafe_allow_html=True)
@@ -357,7 +252,7 @@ with convergence_tab:
     )
     conv_rows = [i for i in cross_items if i.get("score", 0) >= min_score]
     conv_rows = sorted(conv_rows, key=lambda x: (x.get("score", 0), x.get("published_at", "")), reverse=True)
-    render_feed(conv_rows, translate_default)
+    render_feed(conv_rows, translate_default, key="cro")
 
 with evolution_tab:
     st.markdown("<div class='kicker'>Métier intelligence</div>", unsafe_allow_html=True)
@@ -494,6 +389,15 @@ with sources_tab:
         st.markdown(f"### {lane}")
         st.write(" · ".join(w["name"] for w in SOURCE_WATCHES.get(lane, [])))
 
+    st.markdown("### Dernière collecte et dernières publications")
+    st.caption("Date du snapshot commun : "+paris_stamp(stored.get("generated_at"))+" (Paris). La dernière publication ne prouve pas que toutes les sources ont répondu.")
+    source_rows=[]
+    for kind,label in [("official-watch","Sites & blogs"),("reddit","Forums Reddit"),("github-release","GitHub Releases")]:
+        subset=[i for i in items if i.get("source_type")==kind]
+        last=max((i.get("published_at") or "" for i in subset),default="")
+        health=stored.get("source_status",{}).get(kind,{})
+        source_rows.append({"Type":label,"Publications":len(subset),"Dernière réponse OK (Paris)":paris_stamp(health.get("last_success")),"Sources OK":health.get("ok"),"Erreurs":health.get("errors"),"Plus récente (Paris)":paris_stamp(last)})
+    st.dataframe(pd.DataFrame(source_rows),hide_index=True)
     st.markdown("### Reddit métier")
     st.write(" · ".join(row["name"] for row in REDDIT_FEEDS))
 
@@ -507,7 +411,3 @@ with sources_tab:
         with cols[idx % 4]:
             st.link_button(term, linkedin_search_url(term), use_container_width=True)
 
-
-with jobs_tab:
-    from jobs_ui import render_jobs
-    render_jobs()

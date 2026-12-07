@@ -15,10 +15,10 @@ SOURCE_WATCHES = {
     "Web Analytics": [
         {"name": "Google Analytics", "query": "site:blog.google/products/marketingplatform Google Analytics GA4 measurement", "brand": "google analytics"},
         {"name": "Google Analytics Help", "query": "site:support.google.com/analytics GA4 measurement analytics", "brand": "google analytics"},
-        {"name": "Contentsquare", "query": "site:contentsquare.com analytics AI experience agent journeys", "brand": "contentsquare"},
-        {"name": "Air360", "query": "site:air360.io/blog analytics UX analytics product analytics", "brand": "air360"},
+        {"name": "Contentsquare", "query": "site:contentsquare.com/blog OR site:contentsquare.com/fr-fr/blog", "brand": "contentsquare"},
+        {"name": "Air360", "query": "site:air360.io", "brand": "air360"},
         {"name": "Amplitude", "query": "site:amplitude.com/blog product analytics agent analytics AI analytics", "brand": "amplitude"},
-        {"name": "Mixpanel", "query": "site:mixpanel.com/blog digital analytics AI product analytics 2026", "brand": "mixpanel"},
+        {"name": "Mixpanel", "query": "site:mixpanel.com/blog", "brand": "mixpanel"},
         {"name": "Tealium", "query": "site:tealium.com/blog analytics measurement server-side tagging", "brand": "tealium"},
         {"name": "Adobe Analytics", "query": "site:experienceleague.adobe.com Adobe Analytics customer journey analytics AI", "brand": "adobe analytics"},
         {"name": "Piano Analytics", "query": "site:piano.io analytics product analytics measurement", "brand": "piano"},
@@ -31,7 +31,7 @@ SOURCE_WATCHES = {
         {"name": "Semrush AI Search", "query": "site:semrush.com/blog AI search generative engine optimization analytics", "brand": "semrush"},
     ],
     "UX / UI": [
-        {"name": "Figma", "query": "site:figma.com/blog 2026 AI design UX product design", "brand": "figma"},
+        {"name": "Figma", "query": "site:figma.com/blog", "brand": "figma"},
         {"name": "Figma Research", "query": "site:figma.com/reports designer AI UX 2026", "brand": "figma"},
         {"name": "Nielsen Norman Group", "query": "site:nngroup.com/articles AI UX research usability interaction design", "brand": "nielsen norman"},
         {"name": "Baymard", "query": "site:baymard.com/blog UX usability ecommerce research", "brand": "baymard"},
@@ -145,12 +145,34 @@ SKILL_VOCAB = {
 }
 
 
+# Professional publishers, both French and English.
+SOURCE_WATCHES["Web Analytics"].extend([
+    {"name":"Converteo","query":"site:converteo.com analytics OR tracking OR data","brand":"converteo"},
+    {"name":"Analytics Mania","query":"site:analyticsmania.com/post/","brand":"analytics mania"},
+    {"name":"Simo Ahava","query":"site:simoahava.com analytics OR tagging","brand":"simo ahava"},
+    {"name":"MeasureSchool","query":"site:measureschool.com analytics OR tracking","brand":"measureschool"},
+    {"name":"Air360 FR","query":"site:air360.io/fr/blog/","brand":"air360"},
+    {"name":"Air360 EN","query":"site:air360.io/en/blog/","brand":"air360"},
+    {"name":"Contentsquare FR","query":"site:contentsquare.com/fr-fr/blog/","brand":"contentsquare"},
+])
+SOURCE_WATCHES["UX / UI"].extend([
+    {"name":"UX-Republic","query":"site:ux-republic.com UX OR design OR Figma","brand":"ux-republic"},
+    {"name":"Usabilis","query":"site:usabilis.com UX OR ergonomie OR design","brand":"usabilis"},
+    {"name":"UX Collective","query":"site:uxdesign.cc","brand":"ux collective"},
+    {"name":"Design Systems","query":"site:designsystems.com","brand":"design systems"},
+])
+LANE_TERMS["Web Analytics"].extend(["analyse web","analyse digitale","plan de marquage","qualité des données","mesure d’audience","analyse de parcours"])
+LANE_TERMS["UX / UI"].extend(["recherche utilisateur","accessibilité","ergonomie","expérience utilisateur","test utilisateur","prototypage","conception d’interface"])
+LANE_TERMS["Convergence"].extend(["expérimentation","optimisation de la conversion","parcours client"])
+
 def source_query_urls() -> list[tuple[str, str, str, str]]:
     rows: list[tuple[str, str, str, str]] = []
     for lane, watches in SOURCE_WATCHES.items():
         for watch in watches:
             query = watch["query"]
-            rows.append((lane, watch["name"], watch["brand"], GOOGLE_NEWS_BASE.format(query=quote_plus(query))))
+            for edition in ("en", "fr"):
+                base = GOOGLE_NEWS_BASE if edition == "en" else "https://news.google.com/rss/search?q={query}&hl=fr&gl=FR&ceid=FR:fr"
+                rows.append((lane, watch["name"], watch["brand"], base.format(query=quote_plus(query+" when:90d"))))
     return rows
 
 

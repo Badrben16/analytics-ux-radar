@@ -19,6 +19,17 @@ DATA_PATH = Path("data/news.json")
 USER_AGENT = "RadarV369/2.1 (+https://github.com/Badrben16/analytics-ux-radar)"
 
 
+SCAN_STATUS = {}
+
+def _success(kind):
+    row=SCAN_STATUS.setdefault(kind,{"ok":0,"errors":0})
+    row["ok"]+=1
+    row["last_success"]=datetime.now(timezone.utc).isoformat()
+
+def _failure(kind):
+    row=SCAN_STATUS.setdefault(kind,{"ok":0,"errors":0})
+    row["errors"]+=1
+
 def _clean_html(value: str | None) -> str:
     if not value:
         return ""
@@ -29,14 +40,14 @@ def _clean_html(value: str | None) -> str:
 
 def _parse_date(value: str | None) -> str:
     if not value:
-        return datetime.now(timezone.utc).isoformat()
+        return ""
     try:
         dt = date_parser.parse(value)
         if not dt.tzinfo:
             dt = dt.replace(tzinfo=timezone.utc)
         return dt.astimezone(timezone.utc).isoformat()
     except Exception:
-        return datetime.now(timezone.utc).isoformat()
+        return ""
 
 
 def _domain(url: str) -> str:
@@ -143,11 +154,14 @@ def scan_curated_news(max_per_feed: int = 6) -> list[dict]:
             response = requests.get(url, headers=headers, timeout=12)
             response.raise_for_status()
             feed = feedparser.parse(response.content)
+            if feed.bozo and not feed.entries: raise ValueError("Invalid feed")
+            _success("official-watch")
             for entry in feed.entries[:max_per_feed]:
                 item = _news_entry_to_item(entry, lane, watch_name, brand)
                 if item:
                     items.append(item)
         except Exception:
+            _failure("official-watch")
             continue
     return items
 
@@ -193,11 +207,14 @@ def scan_reddit(max_per_feed: int = 8) -> list[dict]:
             response = requests.get(feed_cfg["url"], headers=headers, timeout=12)
             response.raise_for_status()
             feed = feedparser.parse(response.content)
+            if feed.bozo and not feed.entries: raise ValueError("Invalid feed")
+            _success("reddit")
             for entry in feed.entries[:max_per_feed]:
                 item = _reddit_entry_to_item(entry, feed_cfg)
                 if item:
                     items.append(item)
         except Exception:
+            _failure("reddit")
             continue
     return items
 
@@ -215,7 +232,9 @@ def scan_github_releases(max_per_repo: int = 3) -> list[dict]:
                 timeout=12,
             )
             response.raise_for_status()
-            for release in response.json():
+            releases=response.json()
+            _success("github-release")
+            for release in releases:
                 title = release.get("name") or release.get("tag_name") or repo
                 body = _clean_html(release.get("body", ""))[:1000]
                 text = f"{watch['name']} {title} {body}"
@@ -238,15 +257,16 @@ def scan_github_releases(max_per_repo: int = 3) -> list[dict]:
                 item["score"] = _score_item(item)
                 items.append(item)
         except Exception:
+            _failure("github-release")
             continue
     return items
 
 
 def dedupe(items: Iterable[dict]) -> list[dict]:
-    best: dict[str, dict] = {}
+    best: dict[tuple[str, str], dict] = {}
     for item in items:
         title_key = re.sub(r"[^a-z0-9]+", "", item.get("title", "").lower())[:220]
-        key = title_key or item.get("url", "")
+        key = (item.get("lane", ""), title_key or item.get("url", ""))
         if not key:
             continue
         current = best.get(key)
@@ -263,6 +283,7 @@ def scan_all(
 ) -> list[dict]:
     # `use_gdelt` is kept for backward compatibility only. GDELT is deliberately
     # disabled in V2 because it produced too much off-topic noise.
+    SCAN_STATUS.clear()
     items = scan_curated_news(max_per_feed=max_per_feed)
     if include_reddit:
         items.extend(scan_reddit(max_per_feed=max(4, max_per_feed)))
@@ -273,7 +294,12 @@ def scan_all(
 
 def save_news(items: list[dict], path: Path = DATA_PATH) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
+    previous=load_news(path).get("source_status",{})
+    status={}
+    for kind,row in SCAN_STATUS.items():
+        status[kind]={**row,"last_success":row.get("last_success") or previous.get(kind,{}).get("last_success")}
     payload = {
+        "source_status": status,
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "count": len(items),
         "items": items,

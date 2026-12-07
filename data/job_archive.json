@@ -1,0 +1,45 @@
+[
+  {
+    "id": "Converteo:2265566",
+    "company": "Converteo",
+    "title": "Consultant CRO H/F - CDI",
+    "url": "https://www.hellowork.com/fr-fr/emplois/82927725.html",
+    "location": "Paris 12e",
+    "published_at": "2026-09-02",
+    "first_seen": "2026-12-07T00:00:00+00:00",
+    "active": false,
+    "lanes": [
+      "CRO"
+    ],
+    "skills": [
+      "CRO",
+      "Expérimentation"
+    ],
+    "description_excerpt": "Conseil en optimisation des conversions et expérimentation, avec recours à l’IA. Synthèse de l’annonce Hellowork indexée.",
+    "source": "Hellowork",
+    "date_precision": "day",
+    "archive_status": "Annonce externe indexée ; statut actuel non vérifié"
+  },
+  {
+    "id": "Converteo:archive-zip-601239155",
+    "company": "Converteo",
+    "title": "Consultant CRO H/F - Stage de fin d’études ou alternance",
+    "url": "https://www.ziprecruiter.fr/jobs/601239155-consultant-cro-h-f-stage-de-fin-d-etudes-ou-alternance-a-converteo",
+    "location": "France",
+    "published_at": "2026-09-19",
+    "first_seen": "2026-12-07T00:00:00+00:00",
+    "active": false,
+    "lanes": [
+      "CRO"
+    ],
+    "skills": [
+      "CRO",
+      "Google Analytics",
+      "Adobe Analytics"
+    ],
+    "description_excerpt": "Sensibilité aux outils de web analytics, notamment Google Analytics ou Adobe, et au CRO. Synthèse de l’annonce indexée.",
+    "source": "ZipRecruiter",
+    "date_precision": "day",
+    "archive_status": "Annonce externe indexée ; statut actuel non vérifié"
+  }
+]

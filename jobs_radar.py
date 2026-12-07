@@ -87,13 +87,18 @@ def collect(kind, slug):
         by_id={}
         for number in range(1,21):
             before=len(by_id)
-            soup=page(listing if number==1 else listing+"?page="+str(number))
+            try:
+                soup=page(listing if number==1 else listing+"?page="+str(number))
+            except requests.HTTPError as error:
+                if number>1 and error.response is not None and error.response.status_code==404: break
+                raise
             for a in soup.select("a[href]"):
                 u=urljoin(base,a["href"])
                 match=re.search(r"/jobs/(\d+)(?:-[^/]+)?$",urlparse(u).path.rstrip("/"))
                 if urlparse(u).netloc==slug and match:
-                    canonical=base+urlparse(u).path[urlparse(u).path.index("/jobs/"):]
-                    by_id[match.group(1)]=canonical
+                    canonical=base+urlparse(u).path.rstrip("/")
+                    if match.group(1) not in by_id or urlparse(canonical).path.startswith("/jobs/"):
+                        by_id[match.group(1)]=canonical
             if len(by_id)==before: break
         links=set(by_id.values())
         if not links: raise ValueError("No job links detected; source requires review")

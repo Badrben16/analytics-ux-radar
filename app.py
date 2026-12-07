@@ -3,6 +3,8 @@ from __future__ import annotations
 import html
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
+from urllib.parse import urlencode
+import hashlib
 from langdetect import detect, DetectorFactory
 DetectorFactory.seed = 0
 
@@ -160,17 +162,35 @@ def render_feed(rows: list[dict], translate: bool = False, limit: int = 40, key:
     if not filtered:
         st.info("Aucune publication pour ces filtres dans la dernière collecte.")
         return
-    for item,lang,name in filtered[:limit]:
+    for idx,(item,lang,name) in enumerate(filtered[:limit]):
         title=item.get("title") or "Sans titre"
         summary=item.get("summary") or ""
-        if translate and lang=="EN":
-            title=translate_to_french(title)
-            summary=translate_to_french(summary)
+        original_title,original_summary=title,summary
+        token=hashlib.sha256((title+summary).encode()).hexdigest()[:20]
+        state_key="fr_"+token
+        if lang!="FR" and st.session_state.get(state_key):
+            title,summary=st.session_state[state_key]
         st.markdown(f'<div class="source-label">{clean(name)} · {clean(lang)} · {paris_stamp(item.get("published_at"))}</div>',unsafe_allow_html=True)
         st.markdown(f"**{title}**")
         if summary: st.caption(summary[:280])
         url=item.get("url") or ""
-        if url.startswith(("https://","http://")): st.link_button("Lire l’article",url)
+        cols=st.columns([1,1,1])
+        if url.startswith(("https://","http://")): cols[0].link_button("Lire l’article",url)
+        if lang!="FR":
+            widget_key=f"{key}_{idx}_{token}"
+            if st.session_state.get(state_key):
+                if cols[1].button("Texte original",key=widget_key+"_original"):
+                    del st.session_state[state_key]
+                    st.rerun()
+            elif cols[1].button("Traduire en français",key=widget_key+"_translate"):
+                try:
+                    with st.spinner("Traduction en cours…"):
+                        st.session_state[state_key]=(translate_to_french(original_title),translate_to_french(original_summary))
+                    st.rerun()
+                except Exception:
+                    st.warning("Traduction automatique indisponible. Utilise le lien de traduction externe.")
+            if url.startswith(("https://","http://")):
+                cols[2].link_button("Article en français","https://translate.google.com/translate?"+urlencode({"sl":"auto","tl":"fr","u":url}))
         st.divider()
 
 def skill_options() -> list[str]:
@@ -209,7 +229,7 @@ with st.expander("Dates de mise à jour des sources"):
 with st.sidebar:
     st.markdown("## RadarV369")
     st.caption("Veille automatisée · consulte les sources et les dates.")
-    translate_default=st.toggle("Traduire les articles anglais",value=False)
+    st.caption("Traduction : disponible directement sous chaque article non francophone.")
     st.link_button("Actualiser sur GitHub Actions","https://github.com/Badrben16/analytics-ux-radar/actions")
     st.caption("La mise à jour est exécutée sur GitHub, pas sur ton ordinateur.")
 

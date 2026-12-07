@@ -1,0 +1,124 @@
+"""Public ATS collection, daily history and skill evidence. No API key."""
+import json, re, html
+from pathlib import Path
+from datetime import datetime, timezone, timedelta
+from collections import Counter
+import requests
+
+PATH = Path(__file__).resolve().parent / "data" / "jobs.json"
+# Candidate ATS identifiers: status is reported separately for each source.
+SOURCES = [
+    ("Artefact", "greenhouse", "artefactjobs"),
+    ("fifty-five", "workable", "fifty-five"),
+    ("Converteo", "teamtailor", "jobs.converteo.com"),
+    ("Keyrus", "teamtailor", "jobs.keyrus.fr"),
+    ("Hubvisory", "recruitee", "hubvisory"),
+    ("NEXTON", "smartrecruiters", "NEXTON"),
+    ("Talan", "smartrecruiters", "Talan"),
+    ("VO2 Group", "lever", "vo2group"),
+    ("Dashlane", "greenhouse", "dashlane"),
+]
+WATCH = ["Hub’Sales","Elevate","Equancy / DigitaLinkers","Cartelis","Optimal Ways","UX-Republic","Usabilis","Niji","frog","Accenture Song","Sia Experience","LunaWeb","Scalian"]
+ROLES = {
+    "UX / UI / Design": r"ux|ui|product design|service design|design system|user research|designer|ergonom",
+    "Analytics / Tracking": r"analytics|web analyst|digital analyst|tracking|tagging|measurement|product analyst",
+    "CRO": r"\bcro\b|conversion|experiment",
+    "Product": r"product manager|product owner|product lead",
+    "Data / IA": r"data analyst|data engineer|data scientist|ai engineer|ia engineer|machine learning|consultant data|consultant ia",
+}
+SKILLS = {
+    "GA4": r"\bga4\b|google analytics", "SQL": r"\bsql\b", "BigQuery": r"\bbigquery\b",
+    "Server-side": r"server.side|côté serveur", "Tracking": r"\btracking\b|tagging|plan de marquage",
+    "Data Quality": r"data quality|qualité des données", "Privacy": r"rgpd|gdpr|privacy|first.party",
+    "Tealium": r"\btealium\b", "GTM": r"\bgtm\b|google tag manager", "Piano Analytics": r"piano analytics",
+    "Contentsquare": r"contentsquare", "Python": r"\bpython\b", "JavaScript": r"javascript",
+    "Figma": r"\bfigma\b", "Design System": r"design systems?", "UX Research": r"ux research|user research|recherche utilisateur",
+    "Accessibilité": r"accessibilit|accessibility|\brgaa\b|\bwcag\b",
+    "Prototypage": r"prototyp", "Product Discovery": r"\bdiscovery\b", "CRO": r"\bcro\b|conversion rate",
+    "A/B Testing": r"a/b test|ab testing|expérimentation|experimentation", "Kameleoon": r"kameleoon",
+    "AB Tasty": r"ab tasty", "IA générative": r"generative ai|ia générative|genai|\bllm\b",
+    "IA agentique": r"agentic|agents? ia|ai agents?", "GEO": r"generative engine optimization|\bgeo\b",
+    "Design Ops": r"designops|design ops", "Service Design": r"service design", "Éco-conception": r"éco.conception|eco.design",
+    "Amplitude": r"\bamplitude\b", "Mixpanel": r"mixpanel", "Power BI": r"power bi",
+}
+def plain(s):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]*>", " ", str(s or "")))).strip()
+def get(url, **params):
+    r=requests.get(url, params=params, timeout=20, headers={"User-Agent":"RadarV369/3.0"})
+    r.raise_for_status()
+    return r.json()
+def collect(kind, slug):
+    if kind=="greenhouse":
+        for j in get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs", content="true")["jobs"]:
+            yield j["id"],j["title"],j["absolute_url"],j.get("content"),None,j.get("location",{}).get("name")
+    elif kind=="workable":
+        for j in get(f"https://apply.workable.com/api/v1/widget/accounts/{slug}")["jobs"]:
+            yield j.get("shortcode") or j["url"],j["title"],j["url"],j.get("description"),j.get("published_on"),j.get("city")
+    elif kind=="recruitee":
+        for j in get(f"https://{slug}.recruitee.com/api/offers/")["offers"]:
+            yield j["id"],j["title"],j["careers_url"],str(j.get("description",""))+" "+str(j.get("requirements","")),j.get("published_at"),j.get("city")
+    elif kind=="lever":
+        for j in get(f"https://api.lever.co/v0/postings/{slug}",mode="json"):
+            yield j["id"],j["text"],j["hostedUrl"],j.get("descriptionPlain","")+" "+ " ".join(x.get("content","") for x in j.get("lists",[])),None,j.get("categories",{}).get("location")
+    elif kind=="smartrecruiters":
+        offset=0
+        while True:
+            page=get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings",limit=100,offset=offset)
+            for j in page["content"]:
+                if not any(re.search(p,j["name"],re.I) for p in ROLES.values()): continue
+                d=get(j["ref"])
+                yield j["id"],j["name"],f"https://jobs.smartrecruiters.com/{slug}/{j['id']}", " ".join(v.get("text","") for v in d.get("jobAd",{}).get("sections",{}).values()),j.get("releasedDate"),j.get("location",{}).get("city")
+            offset+=len(page["content"])
+            if not page["content"] or offset>=page["totalFound"]: break
+    elif kind=="teamtailor":
+        # Public career pages expose structured JobPosting JSON-LD, no private API.
+        from bs4 import BeautifulSoup
+        from urllib.parse import urljoin,urlparse
+        base=f"https://{slug}"
+        def page(url):
+            r=requests.get(url,timeout=20,headers={"User-Agent":"RadarV369/3.0"})
+            r.raise_for_status()
+            return BeautifulSoup(r.text,"html.parser")
+        links=set()
+        for a in page(base+"/jobs").select("a[href]"):
+            u=urljoin(base,a["href"])
+            if urlparse(u).netloc==slug and re.search(r"/jobs/\d+",urlparse(u).path): links.add(u.split("?")[0])
+        if not links: raise ValueError("No job links detected; source requires review")
+        for u in sorted(links):
+            for tag in page(u).select('script[type="application/ld+json"]'):
+                try: obj=json.loads(tag.string or tag.get_text())
+                except ValueError: continue
+                for j in (obj if isinstance(obj,list) else obj.get("@graph",[obj])):
+                    if j.get("@type")!="JobPosting": continue
+                    loc=j.get("jobLocation",{})
+                    yield u,j.get("title",""),u,j.get("description"),j.get("datePosted"),plain(loc)
+def load():
+    if PATH.exists(): return json.loads(PATH.read_text(encoding="utf-8"))
+    return {"jobs":[],"sources":[],"generated_at":None}
+def refresh():
+    old=load()
+    now=datetime.now(timezone.utc).isoformat()
+    jobs={j["id"]:j for j in old["jobs"]}
+    status=[]
+    for company,kind,slug in SOURCES:
+        seen=set()
+        try:
+            rows=list(collect(kind,slug))
+            for ident,title,url,desc,published,loc in rows:
+                if not isinstance(url,str) or not url.startswith("https://"): continue
+                lanes=[k for k,p in ROLES.items() if re.search(p,title,re.I)]
+                if not lanes: continue
+                key=f"{company}:{ident}"
+                description=plain(desc)
+                skills=[k for k,p in SKILLS.items() if re.search(p,title+" "+description,re.I)]
+                jobs[key]={"id":key,"company":company,"title":title,"url":url,"location":plain(loc),"published_at":published,"first_seen":jobs.get(key,{}).get("first_seen",now),"last_seen":now,"active":True,"lanes":lanes,"skills":skills,"description_available":bool(description)}
+                seen.add(key)
+            for j in jobs.values():
+                if j["company"]==company and j["id"] not in seen: j["active"]=False
+            status.append({"company":company,"status":"OK","count":len(seen)})
+        except Exception as e:
+            status.append({"company":company,"status":"Erreur / à vérifier","detail":str(e)[:180]})
+    PATH.parent.mkdir(exist_ok=True)
+    PATH.write_text(json.dumps({"generated_at":now,"sources":status,"jobs":list(jobs.values())},ensure_ascii=False,indent=2),encoding="utf-8")
+    if not any(s["status"]=="OK" for s in status): raise RuntimeError("All sources failed")
+if __name__=="__main__": refresh()

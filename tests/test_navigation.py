@@ -1,0 +1,21 @@
+import unittest
+from unittest.mock import patch
+from streamlit.testing.v1 import AppTest
+from datetime import datetime, timezone
+
+class NavigationTest(unittest.TestCase):
+    def test_pages(self):
+        now=datetime.now(timezone.utc).isoformat()
+        news={"generated_at":now,"items":[{"title":"UX research design systems","summary":"An English article on usability and user research.","url":"https://example.com/article","published_at":now,"watch":"Example","source_type":"official-watch","lane":"UX / UI","categories":["UX / UI"],"score":3}]}
+        jobs={"generated_at":now,"sources":[],"jobs":[{"id":"test","company":"Example","title":"UX Designer","location":"Paris","published_at":now,"first_seen":now,"active":True,"lanes":["UX / UI / Design"],"skills":["Figma"],"url":"https://example.com/job","description_excerpt":"Build accessible interfaces."}]}
+        def fixture(name,default): return (jobs if name=="jobs.json" else news,"Test")
+        with patch("snapshots.snapshot",side_effect=fixture):
+            app=AppTest.from_file("app.py",default_timeout=30).run()
+            self.assertFalse(app.exception, str(app.exception))
+            self.assertTrue(any("UX Designer" in s.value for s in app.subheader))
+            app.radio[0].set_value("UX / UI").run()
+            self.assertFalse(app.exception,str(app.exception))
+            self.assertTrue(any("UX research design systems" in s.value for s in app.subheader))
+            app.radio[0].set_value("À propos du Radar").run()
+            self.assertFalse(app.exception,str(app.exception))
+            self.assertTrue(any("À propos du Radar" in s.value for s in app.title))

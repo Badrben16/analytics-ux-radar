@@ -111,7 +111,7 @@ def refresh():
                 key=f"{company}:{ident}"
                 description=plain(desc)
                 skills=[k for k,p in SKILLS.items() if re.search(p,title+" "+description,re.I)]
-                jobs[key]={"id":key,"company":company,"title":title,"url":url,"location":plain(loc),"published_at":published,"first_seen":jobs.get(key,{}).get("first_seen",now),"last_seen":now,"active":True,"lanes":lanes,"skills":skills,"description_available":bool(description)}
+                jobs[key]={"id":key,"company":company,"title":title,"url":url,"location":plain(loc),"published_at":published,"first_seen":jobs.get(key,{}).get("first_seen",now),"last_seen":now,"active":True,"lanes":lanes,"skills":skills,"description_available":bool(description),"description_excerpt":description[:180]}
                 seen.add(key)
             for j in jobs.values():
                 if j["company"]==company and j["id"] not in seen: j["active"]=False

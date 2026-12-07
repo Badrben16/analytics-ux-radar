@@ -1,5 +1,6 @@
 import streamlit as st
 import pandas as pd
+import altair as alt
 from collections import Counter
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
@@ -38,10 +39,34 @@ def render_jobs():
         df=pd.DataFrame([{"Entreprise":j["company"],"Poste":j["title"],"Métiers":", ".join(j["lanes"]),"Lieu":j["location"],"Publication":str(j["published_at"] or "Non fournie"),"Observée le":j["first_seen"][:10],"Compétences":", ".join(j["skills"]),"Lien":j["url"]} for j in matched])
         st.dataframe(df,column_config={"Lien":st.column_config.LinkColumn("Offre originale",display_text="Consulter")},hide_index=True)
         st.download_button("Exporter ces offres (CSV)",df.to_csv(index=False).encode("utf-8-sig"),"jobs-radar.csv","text/csv")
+        st.subheader("Fiches de poste")
+        choice=st.selectbox("Sélectionner une offre", [j["id"] for j in matched],format_func=lambda ident: next(j["company"]+" — "+j["title"] for j in matched if j["id"]==ident),key="job_detail")
+        job=next(j for j in matched if j["id"]==choice)
+        with st.container(border=True):
+            st.markdown("#### "+job["title"])
+            st.caption(job["company"]+" · "+job["location"])
+            st.write("**Compétences détectées :** "+(", ".join(job["skills"]) or "Non renseignées"))
+            st.write("**Publication :** "+str(job.get("published_at") or "Non renseignée"))
+            st.write("**Première observation :** "+job["first_seen"][:10])
+            if job.get("description_excerpt"):
+                st.caption("Extrait de la description")
+                st.text(job["description_excerpt"])
+            else:
+                st.caption("Description non enregistrée dans ce snapshot. Consulte la fiche originale.")
+            st.link_button("Lire la fiche de poste complète / postuler",job["url"],type="primary")
         st.subheader("Évolution des profils observés")
-        trend=pd.DataFrame([{"Semaine":pd.Timestamp(j["first_seen"]).tz_localize(None).to_period("W").start_time,"Métier":lane} for j in rows for lane in j["lanes"]])
-        st.line_chart(trend.groupby(["Semaine","Métier"]).size().unstack(fill_value=0))
-        st.caption("Historique à partir de la première collecte ; une offre peut appartenir à plusieurs métiers.")
+        trend=pd.DataFrame([{"Date":pd.Timestamp(j["first_seen"]).tz_convert("Europe/Paris").tz_localize(None).normalize(),"Métier":lane} for j in rows for lane in j["lanes"]])
+        daily=trend.groupby(["Date","Métier"]).size().reset_index(name="Nouvelles offres")
+        dates=sorted(daily["Date"].unique())
+        if len(dates)<2:
+            st.info("Une seule journée de collecte disponible pour ces filtres. Une courbe nécessite au moins deux dates réelles.")
+            st.dataframe(daily,hide_index=True)
+        else:
+            grid=pd.MultiIndex.from_product([dates,sorted(daily["Métier"].unique())],names=["Date","Métier"])
+            daily=daily.set_index(["Date","Métier"]).reindex(grid,fill_value=0).reset_index()
+            chart=alt.Chart(daily).mark_line(point=False,strokeWidth=3).encode(x=alt.X("Date:T",title="Première observation"),y=alt.Y("Nouvelles offres:Q",title="Nouvelles offres",scale=alt.Scale(zero=True)),color=alt.Color("Métier:N"),tooltip=["Date:T","Métier:N","Nouvelles offres:Q"]).interactive()
+            st.altair_chart(chart,use_container_width=True)
+        st.caption("Nouvelles offres par date de première observation, et non par date de publication. Seules les dates avec des offres dans ce périmètre sont tracées. Une offre peut relever de plusieurs métiers. Désactive le filtre des offres actives pour inclure les offres archivées.")
         st.subheader("Formations proposées selon les offres")
         for m in recommend_modules([selected] if counts and selected!="Toutes les compétences" else [s for s,n in counts.most_common()],limit=6):
             with st.expander(m["skill"]+" · "+m.get("duration","")):

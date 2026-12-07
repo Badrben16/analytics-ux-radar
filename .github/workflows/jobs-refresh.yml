@@ -14,6 +14,7 @@ on:
       - jobs_radar.py
       - jobs_ui.py
       - app.py
+      - translation.py
       - .github/workflows/jobs-refresh.yml
 permissions:
   contents: write
@@ -30,7 +31,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt beautifulsoup4
-      - run: python -m py_compile jobs_radar.py jobs_ui.py app.py
+      - run: python -m py_compile jobs_radar.py jobs_ui.py app.py translation.py radar.py source_catalog.py
       - run: python -m unittest discover -s tests -p 'test_jobs*.py'
       - run: python jobs_radar.py
         if: github.event_name != 'pull_request'

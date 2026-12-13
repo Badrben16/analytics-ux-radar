@@ -1,9 +1,9 @@
 {
   "source_status": {
     "official-watch": {
-      "ok": 76,
-      "errors": 6,
-      "last_success": "2026-12-12T22:16:24.251867+00:00"
+      "ok": 82,
+      "errors": 0,
+      "last_success": "2026-12-13T21:43:17.794637+00:00"
     },
     "reddit": {
       "ok": 0,
@@ -13,16 +13,59 @@
     "github-release": {
       "ok": 6,
       "errors": 0,
-      "last_success": "2026-12-12T22:16:25.484934+00:00"
+      "last_success": "2026-12-13T21:43:19.220179+00:00"
     }
   },
-  "generated_at": "2026-12-12T22:16:25.490524+00:00",
-  "count": 190,
+  "generated_at": "2026-12-13T21:43:19.223660+00:00",
+  "count": 214,
   "items": [
+    {
+      "title": "Matomo · 6.1.0-b5.20261213180418",
+      "summary": "## Matomo 6.1.0-b5.20261213180418 (Pre-release) We recommend to read [this FAQ](https://matomo.org/faq/how-to-update/faq_159/) before using a pre-release in a production environment. Please use the attached archives for installing or updating Matomo. The source code download is only meant for developers and will require extra work to install it. - Latest stable production release can be found at https://matomo.org/download/ ([learn more](https://matomo.org/docs/installation/)) (recommended) - Beta and Release Candidate releases can be found at https://builds.matomo.org/ ([learn more](https://matomo.org/faq/how-to-update/faq_159/))",
+      "url": "https://github.com/matomo-org/matomo/releases/tag/6.1.0-b5.20261213180418",
+      "domain": "github.com",
+      "published_at": "2026-12-13T18:37:02+00:00",
+      "source": "GitHub Releases",
+      "watch": "Matomo",
+      "source_type": "github-release",
+      "lane": "Web Analytics",
+      "query": "matomo-org/matomo",
+      "lane_matches": {
+        "Web Analytics": [
+          "matomo"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "What is LLM traffic? - Contentsquare",
+      "summary": "What is LLM traffic? Contentsquare",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vekhxT1piTHhLajJRNTNTcFBLeFlqUTlNSnNQMFI0cnptS2t2azltMjVFcm1RSG5hb0tjZnNPdkR1YTdtcW9pMnY2aXBIVFd6d1hlVFM3TG95QVU?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-11T22:40:10+00:00",
+      "source": "Contentsquare",
+      "watch": "Contentsquare Experience",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "Contentsquare Experience · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "contentsquare"
+        ]
+      },
+      "categories": [
+        "Convergence",
+        "Web Analytics"
+      ],
+      "score": 3
+    },
     {
       "title": "GA4 shows no data despite successful g/collect requests (HTTP 204) - Google Help",
       "summary": "GA4 shows no data despite successful g/collect requests (HTTP 204) Google Help",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUszNHFSRTZjaE5GUlN0cWdKMXJlLU04OHNUODctWXdtbHlaYnFKa0JmZktrcXVYUkY5TlVFRUVmcC1pRktMYVI0eXZxbEIzZXU2SXIzdDFVNG9PWkFEXzNsc2VKaWFlVkJNZnVzN2M0XzZ3R0tVOURkTnozeWw5OTA3S1dxYnBnYVloSEx6M0V2WVZnb1FKNkRXTG44RUVpQzV2UDlZak8tNVZMQ2Ffa095RjNDVVVoYURmQ050Wlp1QQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNX3VGZU9sekwzM0c3am1BTU1LbDR0Q242MXVoY0tWbGRQeVlaUUwzc18zRGFDWmJqUVJhYVI1a2V0TTFLLThkX29xdmx2anQyZ3NmTkV6S2Foc3lHM2dpWktQeXdMbFptTk1rQ3EwcTg0VEE2V2ROTllpelBTVU1IVmZVX04xN3ZlVjBIX25rSUd0NWhOdFpUVXJyN3pNZUtLU3dtbDZCaTFTaGFOOEczVHF6NGMwU3VpUERFNXhBWDNvNXRBQXc?oc=5",
       "domain": "news.google.com",
       "published_at": "2026-12-11T21:28:40+00:00",
       "source": "Google Help",
@@ -79,6 +122,62 @@
       "score": 2
     },
     {
+      "title": "GA4 cross-domain tracking: _gl parameter not appended from Squarespace to Flodesk - Google Help",
+      "summary": "GA4 cross-domain tracking: _gl parameter not appended from Squarespace to Flodesk Google Help",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSXE0VmF5MnN2b3NVVlZ1SUhmYjBTbkJmdUtPdXoxYzl6SVBBRWQ3c2ZPcTZPRXRNcVR0dzhuYUljY0JRUXhNcl9sT3VRX25MeXFxWTNNdHZyam1wWTQ3R1lLY1FrdjZER0JnS1FxWllsY0xJWFlJQ09lU0FCVS1DS0lLdXJXS19fTmVFU3lrU1kwLTdUaEZqamFxT3EtQTAwd2Rxc2FfUU9YeGNtWGR2eUdkQUpnZnFoaEhxYjhEcUlfbzRubVVwdmFHT0wzNS0zZ1M4Z3djWFliZw?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-10T21:33:55+00:00",
+      "source": "Google Help",
+      "watch": "Google Analytics Help",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Google Analytics Help · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "ga4",
+          "tracking"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "I’ve seen this movie before: what past technology waves tell us about AI | by Serra Kiziltan | Dec, 2026 - UX Collective",
+      "summary": "I’ve seen this movie before: what past technology waves tell us about AI | by Serra Kiziltan | Dec, 2026 UX Collective",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTkV6YThpU2ZwUkJVMlN2M1g0OFBqSDZFUTY2VV9NSFY3STZaeXNYZUt0S1VIMmNzRE1YN2Rxb2V1Z2ZhdnhpV1pQcjhxYkhuWnkwV0tSTm5sbmVhT3lnSGkyT3pwZVBLaTNzWUpuQjhwU1F0OXpRN2ZRMS1xMGtyeGRoX1p4LUdjTllJMDZuZk01TGRWVGxGMUM3UFJhWHhvNVoxTHNR?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-10T20:36:37+00:00",
+      "source": "UX Collective",
+      "watch": "UX Collective",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "UX Collective · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 2
+    },
+    {
+      "title": "Form follows prompt. Riding the Fire Horse as we rewrite our… | by Raoul Flaminzeanu | Dec, 2026 - UX Collective",
+      "summary": "Form follows prompt. Riding the Fire Horse as we rewrite our… | by Raoul Flaminzeanu | Dec, 2026 UX Collective",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JQTNEcElkaFhSZExTNlpwZEtoUENSYy1Sa0Y3VHhMT0Z4dWVYbG5oWUtnQTloYmItR2k1dk9ZUlppdGZWSW5TRGhFOXJCM2lMUDNielhrdUNvVFE2dkhMTFVn?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-10T20:35:12+00:00",
+      "source": "UX Collective",
+      "watch": "UX Collective",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "UX Collective · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 2
+    },
+    {
       "title": "Matomo · 6.1.0-rc1",
       "summary": "## Matomo 6.1.0-rc1 (Pre-release) We recommend to read [this FAQ](https://matomo.org/faq/how-to-update/faq_159/) before using a pre-release in a production environment. Please use the attached archives for installing or updating Matomo. The source code download is only meant for developers and will require extra work to install it. - Latest stable production release can be found at https://matomo.org/download/ ([learn more](https://matomo.org/docs/installation/)) (recommended) - Beta and Release Candidate releases can be found at https://builds.matomo.org/ ([learn more](https://matomo.org/faq/how-to-update/faq_159/))",
       "url": "https://github.com/matomo-org/matomo/releases/tag/6.1.0-rc1",
@@ -100,50 +199,25 @@
       "score": 3
     },
     {
-      "title": "Matomo · 6.1.0-b5.20261210180357",
-      "summary": "## Matomo 6.1.0-b5.20261210180357 (Pre-release) We recommend to read [this FAQ](https://matomo.org/faq/how-to-update/faq_159/) before using a pre-release in a production environment. Please use the attached archives for installing or updating Matomo. The source code download is only meant for developers and will require extra work to install it. - Latest stable production release can be found at https://matomo.org/download/ ([learn more](https://matomo.org/docs/installation/)) (recommended) - Beta and Release Candidate releases can be found at https://builds.matomo.org/ ([learn more](https://matomo.org/faq/how-to-update/faq_159/))",
-      "url": "https://github.com/matomo-org/matomo/releases/tag/6.1.0-b5.20261210180357",
-      "domain": "github.com",
-      "published_at": "2026-12-10T18:27:30+00:00",
-      "source": "GitHub Releases",
-      "watch": "Matomo",
-      "source_type": "github-release",
+      "title": "Measurement Protocol purchases with valid client_id and session_id land in \"(unassigned import)\" - Google Help",
+      "summary": "Measurement Protocol purchases with valid client_id and session_id land in \"(unassigned import)\" Google Help",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZE5rM2xFcmlYT0h0TXI2ZmdnYWtPNlA0WFZ4NzY4alFkT2E2cEF2MlJwcGw2X2tfaTBCVE56LWh4YmM3dldsNlFjX2hiWktMZERISHhmYndlWG8tYjdXYi1wU3hjWkhybGhsOXpvc0FNalpnUzBLbGRkeWpwdjM4bg?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-10T11:04:57+00:00",
+      "source": "Google Help",
+      "watch": "Google Analytics Help",
+      "source_type": "official-watch",
       "lane": "Web Analytics",
-      "query": "matomo-org/matomo",
+      "query": "Google Analytics Help · source surveillée",
       "lane_matches": {
         "Web Analytics": [
-          "matomo"
+          "measurement"
         ]
       },
       "categories": [
         "Web Analytics"
       ],
       "score": 3
-    },
-    {
-      "title": "How to Analyze PDPs to Improve UX and Conversions - Contentsquare",
-      "summary": "How to Analyze PDPs to Improve UX and Conversions Contentsquare",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kQ2lHY2dOVGdBXzhRN0tfZWxaTGhmMWxQSUM5d185eUtPcmNmSURqbFdSMnJWTGJwRTlnMk9UcUNmZVU4NVowRnlicV9kNEFCYm5GNFlKY0VPOXJYekdv?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "source": "Contentsquare",
-      "watch": "Contentsquare",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Contentsquare · source surveillée",
-      "lane_matches": {
-        "Web Analytics": [
-          "contentsquare"
-        ],
-        "Convergence": [
-          "conversion"
-        ]
-      },
-      "categories": [
-        "Web Analytics",
-        "Convergence"
-      ],
-      "score": 4
     },
     {
       "title": "Lighthouse · v13.8.0",
@@ -184,6 +258,27 @@
       },
       "categories": [
         "UX / UI"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Generative AI performance data and platform properties in the Search Console API | Google Search Central Blog - Google for Developers",
+      "summary": "Generative AI performance data and platform properties in the Search Console API | Google Search Central Blog Google for Developers",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeVFIeGxtUnBYWEQ4SmhpSWxicHNOS3pxUkxVMDFxaUNNaGlXLVpCQ09wRXJSd2lOdmRMdzNIY08zb1pveGhwYkRqTG92Y1g4R0c0Z3N1OERwWlVBYlJYbjhLaU14YU5GLWpiOUppQ3g3MEhVem1iQ3V1S2hjbDRjRnMtQl91WmNM?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-09T14:02:11+00:00",
+      "source": "Google for Developers",
+      "watch": "Google Search Central",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Google Search Central · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "search console"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
       ],
       "score": 3
     },
@@ -230,27 +325,6 @@
       "score": 3
     },
     {
-      "title": "Inside a Figma PM’s AI toolkit - Figma",
-      "summary": "Inside a Figma PM’s AI toolkit Figma",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NQmtCYUNHazdBekd3RzdoU1ZoYzlpcDZKbmRNSGMwOFotakZTeUNnYTd3NjVKc3NRRlY3WTRiREtVVmVVeE1FVzNMRXRIa2lMR1QyUXE0OFlFeFNwSmVjS0Z4X1lqWnpZ?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-12-09T00:31:16+00:00",
-      "source": "Figma",
-      "watch": "Figma",
-      "source_type": "official-watch",
-      "lane": "UX / UI",
-      "query": "Figma · source surveillée",
-      "lane_matches": {
-        "UX / UI": [
-          "figma"
-        ]
-      },
-      "categories": [
-        "UX / UI"
-      ],
-      "score": 3
-    },
-    {
       "title": "PostHog · hog 1.2.0",
       "summary": "hog 1.2.0. hog/README.md describes how to install it, and hog/CHANGELOG.md lists the changes.",
       "url": "https://github.com/PostHog/posthog/releases/tag/hog/v1.2.0",
@@ -293,6 +367,23 @@
       "score": 3
     },
     {
+      "title": "Is the way organisations think the next frontier of design? | by @dalladay | Dec, 2026 - UX Collective",
+      "summary": "Is the way organisations think the next frontier of design? | by @dalladay | Dec, 2026 UX Collective",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRTN6UG5jdkVLd0kzSDRaRXV3bzhkU3Bkd1RCcjBWMFZ3S1F6UW0xbzBwR0VSNzN1elRvdE1ld1AtYWNNSmNQNG5FVUFTeXRteDZReEpiVFg1amdxMXNlMXlidGF5MEJWMVAyMTJiNzV4SHBqYUExQ2F2SnpoajFNTXFJTEgydWI0RnZwVWtaVDZTUHlWRHc?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-08T12:13:17+00:00",
+      "source": "UX Collective",
+      "watch": "UX Collective",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "UX Collective · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 2
+    },
+    {
       "title": "Commerce agentique : comment agentifier le parcours d’achat ? - Converteo",
       "summary": "Commerce agentique : comment agentifier le parcours d’achat ? Converteo",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uN01MeDBvd0kwZUxVVFBjM0dZQ01ZMWVBZl82UlF1QjMxYXVFYnltLXlnZ3Y4aXBGNFlKWXZielphbGJ6eHBHNGVzVXF6dGtVTDUzZGVweWsyaXpsQjQwRU5UVU5HTU5LT1BvS1lUaXhadXRnT0JyMEhFbzQ?oc=5",
@@ -308,27 +399,6 @@
         "Web Analytics"
       ],
       "score": 2
-    },
-    {
-      "title": "The Gym Group banks over £6m from 15 winning tests - Optimizely",
-      "summary": "The Gym Group banks over £6m from 15 winning tests Optimizely",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2Mjh5MktNMU9nR0lhZ3JCZGJFNHA2QTFYR1VaNHNmbXozT0MzQmxsN1NxajdwdFpNQVNjZExLU0llRlRkbk00bWhrcV9KUDNhX2d1N2Q1OE9STTNpbGtkTGEzTGdBcDRVWnJuaEFKY3dLV1ZqSWtLY3J3?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-12-08T06:49:22+00:00",
-      "source": "Optimizely",
-      "watch": "Optimizely",
-      "source_type": "official-watch",
-      "lane": "Convergence",
-      "query": "Optimizely · source surveillée",
-      "lane_matches": {
-        "Convergence": [
-          "optimizely"
-        ]
-      },
-      "categories": [
-        "Convergence"
-      ],
-      "score": 3
     },
     {
       "title": "PostHog · @posthog/agent 2.4.374",
@@ -350,6 +420,23 @@
         "Web Analytics"
       ],
       "score": 3
+    },
+    {
+      "title": "The human-centered approach designers bring to AI evals | by Arin Bhowmick | Dec, 2026 - UX Collective",
+      "summary": "The human-centered approach designers bring to AI evals | by Arin Bhowmick | Dec, 2026 UX Collective",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLVlkcmRhMmg5dl93dnZTdGJFOTUxV1c3bEU1TmdPLVg0cTRfZ0VCaW5DMG42QTFnTnQwZXRCMTZuZE01VW1CQWh0SUpkYXJwWmpTQzcyM3JuTDBLeW5zWmxNMnJHa2FXT1M4UEV6N0dVbVMtX0VxWjZseklxRnNON19qNENTRm1yeDdyY0FabzBQdw?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-08T03:47:28+00:00",
+      "source": "UX Collective",
+      "watch": "UX Collective",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "UX Collective · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 2
     },
     {
       "title": "Les méthodes de l'UX Research - User research / Recherche utilisateur - Usabilis",
@@ -396,9 +483,26 @@
       "score": 3
     },
     {
+      "title": "A forklift to pick a daisy. Many AI features are replacing small… | by Jon Sabutis | Dec, 2026 - UX Collective",
+      "summary": "A forklift to pick a daisy. Many AI features are replacing small… | by Jon Sabutis | Dec, 2026 UX Collective",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0welFGNTBYbWVSWlpDZ1BPcXZsLURYSnpjX3RZSTh3bXVDUUcza1BUQWJ1UGg1bWhDLW5vdVFwSmNyZDJ5czhCRThBdi0wczhsY2dOU2FzT2Rpd2gzLTVUNVEtRzBlNF9CaFBJ?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-06T16:00:53+00:00",
+      "source": "UX Collective",
+      "watch": "UX Collective",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "UX Collective · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 2
+    },
+    {
       "title": "Social Commerce in Southeast Asia: What European Brands Need to Know - Contentsquare",
       "summary": "Social Commerce in Southeast Asia: What European Brands Need to Know Contentsquare",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xcnlfaWQzN0pMN0ZWZGdsRkJFOTV2RnJveUh4WjJFczFqS2JUTldDd0daVmNPRVN6SXVVbllaYVplVk02cmxlenZfUGpaeWRpNkl2cXNRMmE4ZWxjVkxIeHBqYWI1Nk1USld3QU13?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKZFV5MjJFSWxQVnUyZktleHlOampsamIteWYwdEtYWk5NQVdFOWkyR1VRZjBmNW0tOVRsa25LV21ROFBkUk53NGszZVhLaUpWaFdTR2dZaUFHMzJ0a3VENFVCSG9pSzRhSDBKTURWUnRZQQ?oc=5",
       "domain": "news.google.com",
       "published_at": "2026-12-06T08:00:00+00:00",
       "source": "Contentsquare",
@@ -413,6 +517,49 @@
       },
       "categories": [
         "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "10 Feature Requests - ChatGPT User Experience Improvement Proposal - OpenAI Developer Community",
+      "summary": "10 Feature Requests - ChatGPT User Experience Improvement Proposal OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMFVYME51LUZHOWl5cEVKc0FoLXVIYlFJblVjZkRZeFFIcjBHcEpsSFpRMDlGd0NxYjN3SjVpOWl5MU9EdGJxWkF0QTgzZjFBa0Q3R24yb1lIaHZkLUMzX0l5a3FKZkhCQUxhSWlFbW9HMG9HcU5BMFAxMUpSWEVWZkU3MFpJUS1Rc280UFdnMm9ybU5uVl9CWGJyUU04NjZsM2hRYWRR?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-05T19:12:40+00:00",
+      "source": "OpenAI Developer Community",
+      "watch": "OpenAI Search",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "OpenAI Search · source surveillée",
+      "lane_matches": {
+        "UX / UI": [
+          "user experience"
+        ]
+      },
+      "categories": [
+        "Web Analytics",
+        "UX / UI"
+      ],
+      "score": 3
+    },
+    {
+      "title": "The people who hold design systems together | by Chris R Becker | Dec, 2026 - UX Collective",
+      "summary": "The people who hold design systems together | by Chris R Becker | Dec, 2026 UX Collective",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT0NrbFF2ZXJwcS1qVVNTNGFrTTlwSkZUWGgweDZRelowSGYtM3RqaE5VdVYtVUE5My00ZWM1Uk5ZT3VIWjNrRGlrWFc2Sm85enZhcy14RFZCUnllWU5RLUZJNkRoVVdUdXdPSldXVHpfaldObW00aDBaNlpld2pEdzhR?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-04T12:18:46+00:00",
+      "source": "UX Collective",
+      "watch": "UX Collective",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "UX Collective · source surveillée",
+      "lane_matches": {
+        "UX / UI": [
+          "design system"
+        ]
+      },
+      "categories": [
+        "UX / UI"
       ],
       "score": 3
     },
@@ -497,23 +644,6 @@
       "score": 2
     },
     {
-      "title": "Let's rebuild Monday and preserve it for the future - Page 3 - ChatGPT - OpenAI Developer Community",
-      "summary": "Let's rebuild Monday and preserve it for the future - Page 3 - ChatGPT OpenAI Developer Community",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWZhay1aUXBiXzlITGlMeUk0eGJhYlFIZ0VuQ2VVRTEtZTVoalE4cU5pS3ZTNllLYjlGWll5eWRRaHBRSF8zc0I5UUtFZHFzU0x5WVlSZlNwcEFCb1pKSk90Y3NQci12b0hzaVlobU93TElyV25ZTXBXaGpLbUkxU2IydENRYzRCTklFUjBxUEg1WjlPWU81cFc5MVM?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-12-04T08:00:00+00:00",
-      "source": "OpenAI Developer Community",
-      "watch": "OpenAI Search",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "OpenAI Search · source surveillée",
-      "lane_matches": {},
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 2
-    },
-    {
       "title": "Filtrer le trafic par nom d'hôte Web dans Google Analytics - Google Help",
       "summary": "Filtrer le trafic par nom d'hôte Web dans Google Analytics Google Help",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON25MRVV4ZGlqTmJvY18wcVM2TnFleFFVcHBUQXJlZ0d6TTJYMGUwMllmTVRaZEJub0NGWnhlaDdvdWRSN011c3RRNGhBSGtzbDFMUEdkeFJaTXp1NXNidk00a2RHWGdFNk5ZRjFDUlZWTTd0UXc2X25mNFRTUGhoeEpoaHNWUQ?oc=5",
@@ -533,23 +663,6 @@
         "Web Analytics"
       ],
       "score": 3
-    },
-    {
-      "title": "Senior Data Engineer H/F - CDI - Converteo",
-      "summary": "Senior Data Engineer H/F - CDI Converteo",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TZTJDVUJqdTk4U1FJWEZBYnhvRFBUVEFhY0J2Zi1rNlkzckZpR0R2WDVtWWxCQktsVkJyUUQ4UGVacGViUklfekxjODFzZ1dDU1YtSnA5c2lrdXVrRC1DazdISkVJZkhvcnFQQktqNWxXT1NhakJR?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-12-03T19:11:30+00:00",
-      "source": "Converteo",
-      "watch": "Converteo",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Converteo · source surveillée",
-      "lane_matches": {},
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 2
     },
     {
       "title": "Data Model Structure | Analytics - Piano Software",
@@ -625,6 +738,48 @@
       "lane_matches": {
         "Web Analytics": [
           "contentsquare"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "How to be heard within the AI search conversation | Google Search Central Blog - Google for Developers",
+      "summary": "How to be heard within the AI search conversation | Google Search Central Blog Google for Developers",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNktaUjhRX010TnlBa3J4YVVTaU9sWXp1akhfU0poVXVqR2s3d1pUdlFvTDl0RmFMemNXcVRuY3FubGtudy1rbHBndlJvYXlhZmxNcmVoQ2RZX1hjUjRTZ0MwajNVeU91emxBeTZKZTY2YTZyUTRjZEZJWmp5a3M5VVF3?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "source": "Google for Developers",
+      "watch": "Google Search Central",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Google Search Central · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "ai search"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Deeper insights into your Search generative AI and property group performance in Search Console - Google for Developers",
+      "summary": "Deeper insights into your Search generative AI and property group performance in Search Console Google for Developers",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1JDZk12OTdvVTNmV2poMGlyemVPR01OZnVZVzJ0Z3hlSHlmU1ZYTHJWamtONEJ6cGJNdVFNMVlhSW05VDNqSlRpS194bTc0OHRLYXR2R2hNSDJlZ0J5LUg3bFFuS0FHWGk4UmFUODI1a1dkZFRDVDhhQVlkc2hjazVheEUxUQ?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "source": "Google for Developers",
+      "watch": "Google Search Central",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Google Search Central · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "search console"
         ]
       },
       "categories": [
@@ -851,28 +1006,6 @@
       "score": 3
     },
     {
-      "title": "GA4 recovery form requires Account ID and Property ID - we only have the Measurement ID - Google Help",
-      "summary": "GA4 recovery form requires Account ID and Property ID - we only have the Measurement ID Google Help",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY0o1a0dTeXEwSnh4b3dFYTFab0hhX1dKc1p1a2VIZFFUWXJTTmlvbXRiWWxOdksyTzhpNWpTdXJGTXo4amFDWG5MNXlaTnhHeExmaF9WSzE1Vk9RT0JCbWhCSjI0S1hQcUpIdG5qZkhfNWFLSDJwZ2gyeEtVSjlIeDJxXzdvZmEwVFNJT3RlOERIY3JLZ25wY0NfNHg1RDFpUkZEWHBSTE91b09mS2g3cFIxMmhtcEtpR0ZtaVpjeEMyWEZVLWhRTGtZU0FaaWx2c2kwVFNHM1dxaTVqUGc?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-11-24T08:00:00+00:00",
-      "source": "Google Help",
-      "watch": "Google Analytics Help",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Google Analytics Help · source surveillée",
-      "lane_matches": {
-        "Web Analytics": [
-          "ga4",
-          "measurement"
-        ]
-      },
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 3
-    },
-    {
       "title": "Why Ryt Bank set up Amplitude before it had its first customer - Amplitude",
       "summary": "Why Ryt Bank set up Amplitude before it had its first customer Amplitude",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaXcta0xHdjdzelNFc3o1dDZiTlBRUmlWLVYzQTQ2R01YX0lLWTlIQ0Q2QjY5Mk9CM01XWkFYZTROM3hPN01TcTlGOU5veWEzNFowal9oRUc1UVMybk5MUU4yM0dkVHRSWkhLZDBWb2dMbUp0dDVjcmxRQmxQcmJ5Tng4V2VDNWFaVVVTMDlJcGk0Sm8?oc=5",
@@ -904,6 +1037,23 @@
       "source_type": "official-watch",
       "lane": "Web Analytics",
       "query": "OpenAI Search · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 2
+    },
+    {
+      "title": "Black Friday : l'IA dans le parcours d'achat - Converteo",
+      "summary": "Black Friday : l'IA dans le parcours d'achat Converteo",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16NjhrcXgzU1NIRkxBMkpuQlRUSFBIc01nTFlZenpqNEhkSnduaHhKM3RGWXllYzlSeVBYM2ZJTjQ5SnJDYWtvRGV3b3RJWDZCSlZ2MUVqVVdfLV93aENoTHRvNHFUNHdUT2c?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-24T08:00:00+00:00",
+      "source": "Converteo",
+      "watch": "Converteo",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Converteo · source surveillée",
       "lane_matches": {},
       "categories": [
         "Web Analytics"
@@ -1002,6 +1152,28 @@
         "Web Analytics"
       ],
       "score": 2
+    },
+    {
+      "title": "What is containment rate? - Contentsquare",
+      "summary": "What is containment rate? Contentsquare",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16WFVEV1ZhUmo1Y09xYkJnSmZtTGV2eUIzX3cyZGx6Q3NfQ3drNVpzU0ltMUNCTU4wT3RNb3VSYVBSRFpta3JadlZHZm94dllKcGN5YXRrQ2sxLTllYkVfUjZn?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-20T14:35:00+00:00",
+      "source": "Contentsquare",
+      "watch": "Contentsquare Experience",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "Contentsquare Experience · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "contentsquare"
+        ]
+      },
+      "categories": [
+        "Convergence",
+        "Web Analytics"
+      ],
+      "score": 3
     },
     {
       "title": "Compare data processing across Adobe Analytics and Customer Journey Analytics - Adobe Experience League",
@@ -1110,23 +1282,6 @@
       "score": 2
     },
     {
-      "title": "SCALE AI – Framework technique IA : les 4 briques du socle centralisé - Converteo",
-      "summary": "SCALE AI – Framework technique IA : les 4 briques du socle centralisé Converteo",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sYURaNHpRdk0tZzVOeFNxeVJNcS11U2QyRHhWWmJVYV9ZV01ycnVZMVJYcE10UEJ3MGlqYmdPTVhPb21pVVNfM21iOWo0SHlZVVRvZU5SU0F1a3pwZUliS2YzX3FTZ3pGb1p6NjhCeEg1dVpNYmc?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-11-19T08:00:00+00:00",
-      "source": "Converteo",
-      "watch": "Converteo",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Converteo · source surveillée",
-      "lane_matches": {},
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 2
-    },
-    {
       "title": "Feature flag cleanup: how to manage technical debt before it manages you - Mixpanel",
       "summary": "Feature flag cleanup: how to manage technical debt before it manages you Mixpanel",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TamZvajIxeGg3eXU0ajZmd3RzV3FWMkZReXI1ZTVQU183RjIxRUpEdjdVc1piaWJ5VFV4Umw2aTZGSXNTeTVjNVZGTGljWjFtUFlEdmVNeTFGVWc?oc=5",
@@ -1146,29 +1301,6 @@
         "Web Analytics"
       ],
       "score": 3
-    },
-    {
-      "title": "The Optimizely hack and what it means for experimentation platform security - GrowthBook",
-      "summary": "The Optimizely hack and what it means for experimentation platform security GrowthBook",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdUp2TXUtUEFwOHpwMDF6ZTJkbXoxR2xhVTdaOVRISmlJazFQQnJTUy0yYUpRVHd2ekZScjR2akFFN2lfYWJGV0RSWXJIWFo4VnA5akdfUjRFV2FNZ05aNVVfX0E4UlFYSVFFSFhtU3R0eXBrZ1RvQS1RME9GblZPQk41UFJqdDQ3eXNHa1lldGdSZw?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-11-18T08:00:00+00:00",
-      "source": "GrowthBook",
-      "watch": "GrowthBook",
-      "source_type": "official-watch",
-      "lane": "Convergence",
-      "query": "GrowthBook · source surveillée",
-      "lane_matches": {
-        "Convergence": [
-          "experimentation",
-          "optimizely",
-          "growthbook"
-        ]
-      },
-      "categories": [
-        "Convergence"
-      ],
-      "score": 4
     },
     {
       "title": "AI Overviews en France : les chiffres clés 2026 - Converteo",
@@ -1210,48 +1342,6 @@
       },
       "categories": [
         "UX / UI"
-      ],
-      "score": 3
-    },
-    {
-      "title": "Growth Marketing Manager, B2B SEO & AEO - OpenAI",
-      "summary": "Growth Marketing Manager, B2B SEO & AEO OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUG55R1EzYWJYWGNoNVdXTTN2SjhaMjA4OTRibGN3Z0xaZXpiLXh2MWlCUUZXZlZiWndvbVVXZDZNQ0Jwb2R6d1FNa1RxWWFXcExNcFd1dVJBZWdpT2lKOUhaSnZ5d0tOc3NSSHV3anN0MlV1MUFSN1R3ZzgxcV9RYkNBTEhWR3BVdEE?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-11-17T19:23:41+00:00",
-      "source": "OpenAI",
-      "watch": "OpenAI Search",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "OpenAI Search · source surveillée",
-      "lane_matches": {
-        "Web Analytics": [
-          "aeo"
-        ]
-      },
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 3
-    },
-    {
-      "title": "From opinion to evidence: How Nishanth Kadiyala made AI creative testable - GrowthBook",
-      "summary": "From opinion to evidence: How Nishanth Kadiyala made AI creative testable GrowthBook",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYnJqdEpVR1EyOEs2a3NmMkZHZkZuLTVTd3luLVIxT0xkeDhRSHVnVnZXNmhOdzRvdk1vdVI3d0J4LWtmajZETlhuZzdUNzVNaDU1alc4NHhjRWpRYlNIa1l4R0pKUWRqQ1NoN3VYOHd4d2dkSk8zUy1CdF9raEE4N2ZEWTJCTU5XeUhsS0kxY2M5RDhhcWhfTm93bFUyRE04dGVOV3hqVGVEdXBL?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-11-17T08:00:00+00:00",
-      "source": "GrowthBook",
-      "watch": "GrowthBook",
-      "source_type": "official-watch",
-      "lane": "Convergence",
-      "query": "GrowthBook · source surveillée",
-      "lane_matches": {
-        "Convergence": [
-          "growthbook"
-        ]
-      },
-      "categories": [
-        "Convergence"
       ],
       "score": 3
     },
@@ -1460,28 +1550,6 @@
       "score": 3
     },
     {
-      "title": "Standing on the shoulders of giants: 13 pioneers who made A/B testing possible - GrowthBook",
-      "summary": "Standing on the shoulders of giants: 13 pioneers who made A/B testing possible GrowthBook",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhYUFXNXFXVjk4bm80SUFjaEU4dVBqeFZrTmR3S1JrWTFYbHNOS2tabVNhSUR4cFV2bWIzVjlNbXcwbnRzSnZGaG1YZG95Sm50TWdubkZKZlJhR2d1MVpr?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-11-13T08:00:00+00:00",
-      "source": "GrowthBook",
-      "watch": "GrowthBook",
-      "source_type": "official-watch",
-      "lane": "Convergence",
-      "query": "GrowthBook · source surveillée",
-      "lane_matches": {
-        "Convergence": [
-          "a/b testing",
-          "growthbook"
-        ]
-      },
-      "categories": [
-        "Convergence"
-      ],
-      "score": 3
-    },
-    {
       "title": "Contentsquare Platform Updates: What's New in October 2026 - Contentsquare",
       "summary": "Contentsquare Platform Updates: What's New in October 2026 Contentsquare",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBybUJ4QXBwRVhER3p4T1d2ZFJkU1k2Z2NUenRFQ1d5cG51N1AyR19kcDV2azh5V0RtSWZEOW1mTnUzSG5EVlFHQkZvRU92bFRHTWd1TzdCMWRfWTM3V2dYSTdYaVhEX0VMbVJHV0V3?oc=5",
@@ -1540,6 +1608,28 @@
         ]
       },
       "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Contentsquare Platform Updates: What's New in October 2026 - Contentsquare",
+      "summary": "Contentsquare Platform Updates: What's New in October 2026 Contentsquare",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBybUJ4QXBwRVhER3p4T1d2ZFJkU1k2Z2NUenRFQ1d5cG51N1AyR19kcDV2azh5V0RtSWZEOW1mTnUzSG5EVlFHQkZvRU92bFRHTWd1TzdCMWRfWTM3V2dYSTdYaVhEX0VMbVJHV0V3?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-12T08:00:00+00:00",
+      "source": "Contentsquare",
+      "watch": "Contentsquare Experience",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "Contentsquare Experience · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "contentsquare"
+        ]
+      },
+      "categories": [
+        "Convergence",
         "Web Analytics"
       ],
       "score": 3
@@ -1604,6 +1694,23 @@
       "score": 3
     },
     {
+      "title": "Moving to a CDN without overwhelming your origin (or blocking Googlebot) | Google Search Central Blog - Google for Developers",
+      "summary": "Moving to a CDN without overwhelming your origin (or blocking Googlebot) | Google Search Central Blog Google for Developers",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fQ1B3bFBScDFZa1NVT3ZTdWlqa29EaHlWX0NwemtjZU5Nc2xDRGNSM1U1WTdhVXAwd3B0SFhDc21VaktNcDdYbDhaekIzTGh2NDRmZkNOeUhwRGwwaC1FWlFlTXo3TmVFNHBNLTU4RQ?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "source": "Google for Developers",
+      "watch": "Google Search Central",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Google Search Central · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 2
+    },
+    {
       "title": "C'est quoi ETL en analyse de données et comment ça marche ? - Contentsquare",
       "summary": "C'est quoi ETL en analyse de données et comment ça marche ? Contentsquare",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RTWk0eXg3SEJfX2FuMzdKeHE2QTN0NGNWX21ua2E4U3NBSGZxdFd4akhNcjNTY0IzLTJfamJaVV9meVZCNzNNOXpydkxQRUpZOUJTMUs4ZHgxTFZYM0ZCVHQ0ek5ZTzlp?oc=5",
@@ -1620,6 +1727,28 @@
         ]
       },
       "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "C'est quoi ETL en analyse de données et comment ça marche ? - Contentsquare",
+      "summary": "C'est quoi ETL en analyse de données et comment ça marche ? Contentsquare",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RTWk0eXg3SEJfX2FuMzdKeHE2QTN0NGNWX21ua2E4U3NBSGZxdFd4akhNcjNTY0IzLTJfamJaVV9meVZCNzNNOXpydkxQRUpZOUJTMUs4ZHgxTFZYM0ZCVHQ0ek5ZTzlp?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-10T08:00:00+00:00",
+      "source": "Contentsquare",
+      "watch": "Contentsquare Experience",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "Contentsquare Experience · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "contentsquare"
+        ]
+      },
+      "categories": [
+        "Convergence",
         "Web Analytics"
       ],
       "score": 3
@@ -1726,6 +1855,66 @@
       "score": 3
     },
     {
+      "title": "Feature flags and experimentation in one platform: 7 reasons teams stop running two tools - GrowthBook",
+      "summary": "Feature flags and experimentation in one platform: 7 reasons teams stop running two tools GrowthBook",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSU21SdDgwQWJyeDhzbHdlZWVfYVZXUlN6dkpsTGJqcXhOQlJwNDd1TXpNMFZ1SnhjUEtOLTRLVk15dlY3cm5VZHB0T2VHY0ZJQkZfd2pDU2U4Q3VTQzIyLTdRYmFBVnBFYTI0MEhRZEl0X1NZMkY0?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "source": "GrowthBook",
+      "watch": "GrowthBook",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "GrowthBook · source surveillée",
+      "lane_matches": {
+        "Convergence": [
+          "experimentation",
+          "growthbook"
+        ]
+      },
+      "categories": [
+        "Convergence"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Native is a floor, not a ceiling - UX Collective",
+      "summary": "Native is a floor, not a ceiling UX Collective",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JRW5Wdk5VSzVrMFVaMjlBUDBxLTBRVEU5dmxlUmNUMnVoaG9VdFpGdkVlQVdIc3g2QVFyUW9YQ2hUdmQzRWFIQldzVkd2TndGZHAyenVGUkpGdG1rZTlmekNWbndaZFlLYUhlZU9URG4tZw?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "source": "UX Collective",
+      "watch": "UX Collective",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "UX Collective · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 2
+    },
+    {
+      "title": "What is a pageview? - Contentsquare",
+      "summary": "What is a pageview? Contentsquare",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LbXY1Q2ZnM0p6NHp6RmpxbTVpYTVJUlhkYlUtZTYtdnZyN1pfNG5yV2RuWmJzYnZYeGFzT01NZXFvdWdwaVBGMlJRUi1TeFE5WF9meFpVRFQ1Zkl6Rzd3?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-04T08:00:00+00:00",
+      "source": "Contentsquare",
+      "watch": "Contentsquare",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Contentsquare · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "contentsquare"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
       "title": "We made experiment queries 4x faster using precomputation - PostHog",
       "summary": "We made experiment queries 4x faster using precomputation PostHog",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KTDBnLUhvczA2VTN2cl9xR2dZd29UcWF3ekpGS1k2dktiSjNkWlJXVTBnYmo0U3dydW5MVkY5eVl6WW1YZF9LMWJ6WWRMSVF5QVZNTW12Mk02cWZHRWJDN2tmUjU4V05EeTlLUg?oc=5",
@@ -1746,6 +1935,23 @@
         "Web Analytics"
       ],
       "score": 3
+    },
+    {
+      "title": "AI can generate the interface. What makes it worth caring about? - UX Collective",
+      "summary": "AI can generate the interface. What makes it worth caring about? UX Collective",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONnMxSEFkV3V6eWtHN0REMl9URkZYSThCaTd1YnRhV2U1MWR1Zzlxd1V4SndkcmtIemFKd3F6dFNyRjRaWm5zcndQRWZaUlJfcVBXYVU0RkJfSkRRcUdBZGt3RkJxSzlLa2pYUk5laEtEdnBwcnl6ek44WGQtOXBQQ05ETFZyT2tNY2k0ZnB4VGZJQmd3azhlSDBkZw?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-04T08:00:00+00:00",
+      "source": "UX Collective",
+      "watch": "UX Collective",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "UX Collective · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 2
     },
     {
       "title": "ChatGPT Sites analytics: What it tracks and when you need more - Matomo",
@@ -1924,6 +2130,23 @@
         "Web Analytics"
       ],
       "score": 3
+    },
+    {
+      "title": "Supporting a shared AI training control for websites | Google Search Central Blog - Google for Developers",
+      "summary": "Supporting a shared AI training control for websites | Google Search Central Blog Google for Developers",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lbmhSUWx1VWJnRV85SmlRbGxQNEE4UHV6Y1ZRcG5IYkxZUElnZ3pzNl9Ja19kTVFGZGJNZ3ZBcTJLcDNmUVFkdFFnQ1JvelV4bGE5N0xveDdnWWpJUFZHNlBIX1JfNE9nMjFWY1RxVEJQYmpvalUydw?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-30T07:00:00+00:00",
+      "source": "Google for Developers",
+      "watch": "Google Search Central",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Google Search Central · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 2
     },
     {
       "title": "Australia’s tracking pixel rulings: Lessons for marketers - Analytics Platform - Matomo",
@@ -2148,6 +2371,23 @@
       "score": 3
     },
     {
+      "title": "Rethinking the ChatGPT “+” Menu - OpenAI Developer Community",
+      "summary": "Rethinking the ChatGPT “+” Menu OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwQm90dDJ1RWdJcjk5Z29aUkx6Uk5hUnIySjZqNTM2ZTV6OWhmWTJhUGVUUl9MZHp6TXZBN29lRy1TSHpYNmJDcTM1VjNoMktRaGpQSmsybmhfbFhCN3g2Ujd4VXY1SWNKUlBCRzdtWk1xNVAy?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-26T07:00:00+00:00",
+      "source": "OpenAI Developer Community",
+      "watch": "OpenAI Search",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "OpenAI Search · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 2
+    },
+    {
       "title": "UX Disciplines: Glossary - Nielsen Norman Group",
       "summary": "UX Disciplines: Glossary Nielsen Norman Group",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kREtHMEowZWU4aTJ2enh6N0RNWVY5eV8xZEtNclVJaWVhWDhEVXhJOUJkR3BzSEhVdlhfTDh4Nmxab0xUZXNHVlVLcFYzRkFIQlNFU2dtQ21RdkFhbzZfUFNSTDBHNEdU?oc=5",
@@ -2224,6 +2464,28 @@
       "score": 3
     },
     {
+      "title": "Dashboards et rapports pour les data analysts : un guide étape par étape - Contentsquare",
+      "summary": "Dashboards et rapports pour les data analysts : un guide étape par étape Contentsquare",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yMEk3YUlfUWdJUFdVd2RldzU0SkdEU092RVhxdTlVM0tHNmZfNE5KQVlnWWZtSVBlUmM3WVY2VDhYRV9UOHB0YjduMUh3aDI1Z2hLNnFMaWpqWm4tMC10U2Rwa1VQdlAxdDdrZzZ2QjZ0ZGNlT3BKM0h3?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-21T19:11:35+00:00",
+      "source": "Contentsquare",
+      "watch": "Contentsquare Experience",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "Contentsquare Experience · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "contentsquare"
+        ]
+      },
+      "categories": [
+        "Convergence",
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
       "title": "Dark Patterns in UX: The Hidden Cost to Ecommerce Conversion (and the Deceptive Practices to Avoid) - Baymard",
       "summary": "Dark Patterns in UX: The Hidden Cost to Ecommerce Conversion (and the Deceptive Practices to Avoid) Baymard",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qWUVPNEJFVXJ4eTBvU0pPa2YwZmpFUjdOc291cW9FMXBrczQyOE1VY285OUpPUGpiWDJydTMzM3pzR2lvY3FkMlVmTWZvQ2Z4SzJ6Y3p6NGNUSGdBLXo4cm9nTzN5UDc4TzgteUpn?oc=5",
@@ -2242,6 +2504,50 @@
       "categories": [
         "UX / UI",
         "Convergence"
+      ],
+      "score": 3
+    },
+    {
+      "title": "What is LLM analytics? - Contentsquare",
+      "summary": "What is LLM analytics? Contentsquare",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44R2tyMUlzQ2o2ekQtME9RVWVfRmpEejZCQWZrTTU4MFo4TnNaa25TVTVudFh6U0NVN3hoR0Rxak1FWGJ6eXUyRmtUU2RYMUlrelREV3gzUzAxVDdPVHc?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-20T07:00:00+00:00",
+      "source": "Contentsquare",
+      "watch": "Contentsquare Experience",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "Contentsquare Experience · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "contentsquare"
+        ]
+      },
+      "categories": [
+        "Convergence",
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "What is an omnichannel conversation? - Contentsquare",
+      "summary": "What is an omnichannel conversation? Contentsquare",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKVVNUbFd5Si1kXzRHUXFsN2JHSmhsQjgzVFRxS1hqcEpBSVJFRm1CSWRyLWN5cmFUbXQwTDN2WDJDMlVmWktTY0NIMWhLWC1uNkppTjY1MEJDUTU0N25EbTg4bVJldzRBeVc2cw?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-20T07:00:00+00:00",
+      "source": "Contentsquare",
+      "watch": "Contentsquare Experience",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "Contentsquare Experience · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "contentsquare"
+        ]
+      },
+      "categories": [
+        "Convergence",
+        "Web Analytics"
       ],
       "score": 3
     },
@@ -2306,27 +2612,6 @@
       "categories": [
         "UX / UI",
         "Convergence"
-      ],
-      "score": 3
-    },
-    {
-      "title": "GA4 not receiving data from Squarespace website - Google Help",
-      "summary": "GA4 not receiving data from Squarespace website Google Help",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGQzVjhMeGs5UEZfTGJLb2pfVExBalNSVDZmb2h5ckJkdnRJUWt1eGxFdGxLanFrS1JkQlhRRU5vT2ZvYXRwZGpILUFYZHNGVm5vWHctcGdkNEJNbkc3dU9UaFFkeFZvd3hxSU8waEE0cjdMdF9Pb2JaejBidjMxMGNjQURUclloa2laNjNyWVJCT2w2ZXZZQUQ3dktEOVhSMjBiLUxuRk9ES0E?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-10-15T07:00:00+00:00",
-      "source": "Google Help",
-      "watch": "Google Analytics Help",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Google Analytics Help · source surveillée",
-      "lane_matches": {
-        "Web Analytics": [
-          "ga4"
-        ]
-      },
-      "categories": [
-        "Web Analytics"
       ],
       "score": 3
     },
@@ -2598,6 +2883,72 @@
       "score": 3
     },
     {
+      "title": "Contentsquare Unveils New Experience Platform for AI Era - Contentsquare",
+      "summary": "Contentsquare Unveils New Experience Platform for AI Era Contentsquare",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94MDFPZFRkeVpJN2VvdGV0RFpiT25mQXdLaEpoZHdqeko3VDJoZkt2bFItVmktWFZGU1k3NVFUVFR4WUlUZjROODlDX2VBMnduQllIX1pJNEZQcllCRk12SHRvbDNkREMxWEd0SGhEa05WUUU?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-13T07:00:00+00:00",
+      "source": "Contentsquare",
+      "watch": "Contentsquare Experience",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "Contentsquare Experience · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "contentsquare"
+        ]
+      },
+      "categories": [
+        "Convergence",
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Company, Platform, and AI Info Page - Contentsquare",
+      "summary": "Company, Platform, and AI Info Page Contentsquare",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5icDlRd05OdGttdFpidWJRMzEwa2pfdjBIMzA4V05GekVrTDh0WVNpSi1HbWREenh2bU02ZHRlR3Z2QUk3UVR3R2hn?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-13T07:00:00+00:00",
+      "source": "Contentsquare",
+      "watch": "Contentsquare Experience",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "Contentsquare Experience · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "contentsquare"
+        ]
+      },
+      "categories": [
+        "Convergence",
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Contentsquare dévoile sa nouvelle Experience Platform IA - Contentsquare",
+      "summary": "Contentsquare dévoile sa nouvelle Experience Platform IA Contentsquare",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3NnB5YjNmaFhDUmxGSnBaLWNsLUwyTVEtaGV6SXkweXNMYV85ZGdXdnA3bjdrWlVNWWFHNHAzcU9iVVV4UjhtckMzUWtNSU1HM2hmR0JCQ1FJbV81Z29ORmpLS18zTl9HSUpDT0laLUhJM1RlYXdzZi1EYw?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-13T07:00:00+00:00",
+      "source": "Contentsquare",
+      "watch": "Contentsquare Experience",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "Contentsquare Experience · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "contentsquare"
+        ]
+      },
+      "categories": [
+        "Convergence",
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
       "title": "Analytics - Simo Ahava's blog",
       "summary": "Analytics Simo Ahava's blog",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rV1RYeFVGVkNJSUM0dTVZdTdqUXdxckpHLW42Q3h2TEVfUndfNmlCLXRJczlEUXpnQkxQWTdJdzIxRldUMUZHYmlNUEc3blQ3Qm43dFZ1aGczZXM?oc=5",
@@ -2647,6 +2998,28 @@
         "UX / UI"
       ],
       "score": 2
+    },
+    {
+      "title": "Turn Customer Conversations Into Actionable Insights - Contentsquare",
+      "summary": "Turn Customer Conversations Into Actionable Insights Contentsquare",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wWVhNamtadlg0VGlSMTd0U0prZmxlTWIzdTRsNEJWUndKYUYyY1dzdlB6TFNYV0pyaEJLcF9URUxqWWdmSE1UTXNZUHp6ZUFvaV9mSmZKWjY3aVJTdktieEhDdV9ubldaZEJ2N2YzQm1MTnlOMi1DZGpR?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-13T03:19:36+00:00",
+      "source": "Contentsquare",
+      "watch": "Contentsquare Experience",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "Contentsquare Experience · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "contentsquare"
+        ]
+      },
+      "categories": [
+        "Convergence",
+        "Web Analytics"
+      ],
+      "score": 3
     },
     {
       "title": "How to build an AI visibility dashboard with Semrush - Semrush",
@@ -2965,9 +3338,9 @@
       "score": 3
     },
     {
-      "title": "Top 7 des outils IA pour l'analyse des causes profondes - Contentsquare",
-      "summary": "Top 7 des outils IA pour l'analyse des causes profondes Contentsquare",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ncE1KRVdRQjVqODJBdkNkNkM0NnZscEdrOUZ5SE5QVnFuSEE0cjhrdndTbF84MFZzUzJnTDBlQzdvVlJRdjhKZ0JEUmZSNnN1ZkVQa2pVMnd0Skh2SF9wMGw3Tl92SUZ4RUFOalQ0aW5OLXllcXVwWDh2dUU?oc=5",
+      "title": "Contentsquare vs. Gong vs. Medallia at a glance - Contentsquare",
+      "summary": "Contentsquare vs. Gong vs. Medallia at a glance Contentsquare",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfZnNlMnJSdXdYYkhJaFBMeTR5LUdhcDNQcWZ0WF9hYmJGZW0wTzBJekJHQ3NoS0ZQRHVCQ1FVc3BINmZhU29Cbzk0eDhVU2c2dk9WSzdVMzFZVVZqVF84RDNHMWRGYXRSOTNlTkF6T2Z0U00?oc=5",
       "domain": "news.google.com",
       "published_at": "2026-10-05T07:00:00+00:00",
       "source": "Contentsquare",
@@ -3025,6 +3398,27 @@
       },
       "categories": [
         "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Optimizely Agent Platform - October 2026 State of Play - Optimizely World",
+      "summary": "Optimizely Agent Platform - October 2026 State of Play Optimizely World",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRzVKUjhlaUthc3F3MkNVZzVyOGQ2eXdoWVg2ekpYTnpkWFhrb1o1b3N0cGRLcHNEV3FVWTlJQk5wbHV1aG9fOTYxcGRIS3g4dk1oMjBXTWxEWXlyUndEZ3BqeGZpYm9QdGIyb3RfYjQyMW9BY21sQ1dBVG5lRzIwTHZkSURGZWI4M21LNnJ0OUJXVkZCU3RRUk54c0hFa2VGUmVDZUJ1b3B5V0F6VTNPRWM3OWtQZw?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-05T07:00:00+00:00",
+      "source": "Optimizely World",
+      "watch": "Optimizely",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "Optimizely · source surveillée",
+      "lane_matches": {
+        "Convergence": [
+          "optimizely"
+        ]
+      },
+      "categories": [
+        "Convergence"
       ],
       "score": 3
     },
@@ -3133,6 +3527,27 @@
       "score": 3
     },
     {
+      "title": "How to run multiple experiments at once and keep results trustworthy - GrowthBook",
+      "summary": "How to run multiple experiments at once and keep results trustworthy GrowthBook",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSlN6LTgzU0E5dW1PcWhjbDlpTVFZeXZ5a1hDSk53WktXMV9kVmwxTHFrT1djOTJfN3lFd1hWOHk2UTFLcXNWcUpyM0kyeFh1T1NxdGNLeVRPcEEyckdhVjJWc0pFOWsteE9pdVNqcmZSdkM2NmZRaVRfVE1hMkNNVg?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-01T07:00:00+00:00",
+      "source": "GrowthBook",
+      "watch": "GrowthBook",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "GrowthBook · source surveillée",
+      "lane_matches": {
+        "Convergence": [
+          "growthbook"
+        ]
+      },
+      "categories": [
+        "Convergence"
+      ],
+      "score": 3
+    },
+    {
       "title": "Is your agent worth it? We built Agent Intelligence to find out. - Mixpanel",
       "summary": "Is your agent worth it? We built Agent Intelligence to find out. Mixpanel",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ORUEzZ29XcjZLYUprRzVTWFFWQ2lRVlRRUU1UcVNGakR3aVAzcHJpQVNTT1dNYWhZc2c0X0V6clNQaHJiMVptbFl1WWczUHVGbmZHWVhaLWx6YkVNRUs5QTVqNmY?oc=5",
@@ -3197,6 +3612,28 @@
       "score": 3
     },
     {
+      "title": "PayPal's $180 million experimentation win - GrowthBook",
+      "summary": "PayPal's $180 million experimentation win GrowthBook",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQXzhkNHNHY0xKYWRCSFdtWVdlTXJ5eGVZeUhoWFhGN19sdThOZHVxejBtSE9MZi0yRS1oRDJvS1VBZ3NyZHE1ekZQVVZINktHc2liS0VPSFFzUU1YZHI5YXI5WWQ0VkpRUm5odjZBQi1xVGliMk4xbmpCdmRUS2tCcWF3?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-09-30T07:00:00+00:00",
+      "source": "GrowthBook",
+      "watch": "GrowthBook",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "GrowthBook · source surveillée",
+      "lane_matches": {
+        "Convergence": [
+          "experimentation",
+          "growthbook"
+        ]
+      },
+      "categories": [
+        "Convergence"
+      ],
+      "score": 3
+    },
+    {
       "title": "ServiceNow's Customer Zero approach to AI experimentation - GrowthBook",
       "summary": "ServiceNow's Customer Zero approach to AI experimentation GrowthBook",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlFyU21HRzg4WF9jaXo4eUJseDlVejBuOHUtcHRaLWRPLTNDZ1ZZN3BDdVVTbGJVNWR1UW1tNDVNV0l3ejhtaHExNUxqZThnSzNMZ0VfMHNoN3lfWWlQNmNHMFBHYkx3TUxDVkg2ZVA4dTFrc3ZnVW5vNGNoc1M2YlJtZENYTzRSRV9JVkR1VW9UUHBFQXBhYQ?oc=5",
@@ -3236,6 +3673,28 @@
         ]
       },
       "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Votre site est-il visible par les robots IA ? Découvrez-le en un clic - Contentsquare",
+      "summary": "Votre site est-il visible par les robots IA ? Découvrez-le en un clic Contentsquare",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JVER0b0EyLXZmSmR4Nm1EZUtrUFlZTGNiUmtnY0FTS3p2c2F3ZVFESDVIRFRmcThVc1JoSFhGUTNaNEF5WVdzV3JsNUdTNHBFUjhxa1pvWUxPMS16OTgxUTdUbGRjUFRjTjRxRDh6QQ?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-09-29T07:00:00+00:00",
+      "source": "Contentsquare",
+      "watch": "Contentsquare Experience",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "Contentsquare Experience · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "contentsquare"
+        ]
+      },
+      "categories": [
+        "Convergence",
         "Web Analytics"
       ],
       "score": 3
@@ -3441,6 +3900,31 @@
         "Web Analytics"
       ],
       "score": 3
+    },
+    {
+      "title": "Announcing web multimodal Search performance reporting in Search Console | Google Search Central Blog - Google for Developers",
+      "summary": "Announcing web multimodal Search performance reporting in Search Console | Google Search Central Blog Google for Developers",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96LWVlbVROSE9INHI1dVV6ejZiM25peGVSZEE0dnRGd2lYX1NaVXpxa0hndk1qWjNXNW9oelRiVTVGUl80bFFyc1FlVm5qZ1ZJUmJWV2haeGhsRzZVZGQxeDVXSThhRDVmMUJBQ0tzbzJ4bTZvcXJiSGtR?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-09-24T07:00:00+00:00",
+      "source": "Google for Developers",
+      "watch": "Google Search Central",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Google Search Central · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "search console"
+        ],
+        "UX / UI": [
+          "multimodal"
+        ]
+      },
+      "categories": [
+        "Web Analytics",
+        "UX / UI"
+      ],
+      "score": 4
     },
     {
       "title": "Create Custom Metrics | Analytics - Piano.io",
@@ -3665,6 +4149,27 @@
       "score": 3
     },
     {
+      "title": "Source material: Artist and educator Zach Lieberman likes to break things - Figma",
+      "summary": "Source material: Artist and educator Zach Lieberman likes to break things Figma",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BRWhxNHVubG5RME1DOWhsQzBJNjI3T3RMb29RV0thRjI1c3ItTVBMUktuOTZFa2RQaHlvc09WTzBKanFBZ3NQcEpOdFZ0RVVmdERDTjdEejU0MmJtd3dWRFRITFV6akhsdHc?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-09-15T07:00:00+00:00",
+      "source": "Figma",
+      "watch": "Figma",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "Figma · source surveillée",
+      "lane_matches": {
+        "UX / UI": [
+          "figma"
+        ]
+      },
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 3
+    },
+    {
       "title": "A/B Testing with Feature Flags: Turning Every Rollout into an Experiment - GrowthBook",
       "summary": "A/B Testing with Feature Flags: Turning Every Rollout into an Experiment GrowthBook",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZllTekY4OHpxaTJkZjhJalZWNlFnaVhUNnZZVkZSR2pEQ3ZNdUlJcGxoY2Y3V3pORVBQanNIUEZYVDk3QzF4cFlCbW9ROGZVSzRVYjltYzBLQ0pSTG5pdFNGQkhmdkNvZzJISTVCaFpGRUlYaUZ3N2Q5b1o0OUJ4bl9KZlBLeVROOGRyZndUREJacHhIRWlMb3lpRmU1UDVZT1dKVw?oc=5",
@@ -3683,27 +4188,6 @@
       },
       "categories": [
         "Convergence"
-      ],
-      "score": 3
-    },
-    {
-      "title": "Analytics for decision making: Is your data reliable enough to act on? - Analytics Platform - Matomo",
-      "summary": "Analytics for decision making: Is your data reliable enough to act on? - Analytics Platform Matomo",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tUmxLNmZNQU15WndkcW5ueXVSNEkzVVdub2trVW05VXAzX2F4dHl0eHgzaGExS0tCbHRlX3FCWkMwS1ZoOHFkZDZWS0ZQOEdXRWlSUlRtV3IwbERXMmZ3TW5wM1lJS3lPVzRWeVYwcw?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-09-14T07:00:00+00:00",
-      "source": "Matomo",
-      "watch": "Matomo",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Matomo · source surveillée",
-      "lane_matches": {
-        "Web Analytics": [
-          "matomo"
-        ]
-      },
-      "categories": [
-        "Web Analytics"
       ],
       "score": 3
     },
@@ -3813,11 +4297,11 @@
       "score": 2
     },
     {
-      "title": "Configured Commerce support – Support Help Center - Optimizely",
-      "summary": "Configured Commerce support – Support Help Center Optimizely",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaWFkVFBEdWhGWDFrRnlNOXZpTXZsYW1jbVo3TEtncGRHLXNLSWRsXzB0RlF1VS1mYU03d1otaGZpZTBJVlRKM2swODJmUXFWQ2U4M29GMnMxLWRoRjhVNGZTYlcwTl92ZlVKci10bDdEV201aFFxcDJrOG1xQzZBbF9rWExwYU95SEpfcGhfRUFWc3N6VUE?oc=5",
+      "title": "Ektron support – Support Help Center - Optimizely",
+      "summary": "Ektron support – Support Help Center Optimizely",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONDJUSDliOTAzZHpSY1psVUpsSFBLczVzWWhuRmxZWGJvU1JMdDZ4SUhlV2RUTkY4UWJ1dldDZmxfSl9zcFFaUXdOQjVSR0oxTHJMdGRBQ1NPQmtFc2FfdGIwTzh5Ql81VzdPaHVIV2lrRWpUbDlRTXF2Q0tEeWJoaA?oc=5",
       "domain": "news.google.com",
-      "published_at": "2023-02-03T04:43:27+00:00",
+      "published_at": "2023-01-18T23:47:46+00:00",
       "source": "Optimizely",
       "watch": "Optimizely",
       "source_type": "official-watch",

@@ -43591,5 +43591,1228 @@
         "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=usability+testing"
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "count": 207,
+    "lanes": {
+      "Web Analytics": {
+        "count": 105,
+        "skills": [
+          {
+            "skill": "AI",
+            "mentions": 35,
+            "family": "Tech transverse"
+          },
+          {
+            "skill": "Contentsquare",
+            "mentions": 10,
+            "family": "Convergence UX × Analytics"
+          },
+          {
+            "skill": "Matomo",
+            "mentions": 9,
+            "family": "Web Analytics · Measurement & Data"
+          },
+          {
+            "skill": "GA4",
+            "mentions": 9,
+            "family": "Web Analytics · Measurement & Data"
+          },
+          {
+            "skill": "Mixpanel",
+            "mentions": 9,
+            "family": "Web Analytics · Product & AI"
+          },
+          {
+            "skill": "Google Tag Manager",
+            "mentions": 9,
+            "family": "Web Analytics · Measurement & Data"
+          },
+          {
+            "skill": "Amplitude",
+            "mentions": 8,
+            "family": "Web Analytics · Product & AI"
+          },
+          {
+            "skill": "Google Analytics",
+            "mentions": 5,
+            "family": "Web Analytics · Measurement & Data"
+          },
+          {
+            "skill": "tracking",
+            "mentions": 3,
+            "family": "Web Analytics · Measurement & Data"
+          },
+          {
+            "skill": "Search Console",
+            "mentions": 3,
+            "family": "Web Analytics · Product & AI"
+          },
+          {
+            "skill": "PostHog",
+            "mentions": 3,
+            "family": "Web Analytics · Product & AI"
+          },
+          {
+            "skill": "Adobe Analytics",
+            "mentions": 3,
+            "family": "Web Analytics · Measurement & Data"
+          },
+          {
+            "skill": "Air360",
+            "mentions": 3,
+            "family": "Convergence UX × Analytics"
+          },
+          {
+            "skill": "CRO",
+            "mentions": 2,
+            "family": "Convergence UX × Analytics"
+          },
+          {
+            "skill": "AI Overviews",
+            "mentions": 2,
+            "family": "Web Analytics · Product & AI"
+          },
+          {
+            "skill": "API",
+            "mentions": 1,
+            "family": "Tech transverse"
+          },
+          {
+            "skill": "AI Search",
+            "mentions": 1,
+            "family": "Web Analytics · Product & AI"
+          },
+          {
+            "skill": "GitHub",
+            "mentions": 1,
+            "family": "Tech transverse"
+          },
+          {
+            "skill": "Git",
+            "mentions": 1,
+            "family": "Tech transverse"
+          },
+          {
+            "skill": "experimentation",
+            "mentions": 1,
+            "family": "Convergence UX × Analytics"
+          },
+          {
+            "skill": "personalization",
+            "mentions": 1,
+            "family": "Convergence UX × Analytics"
+          },
+          {
+            "skill": "A/B testing",
+            "mentions": 1,
+            "family": "Convergence UX × Analytics"
+          },
+          {
+            "skill": "attribution",
+            "mentions": 1,
+            "family": "Web Analytics · Measurement & Data"
+          },
+          {
+            "skill": "multimodal",
+            "mentions": 1,
+            "family": "UX / UI · AI & Future Interfaces"
+          },
+          {
+            "skill": "GTM",
+            "mentions": 1,
+            "family": "Web Analytics · Measurement & Data"
+          }
+        ],
+        "topics": [
+          {
+            "term": "matomo",
+            "mentions": 9,
+            "momentum": 100,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=matomo"
+          },
+          {
+            "term": "ga4",
+            "mentions": 9,
+            "momentum": 100,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=ga4"
+          },
+          {
+            "term": "contentsquare",
+            "mentions": 10,
+            "momentum": 97,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=contentsquare"
+          },
+          {
+            "term": "amplitude",
+            "mentions": 8,
+            "momentum": 62,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=amplitude"
+          },
+          {
+            "term": "mixpanel",
+            "mentions": 9,
+            "momentum": 56,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=mixpanel"
+          },
+          {
+            "term": "posthog",
+            "mentions": 3,
+            "momentum": 47,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=posthog"
+          },
+          {
+            "term": "search console",
+            "mentions": 3,
+            "momentum": 34,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=search+console"
+          },
+          {
+            "term": "adobe analytics",
+            "mentions": 3,
+            "momentum": 31,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=adobe+analytics"
+          },
+          {
+            "term": "google analytics",
+            "mentions": 5,
+            "momentum": 31,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=google+analytics"
+          },
+          {
+            "term": "tracking",
+            "mentions": 3,
+            "momentum": 28,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=tracking"
+          },
+          {
+            "term": "cro",
+            "mentions": 2,
+            "momentum": 28,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=cro"
+          },
+          {
+            "term": "measurement",
+            "mentions": 2,
+            "momentum": 28,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=measurement"
+          },
+          {
+            "term": "ai overviews",
+            "mentions": 2,
+            "momentum": 25,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=ai+overviews"
+          },
+          {
+            "term": "ai overview",
+            "mentions": 2,
+            "momentum": 25,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=ai+overview"
+          },
+          {
+            "term": "ai visibility",
+            "mentions": 3,
+            "momentum": 25,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=ai+visibility"
+          },
+          {
+            "term": "customer journey",
+            "mentions": 2,
+            "momentum": 25,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=customer+journey"
+          },
+          {
+            "term": "air360",
+            "mentions": 3,
+            "momentum": 19,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=air360"
+          },
+          {
+            "term": "conversion",
+            "mentions": 3,
+            "momentum": 19,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=conversion"
+          },
+          {
+            "term": "web analytics",
+            "mentions": 1,
+            "momentum": 12,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=web+analytics"
+          },
+          {
+            "term": "ai search",
+            "mentions": 1,
+            "momentum": 12,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=ai+search"
+          },
+          {
+            "term": "experimentation",
+            "mentions": 1,
+            "momentum": 6,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=experimentation"
+          },
+          {
+            "term": "personalization",
+            "mentions": 1,
+            "momentum": 6,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=personalization"
+          },
+          {
+            "term": "a/b testing",
+            "mentions": 1,
+            "momentum": 6,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=a%2Fb+testing"
+          },
+          {
+            "term": "attribution",
+            "mentions": 1,
+            "momentum": 6,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=attribution"
+          },
+          {
+            "term": "tagging",
+            "mentions": 1,
+            "momentum": 6,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=tagging"
+          }
+        ],
+        "evolution": [
+          {
+            "topic": "AI Search & GEO Measurement",
+            "status": "Accélération",
+            "score": 100,
+            "recent": 3,
+            "previous_monthly": 0.0,
+            "delta": 3.0,
+            "horizon": "2026–2028",
+            "why": "Le Web Analyst doit mesurer les nouveaux parcours de recherche et la visibilité dans les moteurs génératifs.",
+            "examples": [
+              "How to be heard within the AI search conversation | Google Search Central Blog - Google for Developers",
+              "Impact des AI Overviews en France : chiffres - Converteo",
+              "AI Overviews en France : les chiffres clés 2026 - Converteo"
+            ],
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=AI+Search+%26+GEO+Measurement"
+          },
+          {
+            "topic": "AI / Agentic Analytics",
+            "status": "Signal faible",
+            "score": 0,
+            "recent": 0,
+            "previous_monthly": 0.0,
+            "delta": 0.0,
+            "horizon": "2026–2028",
+            "why": "L’analyse passe progressivement du dashboard à l’assistant capable d’explorer, diagnostiquer et recommander.",
+            "examples": [
+              "What is an analytics agent? How AI agents are changing analytics - Mixpanel"
+            ],
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=AI+%2F+Agentic+Analytics"
+          },
+          {
+            "topic": "Human + Agent Journeys",
+            "status": "Signal faible",
+            "score": 0,
+            "recent": 0,
+            "previous_monthly": 0.0,
+            "delta": 0.0,
+            "horizon": "2026–2029",
+            "why": "Les parcours ne concernent plus uniquement des humains : agents et assistants deviennent eux-mêmes des acteurs du parcours.",
+            "examples": [],
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=Human+%2B+Agent+Journeys"
+          },
+          {
+            "topic": "Privacy & Server-side Measurement",
+            "status": "Signal faible",
+            "score": 0,
+            "recent": 0,
+            "previous_monthly": 0.0,
+            "delta": 0.0,
+            "horizon": "Maintenant",
+            "why": "La qualité et la gouvernance de la mesure deviennent aussi importantes que le volume de données collecté.",
+            "examples": [],
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=Privacy+%26+Server-side+Measurement"
+          },
+          {
+            "topic": "Product Analytics",
+            "status": "Signal faible",
+            "score": 0,
+            "recent": 0,
+            "previous_monthly": 0.0,
+            "delta": 0.0,
+            "horizon": "Maintenant",
+            "why": "Le métier se rapproche de la décision produit : activation, rétention, adoption et impact plutôt que simple audience.",
+            "examples": [
+              "9 product analytics platforms compared (use cases, features, and differentiators) - Mixpanel"
+            ],
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=Product+Analytics"
+          }
+        ]
+      },
+      "UX / UI": {
+        "count": 60,
+        "skills": [
+          {
+            "skill": "AI",
+            "mentions": 24,
+            "family": "Tech transverse"
+          },
+          {
+            "skill": "Figma",
+            "mentions": 11,
+            "family": "UX / UI · Research & Craft"
+          },
+          {
+            "skill": "Git",
+            "mentions": 7,
+            "family": "Tech transverse"
+          },
+          {
+            "skill": "GitHub",
+            "mentions": 6,
+            "family": "Tech transverse"
+          },
+          {
+            "skill": "accessibility",
+            "mentions": 6,
+            "family": "UX / UI · Research & Craft"
+          },
+          {
+            "skill": "Lighthouse",
+            "mentions": 3,
+            "family": "UX / UI · Research & Craft"
+          },
+          {
+            "skill": "UX Research",
+            "mentions": 3,
+            "family": "UX / UI · Research & Craft"
+          },
+          {
+            "skill": "axe-core",
+            "mentions": 3,
+            "family": "UX / UI · Research & Craft"
+          },
+          {
+            "skill": "product design",
+            "mentions": 2,
+            "family": "UX / UI · Research & Craft"
+          },
+          {
+            "skill": "user research",
+            "mentions": 1,
+            "family": "UX / UI · Research & Craft"
+          },
+          {
+            "skill": "design system",
+            "mentions": 1,
+            "family": "UX / UI · Research & Craft"
+          },
+          {
+            "skill": "usability testing",
+            "mentions": 1,
+            "family": "UX / UI · Research & Craft"
+          },
+          {
+            "skill": "journey map",
+            "mentions": 1,
+            "family": "UX / UI · Research & Craft"
+          },
+          {
+            "skill": "CRO",
+            "mentions": 1,
+            "family": "Convergence UX × Analytics"
+          }
+        ],
+        "topics": [
+          {
+            "term": "figma",
+            "mentions": 11,
+            "momentum": 100,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=figma"
+          },
+          {
+            "term": "lighthouse",
+            "mentions": 3,
+            "momentum": 26,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=lighthouse"
+          },
+          {
+            "term": "ux research",
+            "mentions": 3,
+            "momentum": 24,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=ux+research"
+          },
+          {
+            "term": "ux design",
+            "mentions": 3,
+            "momentum": 24,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=ux+design"
+          },
+          {
+            "term": "accessibility",
+            "mentions": 6,
+            "momentum": 24,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=accessibility"
+          },
+          {
+            "term": "axe-core",
+            "mentions": 3,
+            "momentum": 17,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=axe-core"
+          },
+          {
+            "term": "usability",
+            "mentions": 2,
+            "momentum": 14,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=usability"
+          },
+          {
+            "term": "recherche utilisateur",
+            "mentions": 1,
+            "momentum": 10,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=recherche+utilisateur"
+          },
+          {
+            "term": "user research",
+            "mentions": 1,
+            "momentum": 10,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=user+research"
+          },
+          {
+            "term": "design system",
+            "mentions": 1,
+            "momentum": 10,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=design+system"
+          },
+          {
+            "term": "usability testing",
+            "mentions": 1,
+            "momentum": 10,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=usability+testing"
+          },
+          {
+            "term": "product design",
+            "mentions": 2,
+            "momentum": 10,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=product+design"
+          },
+          {
+            "term": "user experience",
+            "mentions": 2,
+            "momentum": 10,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=user+experience"
+          },
+          {
+            "term": "conversion",
+            "mentions": 2,
+            "momentum": 10,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=conversion"
+          },
+          {
+            "term": "journey map",
+            "mentions": 1,
+            "momentum": 5,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=journey+map"
+          },
+          {
+            "term": "cro",
+            "mentions": 1,
+            "momentum": 5,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=cro"
+          },
+          {
+            "term": "ui design",
+            "mentions": 1,
+            "momentum": 5,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=ui+design"
+          }
+        ],
+        "evolution": [
+          {
+            "topic": "Research + AI",
+            "status": "Accélération",
+            "score": 100,
+            "recent": 11,
+            "previous_monthly": 6.5,
+            "delta": 4.5,
+            "horizon": "2026–2028",
+            "why": "L’IA accélère la synthèse et l’exploration, mais augmente l’importance du jugement, de la méthode et de la validation humaine.",
+            "examples": [
+              "I’ve seen this movie before: what past technology waves tell us about AI | by Serra Kiziltan | Dec, 2026 - UX Collective",
+              "AI won’t tell you what you need to hear. Your idea sucks. | by Dan Maccarone | Dec, 2026 - UX Collective",
+              "Lighthouse · v13.8.0"
+            ],
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=Research+%2B+AI"
+          },
+          {
+            "topic": "AI-assisted Design & Prototyping",
+            "status": "Accélération",
+            "score": 100,
+            "recent": 8,
+            "previous_monthly": 1.5,
+            "delta": 6.5,
+            "horizon": "2026–2028",
+            "why": "Le designer explore plus vite, prototype plus tôt et travaille davantage entre canvas, code et produit.",
+            "examples": [
+              "9 updates that change how you work with the Figma agent - Figma",
+              "How We Brought Code to the Figma Platform - Figma",
+              "Explore, design, and build with the Figma plugin in ChatGPT - Figma"
+            ],
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=AI-assisted+Design+%26+Prototyping"
+          },
+          {
+            "topic": "Accessibility by Design",
+            "status": "Signal faible",
+            "score": 47,
+            "recent": 1,
+            "previous_monthly": 2.5,
+            "delta": -1.5,
+            "horizon": "Maintenant",
+            "why": "L’accessibilité reste un socle non négociable et doit suivre les nouveaux usages IA.",
+            "examples": [
+              "axe-core · Release 4.14.1",
+              "Tasks Involved in Accessibility | Web Accessibility Initiative (WAI) - W3C",
+              "Front-End Developer Responsibilities | Web Accessibility Initiative (WAI) - W3C"
+            ],
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=Accessibility+by+Design"
+          },
+          {
+            "topic": "Human–AI Interaction",
+            "status": "Signal faible",
+            "score": 0,
+            "recent": 0,
+            "previous_monthly": 0.0,
+            "delta": 0.0,
+            "horizon": "2026–2029",
+            "why": "La conception doit couvrir confiance, contrôle, transparence, erreurs et coopération avec l’IA.",
+            "examples": [],
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=Human%E2%80%93AI+Interaction"
+          },
+          {
+            "topic": "Agentic & Adaptive Interfaces",
+            "status": "Signal faible",
+            "score": 0,
+            "recent": 0,
+            "previous_monthly": 0.0,
+            "delta": 0.0,
+            "horizon": "2027–2029",
+            "why": "Les interfaces deviennent plus adaptatives, multimodales et parfois pilotées par des agents.",
+            "examples": [],
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=Agentic+%26+Adaptive+Interfaces"
+          }
+        ]
+      },
+      "Convergence": {
+        "count": 42,
+        "skills": [
+          {
+            "skill": "AI",
+            "mentions": 12,
+            "family": "Tech transverse"
+          },
+          {
+            "skill": "Contentsquare",
+            "mentions": 11,
+            "family": "Convergence UX × Analytics"
+          },
+          {
+            "skill": "GrowthBook",
+            "mentions": 11,
+            "family": "Convergence UX × Analytics"
+          },
+          {
+            "skill": "PostHog",
+            "mentions": 8,
+            "family": "Web Analytics · Product & AI"
+          },
+          {
+            "skill": "Optimizely",
+            "mentions": 8,
+            "family": "Convergence UX × Analytics"
+          },
+          {
+            "skill": "experimentation",
+            "mentions": 5,
+            "family": "Convergence UX × Analytics"
+          },
+          {
+            "skill": "Kameleoon",
+            "mentions": 4,
+            "family": "Convergence UX × Analytics"
+          },
+          {
+            "skill": "API",
+            "mentions": 3,
+            "family": "Tech transverse"
+          },
+          {
+            "skill": "LLM",
+            "mentions": 2,
+            "family": "Tech transverse"
+          },
+          {
+            "skill": "funnel",
+            "mentions": 2,
+            "family": "Web Analytics · Product & AI"
+          },
+          {
+            "skill": "tracking",
+            "mentions": 1,
+            "family": "Web Analytics · Measurement & Data"
+          },
+          {
+            "skill": "attribution",
+            "mentions": 1,
+            "family": "Web Analytics · Measurement & Data"
+          },
+          {
+            "skill": "A/B testing",
+            "mentions": 1,
+            "family": "Convergence UX × Analytics"
+          },
+          {
+            "skill": "personalization",
+            "mentions": 1,
+            "family": "Convergence UX × Analytics"
+          }
+        ],
+        "topics": [
+          {
+            "term": "contentsquare",
+            "mentions": 11,
+            "momentum": 100,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=contentsquare"
+          },
+          {
+            "term": "growthbook",
+            "mentions": 11,
+            "momentum": 85,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=growthbook"
+          },
+          {
+            "term": "posthog",
+            "mentions": 8,
+            "momentum": 67,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=posthog"
+          },
+          {
+            "term": "optimizely",
+            "mentions": 8,
+            "momentum": 48,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=optimizely"
+          },
+          {
+            "term": "kameleoon",
+            "mentions": 4,
+            "momentum": 33,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=kameleoon"
+          },
+          {
+            "term": "experimentation",
+            "mentions": 5,
+            "momentum": 30,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=experimentation"
+          },
+          {
+            "term": "funnel",
+            "mentions": 2,
+            "momentum": 18,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=funnel"
+          },
+          {
+            "term": "tracking",
+            "mentions": 1,
+            "momentum": 12,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=tracking"
+          },
+          {
+            "term": "attribution",
+            "mentions": 1,
+            "momentum": 6,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=attribution"
+          },
+          {
+            "term": "a/b testing",
+            "mentions": 1,
+            "momentum": 6,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=a%2Fb+testing"
+          },
+          {
+            "term": "experience optimization",
+            "mentions": 1,
+            "momentum": 6,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=experience+optimization"
+          },
+          {
+            "term": "ai experimentation",
+            "mentions": 1,
+            "momentum": 6,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=ai+experimentation"
+          },
+          {
+            "term": "personalization",
+            "mentions": 1,
+            "momentum": 6,
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=personalization"
+          }
+        ],
+        "evolution": [
+          {
+            "topic": "AI Experimentation",
+            "status": "À surveiller",
+            "score": 25,
+            "recent": 0,
+            "previous_monthly": 2.5,
+            "delta": -2.5,
+            "horizon": "2026–2028",
+            "why": "L’IA réduit le coût de création des variantes ; la valeur se déplace vers la qualité des hypothèses et de la décision.",
+            "examples": [
+              "Feature flags and experimentation in one platform: 7 reasons teams stop running two tools - GrowthBook",
+              "14 A/B testing & experimentation stats you need to know in 2027 - Kameleoon",
+              "PayPal's $180 million experimentation win - GrowthBook"
+            ],
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=AI+Experimentation"
+          },
+          {
+            "topic": "Continuous Optimization",
+            "status": "À surveiller",
+            "score": 5,
+            "recent": 0,
+            "previous_monthly": 0.5,
+            "delta": -0.5,
+            "horizon": "Maintenant",
+            "why": "Observer → comprendre → concevoir → tester → mesurer devient une boucle continue et partagée.",
+            "examples": [
+              "GrowthBook · v5.1.0"
+            ],
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=Continuous+Optimization"
+          },
+          {
+            "topic": "Experience Analytics",
+            "status": "Signal faible",
+            "score": 0,
+            "recent": 0,
+            "previous_monthly": 0.0,
+            "delta": 0.0,
+            "horizon": "Maintenant",
+            "why": "Quantitatif et qualitatif se rapprochent pour expliquer non seulement quoi, mais pourquoi.",
+            "examples": [],
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=Experience+Analytics"
+          },
+          {
+            "topic": "Voice of Customer + Behavior",
+            "status": "Signal faible",
+            "score": 0,
+            "recent": 0,
+            "previous_monthly": 0.0,
+            "delta": 0.0,
+            "horizon": "Maintenant",
+            "why": "Les verbatims et comportements sont combinés pour prioriser les problèmes d’expérience.",
+            "examples": [],
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=Voice+of+Customer+%2B+Behavior"
+          },
+          {
+            "topic": "Human + Agent Experience",
+            "status": "Signal faible",
+            "score": 0,
+            "recent": 0,
+            "previous_monthly": 0.0,
+            "delta": 0.0,
+            "horizon": "2026–2029",
+            "why": "UX et Analytics convergent pour mesurer et concevoir des expériences où humains et agents interagissent.",
+            "examples": [],
+            "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=Human+%2B+Agent+Experience"
+          }
+        ]
+      }
+    },
+    "skills": [
+      {
+        "skill": "AI",
+        "mentions": 71,
+        "family": "Tech transverse"
+      },
+      {
+        "skill": "Contentsquare",
+        "mentions": 21,
+        "family": "Convergence UX × Analytics"
+      },
+      {
+        "skill": "Figma",
+        "mentions": 11,
+        "family": "UX / UI · Research & Craft"
+      },
+      {
+        "skill": "PostHog",
+        "mentions": 11,
+        "family": "Web Analytics · Product & AI"
+      },
+      {
+        "skill": "GrowthBook",
+        "mentions": 11,
+        "family": "Convergence UX × Analytics"
+      },
+      {
+        "skill": "Matomo",
+        "mentions": 9,
+        "family": "Web Analytics · Measurement & Data"
+      },
+      {
+        "skill": "GA4",
+        "mentions": 9,
+        "family": "Web Analytics · Measurement & Data"
+      },
+      {
+        "skill": "Mixpanel",
+        "mentions": 9,
+        "family": "Web Analytics · Product & AI"
+      },
+      {
+        "skill": "Google Tag Manager",
+        "mentions": 9,
+        "family": "Web Analytics · Measurement & Data"
+      },
+      {
+        "skill": "Git",
+        "mentions": 8,
+        "family": "Tech transverse"
+      },
+      {
+        "skill": "Amplitude",
+        "mentions": 8,
+        "family": "Web Analytics · Product & AI"
+      },
+      {
+        "skill": "Optimizely",
+        "mentions": 8,
+        "family": "Convergence UX × Analytics"
+      },
+      {
+        "skill": "GitHub",
+        "mentions": 7,
+        "family": "Tech transverse"
+      },
+      {
+        "skill": "experimentation",
+        "mentions": 6,
+        "family": "Convergence UX × Analytics"
+      },
+      {
+        "skill": "accessibility",
+        "mentions": 6,
+        "family": "UX / UI · Research & Craft"
+      },
+      {
+        "skill": "Google Analytics",
+        "mentions": 5,
+        "family": "Web Analytics · Measurement & Data"
+      },
+      {
+        "skill": "tracking",
+        "mentions": 4,
+        "family": "Web Analytics · Measurement & Data"
+      },
+      {
+        "skill": "API",
+        "mentions": 4,
+        "family": "Tech transverse"
+      },
+      {
+        "skill": "Kameleoon",
+        "mentions": 4,
+        "family": "Convergence UX × Analytics"
+      },
+      {
+        "skill": "CRO",
+        "mentions": 3,
+        "family": "Convergence UX × Analytics"
+      },
+      {
+        "skill": "Lighthouse",
+        "mentions": 3,
+        "family": "UX / UI · Research & Craft"
+      },
+      {
+        "skill": "Search Console",
+        "mentions": 3,
+        "family": "Web Analytics · Product & AI"
+      },
+      {
+        "skill": "UX Research",
+        "mentions": 3,
+        "family": "UX / UI · Research & Craft"
+      },
+      {
+        "skill": "Adobe Analytics",
+        "mentions": 3,
+        "family": "Web Analytics · Measurement & Data"
+      },
+      {
+        "skill": "axe-core",
+        "mentions": 3,
+        "family": "UX / UI · Research & Craft"
+      },
+      {
+        "skill": "Air360",
+        "mentions": 3,
+        "family": "Convergence UX × Analytics"
+      },
+      {
+        "skill": "LLM",
+        "mentions": 2,
+        "family": "Tech transverse"
+      },
+      {
+        "skill": "AI Overviews",
+        "mentions": 2,
+        "family": "Web Analytics · Product & AI"
+      },
+      {
+        "skill": "funnel",
+        "mentions": 2,
+        "family": "Web Analytics · Product & AI"
+      },
+      {
+        "skill": "product design",
+        "mentions": 2,
+        "family": "UX / UI · Research & Craft"
+      },
+      {
+        "skill": "attribution",
+        "mentions": 2,
+        "family": "Web Analytics · Measurement & Data"
+      },
+      {
+        "skill": "personalization",
+        "mentions": 2,
+        "family": "Convergence UX × Analytics"
+      },
+      {
+        "skill": "A/B testing",
+        "mentions": 2,
+        "family": "Convergence UX × Analytics"
+      },
+      {
+        "skill": "user research",
+        "mentions": 1,
+        "family": "UX / UI · Research & Craft"
+      },
+      {
+        "skill": "design system",
+        "mentions": 1,
+        "family": "UX / UI · Research & Craft"
+      }
+    ],
+    "topics": [
+      {
+        "term": "contentsquare",
+        "mentions": 21,
+        "momentum": 100,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=contentsquare"
+      },
+      {
+        "term": "figma",
+        "mentions": 11,
+        "momentum": 66,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=figma"
+      },
+      {
+        "term": "posthog",
+        "mentions": 11,
+        "momentum": 58,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=posthog"
+      },
+      {
+        "term": "matomo",
+        "mentions": 9,
+        "momentum": 50,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=matomo"
+      },
+      {
+        "term": "ga4",
+        "mentions": 9,
+        "momentum": 50,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=ga4"
+      },
+      {
+        "term": "growthbook",
+        "mentions": 11,
+        "momentum": 44,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=growthbook"
+      },
+      {
+        "term": "amplitude",
+        "mentions": 8,
+        "momentum": 31,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=amplitude"
+      },
+      {
+        "term": "mixpanel",
+        "mentions": 9,
+        "momentum": 28,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=mixpanel"
+      },
+      {
+        "term": "optimizely",
+        "mentions": 8,
+        "momentum": 25,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=optimizely"
+      },
+      {
+        "term": "tracking",
+        "mentions": 4,
+        "momentum": 20,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=tracking"
+      },
+      {
+        "term": "experimentation",
+        "mentions": 6,
+        "momentum": 19,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=experimentation"
+      },
+      {
+        "term": "cro",
+        "mentions": 3,
+        "momentum": 17,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=cro"
+      },
+      {
+        "term": "lighthouse",
+        "mentions": 3,
+        "momentum": 17,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=lighthouse"
+      },
+      {
+        "term": "search console",
+        "mentions": 3,
+        "momentum": 17,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=search+console"
+      },
+      {
+        "term": "kameleoon",
+        "mentions": 4,
+        "momentum": 17,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=kameleoon"
+      },
+      {
+        "term": "ux research",
+        "mentions": 3,
+        "momentum": 16,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=ux+research"
+      },
+      {
+        "term": "ux design",
+        "mentions": 3,
+        "momentum": 16,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=ux+design"
+      },
+      {
+        "term": "adobe analytics",
+        "mentions": 3,
+        "momentum": 16,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=adobe+analytics"
+      },
+      {
+        "term": "accessibility",
+        "mentions": 6,
+        "momentum": 16,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=accessibility"
+      },
+      {
+        "term": "conversion",
+        "mentions": 5,
+        "momentum": 16,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=conversion"
+      },
+      {
+        "term": "google analytics",
+        "mentions": 5,
+        "momentum": 16,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=google+analytics"
+      },
+      {
+        "term": "measurement",
+        "mentions": 2,
+        "momentum": 14,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=measurement"
+      },
+      {
+        "term": "ai overviews",
+        "mentions": 2,
+        "momentum": 12,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=ai+overviews"
+      },
+      {
+        "term": "ai overview",
+        "mentions": 2,
+        "momentum": 12,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=ai+overview"
+      },
+      {
+        "term": "ai visibility",
+        "mentions": 3,
+        "momentum": 12,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=ai+visibility"
+      },
+      {
+        "term": "customer journey",
+        "mentions": 2,
+        "momentum": 12,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=customer+journey"
+      },
+      {
+        "term": "axe-core",
+        "mentions": 3,
+        "momentum": 11,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=axe-core"
+      },
+      {
+        "term": "usability",
+        "mentions": 2,
+        "momentum": 9,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=usability"
+      },
+      {
+        "term": "funnel",
+        "mentions": 2,
+        "momentum": 9,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=funnel"
+      },
+      {
+        "term": "air360",
+        "mentions": 3,
+        "momentum": 9,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=air360"
+      },
+      {
+        "term": "recherche utilisateur",
+        "mentions": 1,
+        "momentum": 6,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=recherche+utilisateur"
+      },
+      {
+        "term": "user research",
+        "mentions": 1,
+        "momentum": 6,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=user+research"
+      },
+      {
+        "term": "design system",
+        "mentions": 1,
+        "momentum": 6,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=design+system"
+      },
+      {
+        "term": "web analytics",
+        "mentions": 1,
+        "momentum": 6,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=web+analytics"
+      },
+      {
+        "term": "ai search",
+        "mentions": 1,
+        "momentum": 6,
+        "google_trends_url": "https://trends.google.com/trends/explore?date=today%205-y&q=ai+search"
+      }
+    ]
   }
 ]

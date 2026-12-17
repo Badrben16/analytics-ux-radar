@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T16:16:19.134602+00:00",
+  "generated_at": "2026-12-17T12:51:05.386896+00:00",
   "days": [
     {
       "date": "2026-12-16",
@@ -194,6 +194,1126 @@
             "Product Discovery": 9,
             "Prototypage": 9,
             "UX Research": 1
+          },
+          "new_jobs": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "collected_at": "2026-12-17T12:51:05.386896+00:00",
+      "sources": [
+        {
+          "company": "Artefact",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": false,
+          "skill_schema": "9.3",
+          "verified": 10,
+          "described": 10,
+          "skills": {
+            "BigQuery": 2,
+            "CRM": 2,
+            "Data Quality": 2,
+            "IA agentique": 1,
+            "IA générative": 5,
+            "MCP (Model Context Protocol)": 3,
+            "Observabilité IA": 3,
+            "Power BI": 1,
+            "Python": 6,
+            "Reporting / dashboards": 3,
+            "SQL": 4,
+            "Snowflake": 2,
+            "Tracking": 1,
+            "dbt": 2,
+            "Évaluation LLM": 1
+          },
+          "new_jobs": [
+            {
+              "id": "Artefact:8936459002",
+              "skills": [
+                "CRM",
+                "IA générative",
+                "Python"
+              ]
+            },
+            {
+              "id": "Artefact:8936448002",
+              "skills": [
+                "CRM",
+                "IA générative",
+                "Python"
+              ]
+            },
+            {
+              "id": "Artefact:8733201002",
+              "skills": [
+                "IA agentique",
+                "IA générative",
+                "MCP (Model Context Protocol)",
+                "Observabilité IA",
+                "Tracking",
+                "Évaluation LLM"
+              ]
+            },
+            {
+              "id": "Artefact:8785410002",
+              "skills": [
+                "Power BI",
+                "Python",
+                "SQL"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "fifty-five",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": false,
+          "skill_schema": "9.3",
+          "verified": 26,
+          "described": 26,
+          "skills": {
+            "A/B Testing": 1,
+            "Adobe Analytics": 2,
+            "BigQuery": 7,
+            "CDP": 1,
+            "CRM": 4,
+            "CRO": 2,
+            "Commanders Act": 2,
+            "Data Quality": 2,
+            "Data governance": 1,
+            "GA4": 1,
+            "GTM": 4,
+            "Google Analytics (version non précisée)": 4,
+            "IA agentique": 5,
+            "IA générative": 4,
+            "JavaScript": 3,
+            "Looker Studio": 1,
+            "MMM": 2,
+            "MarTech": 4,
+            "Piano / AT Internet": 2,
+            "Piano Analytics": 1,
+            "Power BI": 7,
+            "Privacy": 2,
+            "Prototypage": 5,
+            "Python": 9,
+            "Reporting / dashboards": 13,
+            "SEO": 7,
+            "SQL": 11,
+            "Salesforce": 1,
+            "Snowflake": 3,
+            "Tag management": 4,
+            "Tealium": 3,
+            "Tracking": 20,
+            "dbt": 3
+          },
+          "new_jobs": [
+            {
+              "id": "fifty-five:8CDF42BCA0",
+              "skills": [
+                "BigQuery",
+                "CDP",
+                "IA agentique",
+                "IA générative",
+                "Prototypage",
+                "Python",
+                "SQL",
+                "Snowflake",
+                "Tracking"
+              ]
+            },
+            {
+              "id": "fifty-five:BF98460B57",
+              "skills": [
+                "Python",
+                "SQL",
+                "Tracking"
+              ]
+            },
+            {
+              "id": "fifty-five:14087D3BCE",
+              "skills": [
+                "BigQuery",
+                "IA agentique",
+                "IA générative",
+                "Power BI",
+                "Prototypage",
+                "Python",
+                "Reporting / dashboards",
+                "SQL",
+                "Snowflake",
+                "Tracking"
+              ]
+            },
+            {
+              "id": "fifty-five:410F71DD5D",
+              "skills": [
+                "Python",
+                "SQL",
+                "Tracking"
+              ]
+            },
+            {
+              "id": "fifty-five:2806EC1ACD",
+              "skills": [
+                "Python",
+                "SQL",
+                "Tracking"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Converteo",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": false,
+          "skill_schema": "9.3",
+          "verified": 16,
+          "described": 16,
+          "skills": {
+            "A/B Testing": 3,
+            "Adobe Analytics": 2,
+            "Amplitude": 2,
+            "BigQuery": 3,
+            "CDP": 3,
+            "CRM": 5,
+            "CRO": 3,
+            "Commanders Act": 2,
+            "Data Quality": 3,
+            "Data governance": 2,
+            "Figma": 1,
+            "GEO": 1,
+            "GTM": 2,
+            "Google Analytics (version non précisée)": 3,
+            "HTML / CSS": 1,
+            "IA agentique": 6,
+            "IA générative": 4,
+            "LLMOps": 1,
+            "Looker Studio": 2,
+            "MCP (Model Context Protocol)": 1,
+            "MMM": 3,
+            "MarTech": 3,
+            "Matomo": 2,
+            "Mixpanel": 2,
+            "Personas": 3,
+            "Piano Analytics": 2,
+            "Plan de marquage": 2,
+            "Power BI": 2,
+            "Privacy": 3,
+            "Product Discovery": 2,
+            "Prompt engineering": 1,
+            "Prototypage": 2,
+            "Python": 6,
+            "RAG": 2,
+            "Reporting / dashboards": 2,
+            "SEO": 1,
+            "SQL": 3,
+            "Salesforce": 4,
+            "Server-side": 2,
+            "Snowflake": 2,
+            "Tag management": 2,
+            "Tealium": 2,
+            "Tracking": 4,
+            "dbt": 1
+          },
+          "new_jobs": [
+            {
+              "id": "Converteo:8865073",
+              "skills": [
+                "IA agentique",
+                "Personas"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Keyrus",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": false,
+          "skill_schema": "9.3",
+          "verified": 28,
+          "described": 28,
+          "skills": {
+            "Agents IA / orchestration": 3,
+            "BigQuery": 9,
+            "CRM": 4,
+            "Data Quality": 2,
+            "Data governance": 5,
+            "IA générative": 9,
+            "JavaScript": 1,
+            "Power BI": 6,
+            "Privacy": 3,
+            "Prototypage": 7,
+            "Python": 15,
+            "Qlik": 1,
+            "RAG": 4,
+            "Reporting / dashboards": 8,
+            "SQL": 15,
+            "Snowflake": 11,
+            "dbt": 5
+          },
+          "new_jobs": [
+            {
+              "id": "Keyrus:1005684",
+              "skills": [
+                "Python"
+              ]
+            },
+            {
+              "id": "Keyrus:1153540",
+              "skills": [
+                "Power BI",
+                "SQL"
+              ]
+            },
+            {
+              "id": "Keyrus:1212542",
+              "skills": []
+            },
+            {
+              "id": "Keyrus:2356233",
+              "skills": []
+            },
+            {
+              "id": "Keyrus:3213934",
+              "skills": [
+                "Snowflake"
+              ]
+            },
+            {
+              "id": "Keyrus:3213946",
+              "skills": [
+                "Power BI",
+                "Reporting / dashboards"
+              ]
+            },
+            {
+              "id": "Keyrus:5447852",
+              "skills": [
+                "Data Quality",
+                "Data governance"
+              ]
+            },
+            {
+              "id": "Keyrus:5747073",
+              "skills": [
+                "Power BI",
+                "Reporting / dashboards",
+                "SQL"
+              ]
+            },
+            {
+              "id": "Keyrus:6864900",
+              "skills": []
+            },
+            {
+              "id": "Keyrus:8041730",
+              "skills": [
+                "Data governance",
+                "Privacy"
+              ]
+            },
+            {
+              "id": "Keyrus:8069276",
+              "skills": [
+                "BigQuery",
+                "IA générative",
+                "Power BI",
+                "Python",
+                "SQL",
+                "Snowflake",
+                "dbt"
+              ]
+            },
+            {
+              "id": "Keyrus:8070393",
+              "skills": [
+                "Data governance",
+                "Privacy"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Hubvisory",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": false,
+          "skill_schema": "9.3",
+          "verified": 14,
+          "described": 14,
+          "skills": {
+            "A/B Testing": 1,
+            "Amplitude": 1,
+            "Data Quality": 1,
+            "Data governance": 1,
+            "Design Ops": 1,
+            "Design System": 1,
+            "Figma": 2,
+            "IA générative": 6,
+            "Personas": 1,
+            "Power BI": 1,
+            "Privacy": 1,
+            "Product Discovery": 10,
+            "Prototypage": 4,
+            "Python": 2,
+            "RAG": 5,
+            "Reporting / dashboards": 2,
+            "SQL": 4,
+            "Tests utilisateurs": 1,
+            "UX Research": 1
+          },
+          "new_jobs": []
+        },
+        {
+          "company": "NEXTON",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": false,
+          "skill_schema": "9.3",
+          "verified": 58,
+          "described": 58,
+          "skills": {
+            "A/B Testing": 5,
+            "AI Search / LLM visibility": 2,
+            "Accessibilité": 4,
+            "Ateliers UX": 1,
+            "BigQuery": 3,
+            "CRM": 6,
+            "CRO": 1,
+            "Data Quality": 4,
+            "Data governance": 4,
+            "Design System": 14,
+            "Figma": 16,
+            "Google Analytics (version non précisée)": 1,
+            "HTML / CSS": 3,
+            "IA agentique": 2,
+            "IA générative": 11,
+            "JavaScript": 2,
+            "LLMOps": 3,
+            "Looker Studio": 2,
+            "MCP (Model Context Protocol)": 1,
+            "Observabilité IA": 1,
+            "Personas": 1,
+            "Power BI": 6,
+            "Privacy": 5,
+            "Product Discovery": 5,
+            "Prompt engineering": 2,
+            "Prototypage": 15,
+            "Python": 14,
+            "RAG": 5,
+            "Reporting / dashboards": 13,
+            "SQL": 12,
+            "Salesforce": 5,
+            "Server-side": 1,
+            "Service Design": 1,
+            "Snowflake": 2,
+            "Tests utilisateurs": 5,
+            "UI / interaction design": 6,
+            "UX Research": 5,
+            "Wireframing": 8,
+            "dbt": 1
+          },
+          "new_jobs": [
+            {
+              "id": "NEXTON:744000167469939",
+              "skills": [
+                "Accessibilité",
+                "Design System",
+                "Figma",
+                "HTML / CSS",
+                "JavaScript"
+              ]
+            },
+            {
+              "id": "NEXTON:744000164047463",
+              "skills": [
+                "Data governance",
+                "Product Discovery",
+                "SQL"
+              ]
+            },
+            {
+              "id": "NEXTON:744000164012386",
+              "skills": [
+                "Data Quality",
+                "Power BI",
+                "Reporting / dashboards",
+                "SQL"
+              ]
+            },
+            {
+              "id": "NEXTON:744000162344772",
+              "skills": [
+                "Data Quality",
+                "Data governance",
+                "Power BI",
+                "Python",
+                "SQL",
+                "Salesforce"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Talan",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": false,
+          "skill_schema": "9.3",
+          "verified": 89,
+          "described": 89,
+          "skills": {
+            "A/B Testing": 5,
+            "Accessibilité": 1,
+            "Agents IA / orchestration": 3,
+            "BigQuery": 8,
+            "CRM": 9,
+            "Data Quality": 15,
+            "Data governance": 11,
+            "Figma": 1,
+            "IA agentique": 9,
+            "IA générative": 28,
+            "JavaScript": 3,
+            "LLMOps": 4,
+            "Looker Studio": 1,
+            "MCP (Model Context Protocol)": 2,
+            "Power BI": 16,
+            "Privacy": 8,
+            "Product Discovery": 1,
+            "Prompt engineering": 6,
+            "Prototypage": 5,
+            "Python": 42,
+            "Qlik": 5,
+            "RAG": 12,
+            "Reporting / dashboards": 17,
+            "SQL": 46,
+            "Salesforce": 20,
+            "Snowflake": 16,
+            "dbt": 9
+          },
+          "new_jobs": [
+            {
+              "id": "Talan:744000167631649",
+              "skills": [
+                "A/B Testing",
+                "CRM",
+                "IA agentique",
+                "IA générative",
+                "LLMOps",
+                "MCP (Model Context Protocol)",
+                "Prototypage",
+                "Python",
+                "RAG",
+                "SQL"
+              ]
+            },
+            {
+              "id": "Talan:744000167620539",
+              "skills": [
+                "Python",
+                "SQL"
+              ]
+            },
+            {
+              "id": "Talan:744000167479239",
+              "skills": [
+                "Reporting / dashboards"
+              ]
+            },
+            {
+              "id": "Talan:744000167243401",
+              "skills": [
+                "Privacy"
+              ]
+            },
+            {
+              "id": "Talan:744000167152314",
+              "skills": [
+                "Agents IA / orchestration",
+                "BigQuery",
+                "CRM",
+                "Data Quality",
+                "IA agentique",
+                "IA générative",
+                "Prototypage",
+                "Python",
+                "RAG",
+                "SQL"
+              ]
+            },
+            {
+              "id": "Talan:744000165328650",
+              "skills": [
+                "Python",
+                "SQL"
+              ]
+            },
+            {
+              "id": "Talan:744000161676619",
+              "skills": [
+                "A/B Testing",
+                "Data governance",
+                "IA agentique",
+                "IA générative"
+              ]
+            },
+            {
+              "id": "Talan:744000161165829",
+              "skills": [
+                "Python",
+                "Reporting / dashboards",
+                "SQL"
+              ]
+            },
+            {
+              "id": "Talan:744000159794909",
+              "skills": [
+                "A/B Testing",
+                "Data governance",
+                "IA agentique",
+                "IA générative",
+                "LLMOps",
+                "Prompt engineering",
+                "Python",
+                "RAG",
+                "SQL",
+                "Snowflake"
+              ]
+            },
+            {
+              "id": "Talan:744000159793630",
+              "skills": [
+                "BigQuery",
+                "IA générative",
+                "Privacy",
+                "SQL"
+              ]
+            },
+            {
+              "id": "Talan:744000158562983",
+              "skills": [
+                "IA générative",
+                "Power BI",
+                "Python",
+                "Reporting / dashboards",
+                "SQL",
+                "Salesforce"
+              ]
+            },
+            {
+              "id": "Talan:744000157790200",
+              "skills": [
+                "IA générative",
+                "Power BI",
+                "Python",
+                "Reporting / dashboards",
+                "SQL",
+                "Salesforce"
+              ]
+            },
+            {
+              "id": "Talan:744000157789910",
+              "skills": [
+                "IA générative",
+                "Power BI",
+                "Python",
+                "Reporting / dashboards",
+                "SQL",
+                "Salesforce"
+              ]
+            },
+            {
+              "id": "Talan:744000155521790",
+              "skills": [
+                "IA générative",
+                "Salesforce"
+              ]
+            },
+            {
+              "id": "Talan:744000146129009",
+              "skills": []
+            },
+            {
+              "id": "Talan:744000143102364",
+              "skills": [
+                "A/B Testing",
+                "BigQuery",
+                "Data Quality",
+                "Data governance",
+                "Figma",
+                "Power BI",
+                "Qlik",
+                "Reporting / dashboards",
+                "Snowflake",
+                "dbt"
+              ]
+            },
+            {
+              "id": "Talan:744000142086325",
+              "skills": [
+                "Data Quality",
+                "Data governance",
+                "IA générative"
+              ]
+            },
+            {
+              "id": "Talan:744000139827269",
+              "skills": [
+                "Agents IA / orchestration",
+                "BigQuery",
+                "IA agentique",
+                "IA générative",
+                "Power BI",
+                "RAG",
+                "Reporting / dashboards",
+                "SQL",
+                "Snowflake",
+                "dbt"
+              ]
+            },
+            {
+              "id": "Talan:744000138632724",
+              "skills": [
+                "Data governance",
+                "Power BI",
+                "Privacy",
+                "Qlik",
+                "SQL",
+                "Snowflake",
+                "dbt"
+              ]
+            },
+            {
+              "id": "Talan:744000138632535",
+              "skills": [
+                "Python"
+              ]
+            },
+            {
+              "id": "Talan:744000135751299",
+              "skills": [
+                "A/B Testing",
+                "Agents IA / orchestration",
+                "IA agentique",
+                "IA générative",
+                "Prototypage",
+                "Python",
+                "RAG",
+                "SQL",
+                "Snowflake"
+              ]
+            },
+            {
+              "id": "Talan:744000130004679",
+              "skills": [
+                "Data Quality"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "VO2 Group",
+          "status": "Erreur / à vérifier",
+          "latest_attempt": "Erreur / à vérifier",
+          "baseline": true,
+          "skill_schema": "9.3"
+        },
+        {
+          "company": "Dashlane",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": false,
+          "skill_schema": "9.3",
+          "verified": 11,
+          "described": 11,
+          "skills": {
+            "Accessibilité": 3,
+            "Design System": 3,
+            "Figma": 3,
+            "IA agentique": 8,
+            "MCP (Model Context Protocol)": 4,
+            "Personas": 1,
+            "Privacy": 3,
+            "Product Discovery": 9,
+            "Prototypage": 9,
+            "Tests utilisateurs": 1,
+            "UI / interaction design": 2,
+            "UX Research": 1
+          },
+          "new_jobs": [
+            {
+              "id": "Dashlane:8232785",
+              "skills": []
+            },
+            {
+              "id": "Dashlane:8300701",
+              "skills": []
+            }
+          ]
+        },
+        {
+          "company": "Hub’Sales",
+          "status": "Référencée · activité non confirmée",
+          "latest_attempt": "Référencée · activité non confirmée",
+          "baseline": true,
+          "skill_schema": "9.3"
+        },
+        {
+          "company": "UX-Republic",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "skill_schema": "9.3",
+          "verified": 0,
+          "described": 0,
+          "skills": {},
+          "new_jobs": []
+        },
+        {
+          "company": "Ekimetrics",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "skill_schema": "9.3",
+          "verified": 14,
+          "described": 14,
+          "skills": {
+            "A/B Testing": 1,
+            "Data Quality": 3,
+            "IA agentique": 1,
+            "IA générative": 2,
+            "MMM": 7,
+            "Power BI": 2,
+            "Product Discovery": 4,
+            "Python": 10,
+            "Reporting / dashboards": 1,
+            "SQL": 5,
+            "Tracking": 1
+          },
+          "new_jobs": []
+        },
+        {
+          "company": "Sia (France)",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "skill_schema": "9.3",
+          "verified": 22,
+          "described": 22,
+          "skills": {
+            "A/B Testing": 7,
+            "CRM": 4,
+            "Data Quality": 1,
+            "Data governance": 3,
+            "Design System": 1,
+            "IA générative": 8,
+            "Power BI": 5,
+            "Privacy": 4,
+            "Prototypage": 1,
+            "Python": 10,
+            "Qlik": 4,
+            "RAG": 3,
+            "Reporting / dashboards": 5,
+            "SEO": 1,
+            "SQL": 6,
+            "Server-side": 1,
+            "Snowflake": 1,
+            "Wireframing": 1,
+            "dbt": 1,
+            "Éco-conception": 1
+          },
+          "new_jobs": []
+        },
+        {
+          "company": "Niji",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "skill_schema": "9.3",
+          "verified": 43,
+          "described": 43,
+          "skills": {
+            "A/B Testing": 2,
+            "Accessibilité": 2,
+            "Amplitude": 5,
+            "Ateliers UX": 1,
+            "Data Quality": 5,
+            "Data governance": 24,
+            "Design System": 5,
+            "Figma": 9,
+            "GTM": 5,
+            "HTML / CSS": 1,
+            "IA agentique": 3,
+            "IA générative": 21,
+            "JavaScript": 1,
+            "LLMOps": 2,
+            "Mixpanel": 5,
+            "Personas": 8,
+            "Power BI": 4,
+            "Product Discovery": 7,
+            "Prompt engineering": 2,
+            "Prototypage": 13,
+            "Python": 18,
+            "RAG": 2,
+            "Reporting / dashboards": 9,
+            "SQL": 18,
+            "Snowflake": 2,
+            "Tests utilisateurs": 5,
+            "UX Research": 9,
+            "Wireframing": 4,
+            "dbt": 1
+          },
+          "new_jobs": []
+        },
+        {
+          "company": "Cosmo5 / Labelium",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "skill_schema": "9.3",
+          "verified": 10,
+          "described": 10,
+          "skills": {
+            "A/B Testing": 1,
+            "AB Tasty": 1,
+            "AI Search / LLM visibility": 1,
+            "Amplitude": 1,
+            "BigQuery": 4,
+            "CDP": 2,
+            "CRM": 2,
+            "CRO": 2,
+            "Contentsquare": 1,
+            "Data Quality": 1,
+            "Figma": 1,
+            "GA4": 2,
+            "GEO": 2,
+            "GTM": 2,
+            "IA générative": 3,
+            "JavaScript": 1,
+            "Kameleoon": 1,
+            "Looker Studio": 2,
+            "MMM": 2,
+            "MarTech": 3,
+            "Matomo": 1,
+            "Plan de marquage": 1,
+            "Power BI": 3,
+            "Privacy": 4,
+            "Python": 5,
+            "Reporting / dashboards": 5,
+            "SEO": 2,
+            "SQL": 6,
+            "Snowflake": 2,
+            "Tag management": 1,
+            "Tracking": 2,
+            "dbt": 3
+          },
+          "new_jobs": []
+        },
+        {
+          "company": "CITECH",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "skill_schema": "9.3",
+          "verified": 21,
+          "described": 21,
+          "skills": {
+            "A/B Testing": 3,
+            "AB Tasty": 1,
+            "Accessibilité": 2,
+            "Agents IA / orchestration": 1,
+            "CRM": 4,
+            "CRO": 1,
+            "Contentsquare": 2,
+            "Data Quality": 8,
+            "Data governance": 3,
+            "Design System": 3,
+            "Figma": 3,
+            "HTML / CSS": 2,
+            "IA agentique": 1,
+            "IA générative": 4,
+            "JavaScript": 3,
+            "Kameleoon": 1,
+            "Matomo": 1,
+            "Piano Analytics": 1,
+            "Plan de marquage": 1,
+            "Power BI": 4,
+            "Product Analytics": 1,
+            "Product Discovery": 3,
+            "Prototypage": 2,
+            "Python": 6,
+            "Qlik": 2,
+            "Reporting / dashboards": 5,
+            "SQL": 8,
+            "Salesforce": 1,
+            "Server-side": 2,
+            "Snowflake": 6,
+            "Tracking": 2,
+            "UX Research": 1,
+            "Wireframing": 1,
+            "dbt": 3
+          },
+          "new_jobs": []
+        },
+        {
+          "company": "Coface",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "skill_schema": "9.3",
+          "verified": 7,
+          "described": 7,
+          "skills": {
+            "Accessibilité": 1,
+            "Contentsquare": 1,
+            "Data Quality": 2,
+            "Data governance": 1,
+            "Google Analytics (version non précisée)": 1,
+            "IA générative": 1,
+            "Power BI": 2,
+            "Privacy": 1,
+            "Python": 4,
+            "Reporting / dashboards": 3,
+            "SQL": 4
+          },
+          "new_jobs": []
+        },
+        {
+          "company": "Inetum",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "skill_schema": "9.3",
+          "verified": 92,
+          "described": 92,
+          "skills": {
+            "A/B Testing": 1,
+            "AB Tasty": 1,
+            "Accessibilité": 3,
+            "Adobe Analytics": 2,
+            "Analyse de parcours / funnels": 1,
+            "Ateliers UX": 1,
+            "BigQuery": 3,
+            "CDP": 1,
+            "CRM": 4,
+            "Data Quality": 26,
+            "Data governance": 8,
+            "Data layer": 2,
+            "Design System": 1,
+            "Figma": 2,
+            "GA4": 2,
+            "GTM": 2,
+            "Google Analytics (version non précisée)": 1,
+            "HTML / CSS": 4,
+            "IA générative": 5,
+            "JavaScript": 6,
+            "Kameleoon": 1,
+            "Looker Studio": 3,
+            "MarTech": 1,
+            "Matomo": 2,
+            "Personas": 3,
+            "Plan de marquage": 1,
+            "Power BI": 21,
+            "Privacy": 4,
+            "Product Discovery": 1,
+            "Prompt engineering": 1,
+            "Prototypage": 1,
+            "Python": 37,
+            "Qlik": 1,
+            "RAG": 1,
+            "Reporting / dashboards": 35,
+            "SEO": 2,
+            "SQL": 42,
+            "Salesforce": 15,
+            "Server-side": 1,
+            "Service Design": 1,
+            "Snowflake": 4,
+            "Tableau": 1,
+            "Tag management": 2,
+            "Tealium": 1,
+            "Tests utilisateurs": 2,
+            "Tracking": 3,
+            "UI / interaction design": 1,
+            "UX Research": 1,
+            "Wireframing": 2,
+            "dbt": 2
+          },
+          "new_jobs": []
+        },
+        {
+          "company": "EcoVadis",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "skill_schema": "9.3",
+          "verified": 7,
+          "described": 7,
+          "skills": {
+            "A/B Testing": 2,
+            "Amplitude": 2,
+            "CDP": 1,
+            "Data layer": 1,
+            "GTM": 6,
+            "Google Analytics (version non précisée)": 1,
+            "HTML / CSS": 1,
+            "IA agentique": 2,
+            "IA générative": 6,
+            "JavaScript": 6,
+            "MCP (Model Context Protocol)": 1,
+            "Mixpanel": 2,
+            "Personas": 5,
+            "Privacy": 1,
+            "Product Analytics": 2,
+            "Product Discovery": 5,
+            "Prototypage": 5,
+            "Python": 6,
+            "Reporting / dashboards": 1,
+            "SQL": 1,
+            "Server-side": 1,
+            "Tag management": 1,
+            "Tracking": 7,
+            "dbt": 1
+          },
+          "new_jobs": []
+        },
+        {
+          "company": "Contentsquare",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "skill_schema": "9.3",
+          "verified": 1,
+          "described": 1,
+          "skills": {
+            "Contentsquare": 1,
+            "IA agentique": 1,
+            "IA générative": 1,
+            "Personas": 1,
+            "Prompt engineering": 1,
+            "Prototypage": 1
+          },
+          "new_jobs": []
+        },
+        {
+          "company": "Equativ",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "skill_schema": "9.3",
+          "verified": 1,
+          "described": 1,
+          "skills": {
+            "IA agentique": 1,
+            "Python": 1,
+            "Reporting / dashboards": 1,
+            "SQL": 1,
+            "Snowflake": 1,
+            "dbt": 1
           },
           "new_jobs": []
         }

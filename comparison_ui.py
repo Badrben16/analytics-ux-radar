@@ -5,13 +5,13 @@ import pandas as pd
 import streamlit as st
 from briefings import comparison_brief
 from market_comparison import publication_comparison, compare_samples
-from radar_core import decision_metrics, parse_stamp
+from radar_core import parse_stamp
 from radar_ui import panel, comparison_bars
-from skill_demand import (ROLES, current_sample, eligible, role_match, role_emerging,
-                          evidence)
+from skill_demand import ROLES, current_sample, role_emerging, evidence
 from benchmark_metrics import unique_offers
 
-SCOPES = ["Web Analytics et UX/UI", *ROLES, "Tous les métiers du Radar"]
+from career_profiles import BOTH, current
+from profile_ui import profile_demand
 
 
 def _window_label(dt, end):
@@ -135,10 +135,13 @@ def periods(jobs, ledger, key, role=None, related=True, companies=None):
             st.text("Recruteurs communs · "+", ".join(r["common"]))
 
 
-def render_comparator(jobs, ledger):
-    mode=st.radio("Comparer",["Métiers","Recruteurs","Périodes"],horizontal=True,key="market_mode",label_visibility="collapsed")
+def render_comparator(jobs,ledger,focus,related):
+    first="Métiers" if focus==BOTH else "Compétences"
+    modes=[first,"Recruteurs","Périodes"]
+    if st.session_state.get("market_mode") not in modes:
+        st.session_state["market_mode"]=first
+    mode=st.radio("Comparer",modes,horizontal=True,key="market_mode",label_visibility="collapsed")
     if mode=="Métiers":
-        related=st.checkbox("Inclure les profils proches",True,key="market_adjacent")
         a,b=[current_sample(jobs, role, related=related)[1] for role in ROLES]
         names=sorted({j["company"] for j in a+b})
         selected=st.multiselect("Recruteurs",names,placeholder="Tous les recruteurs",key="market_companies")
@@ -151,16 +154,17 @@ def render_comparator(jobs, ledger):
                    f"{overlap} fiches correspondent aux deux métiers.")
         _compare(comparison,"Web Analytics","UX/UI","roles")
         return
-    scope=st.selectbox("Périmètre",SCOPES,key="scope_"+mode)
-    related=st.checkbox("Inclure les profils proches",True,key="related_"+mode) if scope!=SCOPES[-1] else True
-    role=scope if scope in ROLES else None
-    if scope==SCOPES[0]:
-        jobs={**jobs,"jobs":[j for j in jobs["jobs"] if any(role_match(j,r,related) for r in ROLES)]}
     if mode=="Périodes":
-        periods(jobs,ledger,"market",role,related)
+        periods(jobs,ledger,"market",related=related)
         return
-    rows=[r for r in unique_offers(decision_metrics({},jobs)["evidence_jobs"]) if eligible(r)
-          and (not role or role_match(r,role,related))]
+    rows=current(jobs,focus,related)
+    if mode=="Compétences":
+        names=sorted({r["company"] for r in rows})
+        selected=st.multiselect("Recruteurs",names,placeholder="Tous les recruteurs",key="profile_companies_"+focus)
+        if selected:
+            rows=[r for r in rows if r["company"] in selected]
+        profile_demand(rows,focus,"market_"+focus)
+        return
     counts=Counter(r["company"] for r in rows)
     names=sorted(counts,key=lambda c:(-counts[c],c))
     if len(names)<2:

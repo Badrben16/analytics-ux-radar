@@ -25,6 +25,8 @@ def valid_ledger(v):
 
 def update_ledger(path, payload):
     """One day per UTC date. Preserve prior same-day discoveries and failed-source state."""
+    # Local import keeps the reader and the skill classifier independent at import time.
+    from career_profiles import coverage_counts
     ledger=read_ledger(path)
     stamp=parse_stamp(payload.get("generated_at"))
     if stamp is None: raise ValueError("Missing real collection date")
@@ -53,7 +55,7 @@ def update_ledger(path, payload):
                 for j in described:
                     if str(j.get("first_seen") or "")[:10]==day:
                         new[j["id"]]={"id":j["id"],"skills":sorted(set(j.get("skills") or []))}
-            row.update(verified=len(jobs),described=len(described),skills=dict(sorted(counts.items())),new_jobs=list(new.values()) if not baseline else [])
+            row.update(verified=len(jobs),described=len(described),profiles=coverage_counts(described),skills=dict(sorted(counts.items())),new_jobs=list(new.values()) if not baseline else [])
         observed[company]=row
     # Retain companies from a prior same-day run absent in current config.
     for company,row in old_by_company.items(): observed.setdefault(company,row)

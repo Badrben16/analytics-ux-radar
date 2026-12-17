@@ -6,7 +6,16 @@ RadarV369 est une plateforme de veille métier conçue pour un squad **UX + Anal
 
 > Les usages changent → les technologies accélèrent → les métiers évoluent → les frontières se rapprochent → le squad s’adapte.
 
-## Radar 369 · V9.5
+## Radar 369 · V9.6
+
+**369 Market Intelligence** et **Évolution métiers** partagent un filtre métier. Choisir les deux métiers, Web Analytics, UX/UI, CRO ou le profil hybride. Le choix reste actif quand on passe d’une page à l’autre.
+
+- **Profil hybride** retient chaque annonce décrite qui mentionne au moins une compétence de mesure web et une pratique UX/UI. Les deux familles sont explicites dans `career_profiles.py`. Le nombre de recruteurs permet de voir si une combinaison dépend d’une entreprise.
+- **Métiers et recrutement** distingue une synthèse éditoriale appuyée par des repères sourcés et les compétences des annonces actuelles. Les pistes de formation sont indicatives.
+- **Évolution des offres** montre douze mois de publications conservées. Les offres sans date ou avec un dictionnaire incompatible restent exclues. Une seconde série conserve les effectifs par profil lors de chaque collecte V9.6. Aucun chiffre n’est reconstitué pour les anciens relevés.
+- Sur la branche de test, lancer si besoin **Actions → Refresh competitive Jobs Radar → Run workflow** en sélectionnant `radar-v9-market-intelligence`. Le calendrier automatique utilise la branche par défaut. Le bouton d’actualisation de l’application recharge les fichiers disponibles.
+
+## Démarrage dans Codespaces
 
 Depuis le terminal GitHub Codespaces, ouvrir le dépôt, sélectionner la branche de la PR 7, puis lancer le serveur.
 

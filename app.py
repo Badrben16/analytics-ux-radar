@@ -150,7 +150,7 @@ cross_items=[i for i in items if i.get("lane")=="Convergence" or len(set(i.get("
 with st.sidebar:
     logo=Path(__file__).resolve().parent/"assets"/"ace_logo.svg"
     st.markdown('<img alt="ACE by Orange Business" style="width:100%;height:auto;max-width:204px;display:block;margin:0 0 6px" src="data:image/svg+xml;base64,'+base64.b64encode(logo.read_bytes()).decode()+'">',unsafe_allow_html=True)
-    st.markdown('<div class="r-brand">Radar <b>369</b><small>V9.5</small></div>',unsafe_allow_html=True)
+    st.markdown('<div class="r-brand">Radar <b>369</b><small>V9.6</small></div>',unsafe_allow_html=True)
     st.caption("Veille et compétences métier")
     page=st.radio("Navigation",[
         "Vue d’ensemble","Actualités","369 Market Intelligence","Compétences demandées",
@@ -223,7 +223,10 @@ elif page=="Actualités":
 
 elif page=="Évolution métiers":
     from evolution_ui import render_evolution
-    render_evolution(items,history,stored.get("generated_at"))
+    from market_history import EMPTY
+    job_data,_=snapshot("jobs.json",{"jobs":[],"sources":[],"generated_at":None})
+    ledger,_=snapshot("market_history.json",EMPTY)
+    render_evolution(items,history,stored.get("generated_at"),job_data,ledger)
 
 elif page=="Trends":
     from trends_history_ui import render_historical_trends

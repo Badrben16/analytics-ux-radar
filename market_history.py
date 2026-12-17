@@ -7,6 +7,7 @@ import json
 import sqlite3
 
 from radar_core import atomic_json, parse_stamp
+from semantic import VERSION as SKILL_SCHEMA
 
 VERSION=1
 EMPTY={"schema_version":VERSION,"generated_at":None,"days":[]}
@@ -42,12 +43,12 @@ def update_ledger(path, payload):
         if status!="OK" and previous and previous.get("status")=="OK":
             observed[company]={**previous,"latest_attempt":status}
             continue
-        row={"company":company,"status":status,"latest_attempt":status,"baseline":baseline}
+        row={"company":company,"status":status,"latest_attempt":status,"baseline":baseline,"skill_schema":SKILL_SCHEMA}
         if status=="OK":
             jobs=[j for j in payload.get("jobs",[]) if j.get("company")==company and j.get("active") and j.get("verification")!="listed_unconfirmed"]
             described=[j for j in jobs if j.get("description_available")]
             counts=Counter(skill for j in described for skill in set(j.get("skills") or []))
-            new={j["id"]:j for j in (previous or {}).get("new_jobs",[])}
+            new={j["id"]:j for j in (previous or {}).get("new_jobs",[]) if (previous or {}).get("skill_schema")==SKILL_SCHEMA}
             if not baseline:
                 for j in described:
                     if str(j.get("first_seen") or "")[:10]==day:

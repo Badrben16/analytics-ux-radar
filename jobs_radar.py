@@ -57,6 +57,36 @@ def get(url, **params):
     r=requests.get(url, params=params, timeout=20, headers={"User-Agent":"RadarV369/3.0"})
     r.raise_for_status()
     return r.json()
+def workable_description(slug, ident, fallback=""):
+    """Read the publicly accessible job detail page rather than treating a
+    widget listing with no description as an analysed job. No credentials."""
+    if fallback:
+        return fallback
+    from bs4 import BeautifulSoup
+    from urllib.parse import quote
+    url=f"https://apply.workable.com/{quote(str(slug),safe='')}/j/{quote(str(ident),safe='')}/"
+    try:
+        response=requests.get(url,timeout=12,headers={"User-Agent":"RadarV369/3.0"})
+        response.raise_for_status()
+        soup=BeautifulSoup(response.text,"html.parser")
+        for tag in soup.select('script[type="application/ld+json"]'):
+            try:
+                data=json.loads(tag.string or tag.get_text())
+            except (TypeError,ValueError):
+                continue
+            objects=data if isinstance(data,list) else data.get("@graph",[data]) if isinstance(data,dict) else []
+            for item in objects:
+                if isinstance(item,dict) and item.get("@type")=="JobPosting" and item.get("description"):
+                    return item["description"]
+        # Some public postings expose the job description as a rendered
+        # element rather than JSON-LD. Avoid extracting the whole web page.
+        chunks=soup.select('[data-ui="job-description"], [data-ui="job-requirements"]')
+        if chunks:
+            return " ".join(block.get_text(" ",strip=True) for block in chunks)
+    except requests.RequestException:
+        pass
+    return ""
+
 def collect(kind, slug):
     if kind=="official_reference":
         yield from collect_hubsales()
@@ -67,7 +97,13 @@ def collect(kind, slug):
             yield j["id"],j["title"],j["absolute_url"],j.get("content"),None,j.get("location",{}).get("name")
     elif kind=="workable":
         for j in get(f"https://apply.workable.com/api/v1/widget/accounts/{slug}")["jobs"]:
-            yield j.get("shortcode") or j["url"],j["title"],j["url"],j.get("description"),j.get("published_on"),j.get("city")
+            ident=j.get("shortcode") or j["url"]
+            desc=j.get("description")
+            # Fetch details for relevant titles only. A missing detail remains
+            # explicitly description_available=False; no zero is imputed.
+            if j.get("shortcode") and any(re.search(p,j["title"],re.I) for p in ROLES.values()):
+                desc=workable_description(slug,j["shortcode"],desc)
+            yield ident,j["title"],j["url"],desc,j.get("published_on"),j.get("city")
     elif kind=="recruitee":
         for j in get(f"https://{slug}.recruitee.com/api/offers/")["offers"]:
             yield j["id"],j["title"],j["careers_url"],str(j.get("description",""))+" "+str(j.get("requirements","")),j.get("published_at"),j.get("city")

@@ -1,6 +1,6 @@
 """Read-only live smoke test; transient source failures are distinct from zero."""
 import json
-from jobs_radar import collect, get
+from jobs_radar import collect, get, workable_description
 from sources_v9 import collect_hubsales, collect_department
 
 def sia_probe():
@@ -9,6 +9,11 @@ def sia_probe():
         raise ValueError("Unexpected API schema")
     return value["content"]
 
+def workable_probe():
+    widget=get("https://apply.workable.com/api/v1/widget/accounts/fifty-five")
+    sample=[j for j in widget["jobs"] if j.get("shortcode") and "analytics" in j.get("title","").lower()][:3]
+    return [j for j in sample if workable_description("fifty-five",j["shortcode"],j.get("description"))]
+
 def main():
     report=[]
     for label, fn in [
@@ -16,6 +21,7 @@ def main():
         ("UX-Republic",lambda:list(collect_department())),
         ("Ekimetrics",lambda:list(collect("lever","ekimetrics"))),
         ("Sia (probe API, non exhaustif)",sia_probe),
+        ("fifty-five (fiches avec description, max 3)",workable_probe),
     ]:
         try:
             rows=fn()

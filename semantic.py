@@ -10,7 +10,7 @@ import unicodedata
 from collections import Counter
 from math import sqrt
 
-VERSION = "9.1"
+VERSION = "9.3"
 ROLE_PROTOTYPES = {
     "UX / UI / Design": ("design interface expérience utilisateur", "user experience research usability interaction design", "figma wireframe prototype design system accessibilité recherche utilisateur"),
     "Analytics / Tracking": ("web digital product analyst analytics tracking tagging measurement", "mesure audience plan marquage collecte événements analyse parcours", "analytics implementation analytics engineer instrumentation digital performance"),
@@ -23,6 +23,19 @@ ROLE_PROTOTYPES = {
 # require surrounding context; candidates remain proposals, not inferred skills.
 EXTRA_SKILLS = {
     "Google Analytics (version non précisée)": r"\bgoogle analytics\b(?!\s*4)",
+    "Data layer": r"data[ -]?layer|couche de donn[ée]es",
+    "Plan de marquage": r"plan(?:s)? de (?:marquage|taggage)|tracking plan|tagging plan",
+    "Reporting / dashboards": r"\b(?:dashboards?|reporting|tableaux de bord)\b",
+    "Analyse de parcours / funnels": r"\bfunnels?\b|analyse (?:des? )?parcours|(?:customer|user) journey analysis",
+    "Tag management": r"tag management|gestion des tags|\btag manager\b",
+    "Product Analytics": r"product analytics|analytics produit",
+    "Tests utilisateurs": r"tests? utilisateurs?|tests? d['’]utilisabilit[ée]|usability testing|user testing",
+    "Wireframing": r"wireframes?|wireframing",
+    "UI / interaction design": r"interaction design|design d['’]interaction|design d['’]interface|user interface design",
+    "UX writing": r"ux writing|content design|r[ée]daction ux",
+    "HTML / CSS": r"\bhtml5?\b|\bcss3?\b",
+    "Ateliers UX": r"ateliers? (?:de co.conception|ux|design)|design workshops?|co.design workshops?",
+    "Personas": r"\bpersonas?\b",
     "Adobe Analytics": r"adobe analytics|omniture",
     "Matomo": r"\bmatomo\b",
     "Piano / AT Internet": r"\bat internet\b|\banalytics suite\b",

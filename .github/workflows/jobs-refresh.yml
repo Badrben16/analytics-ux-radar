@@ -31,6 +31,8 @@ on:
       - trends_history_ui.py
       - skill_timeline.py
       - skill_timeline_ui.py
+      - skill_demand.py
+      - skill_demand_ui.py
       - scripts/validate_sources.py
       - tests/**
       - .github/workflows/jobs-refresh.yml

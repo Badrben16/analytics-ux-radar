@@ -169,3 +169,18 @@ lancements, les usages observés et les évolutions, sans interpoler de chiffres
 absente. Les axes d'upskilling 2026 sont des recommandations éditoriales et non
 des fréquences issues des offres. La base doit être enrichie avec des sources
 datées ; elle n'est pas alimentée automatiquement par les collectes.
+
+### V9.3 — Compétences demandées par les recruteurs
+
+Remplace la chronologie comme vue principale. Sélectionner Web Analyst ou UX/UI
+Designer, avec option métiers proches ; filtrer les recruteurs et consulter
+les offres à l'origine de chaque compétence. Les parts sont calculées sur
+les offres distinctes actives vérifiées avec description exploitable, et non
+sur les fiches sans description. Google Analytics constitue une famille
+d'outils distincte des affirmations sur la version GA4. Les termes candidats
+restent séparés des compétences validées par règles. La vue évolution utilise
+les nouvelles offres réellement observées de recruteurs comparables. Le tableau
+2017–2026 n'affiche des valeurs que pour les années où une offre conservée
+possède une vraie date de publication et une description. Il n'est pas une
+archive représentative des annonces historiques. Les jalons d'outils restent
+un contexte optionnel et ne déterminent plus les signaux de recrutement.

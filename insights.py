@@ -2,7 +2,8 @@ from __future__ import annotations
 
 import json
 import re
-from radar_core import atomic_json
+from radar_core import atomic_json, parse_stamp
+from benchmark_metrics import canonical_url
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -88,40 +89,60 @@ def topic_momentum(items: list[dict], top_n: int = 20, lane: str | None = None) 
     return [{"term": term, "mentions": raw[term], "momentum": round(100 * score / max_score), "google_trends_url": google_trends_explore_url(term)} for term, score in scores.most_common(top_n)]
 
 
-def profession_evolution(items: list[dict], lane: str) -> list[dict]:
-    scoped = [item for item in items if item.get("lane") == lane]
-    rows: list[dict] = []
+def news_window(items, lane, days=30, today=None):
+    """Count distinct dated publications in adjacent equal UTC windows."""
+    today = today or datetime.now(timezone.utc).date()
+    if days <= 0:
+        raise ValueError("Durée positive requise")
+    windows = [[], []]
+    seen_urls, seen_titles = set(), set()
+    dated = [(parse_stamp(i.get("published_at")), i) for i in items if i.get("lane") == lane]
+    for date, item in sorted(((dt, i) for dt, i in dated if dt), key=lambda x:x[0], reverse=True):
+        age = (today-date.date()).days
+        if not 0 <= age < 2*days:
+            continue
+        title = " ".join((item.get("title") or "").casefold().split())
+        try:
+            url = canonical_url(item.get("url"))
+        except ValueError:
+            url = None
+        if not title or title in seen_titles or (url and url in seen_urls):
+            continue
+        seen_titles.add(title)
+        if url:
+            seen_urls.add(url)
+        windows[int(age < days)].append(item)
+    before, recent = map(len, windows)
+    rows = []
     for cfg in EVOLUTION_TOPICS.get(lane, []):
-        recent = 0
-        previous = 0
-        examples: list[str] = []
-        for item in scoped:
-            text = f"{item.get('title','')} {item.get('summary','')}".lower()
-            if not any(term.lower() in text for term in cfg["terms"]):
-                continue
-            age = _published_age_days(item)
-            if age <= 30:
-                recent += 1
-            elif age <= 90:
-                previous += 1
-            if len(examples) < 3 and item.get("title"):
-                examples.append(item["title"])
-        previous_monthly = previous / 2.0
-        delta = recent - previous_monthly
-        evidence = recent + previous
-        if recent >= 2 and delta >= 1:
-            status = "Accélération"
-        elif recent >= 1 and previous == 0:
-            status = "Émergent"
-        elif recent >= 1 and abs(delta) < 1:
-            status = "Stable"
-        elif recent == 0 and previous > 0:
-            status = "À surveiller"
-        else:
-            status = "Signal faible"
-        score = min(100, round(recent * 22 + max(delta, 0) * 14 + min(evidence, 5) * 5))
-        rows.append({"topic": cfg["topic"], "status": status, "score": score, "recent": recent, "previous_monthly": round(previous_monthly, 1), "delta": round(delta, 1), "horizon": cfg["horizon"], "why": cfg["why"], "examples": examples, "google_trends_url": google_trends_explore_url(cfg["topic"])})
-    return sorted(rows, key=lambda row: (row["score"], row["recent"]), reverse=True)
+        pattern = re.compile(r"(?<!\w)(?:" + "|".join(map(re.escape, cfg["terms"])) + r")(?!\w)", re.I)
+        matches = [[item for item in group if pattern.search(
+            f"{item.get('title','')} {item.get('summary','')}")] for group in windows]
+        prev, count = map(len, matches)
+        if not count and not prev:
+            continue
+        delta = round(100*(count/recent-prev/before),1) if before and recent else None
+        rows.append({"topic": cfg["topic"], "recent": count, "previous": prev,
+                     "recent_base": recent, "previous_base": before, "delta_pp": delta,
+                     "why": cfg["why"], "examples": sorted(matches[1],key=lambda item:item.get("source_type")!="official-watch")[:3],
+                     "google_trends_url": google_trends_explore_url(cfg["topic"])})
+    rows.sort(key=lambda r: (-r["recent"], -r["previous"], r["topic"]))
+    return {"rows": rows, "before": before, "recent": recent, "days": days, "end": today,
+            "latest": windows[1][:1]}
+
+
+def profession_evolution(items: list[dict], lane: str) -> list[dict]:
+    # Preserve the snapshot format for other consumers without storing feed bodies.
+    results = []
+    for row in news_window(items, lane)["rows"]:
+        diff = row["delta_pp"]
+        status = "Base absente" if diff is None else "Plus cité" if diff > 0 else "Moins cité" if diff < 0 else "Part stable"
+        results.append({**row, "examples": [i["title"] for i in row["examples"]],
+                        "status": status, "previous_monthly": row["previous"],
+                        "delta": row["recent"]-row["previous"] if diff is not None else None,
+                        "score": round(100*row["recent"]/row["recent_base"]) if row["recent_base"] else None,
+                        "horizon": "30 jours"})
+    return results
 
 
 def save_history_snapshot(items: list[dict], path: Path = HISTORY_PATH) -> None:

@@ -6,7 +6,29 @@ RadarV369 est une plateforme de veille métier conçue pour un squad **UX + Anal
 
 > Les usages changent → les technologies accélèrent → les métiers évoluent → les frontières se rapprochent → le squad s’adapte.
 
-## Ce que fait la V8
+## Radar 369 · V9.5
+
+Depuis le terminal GitHub Codespaces, ouvrir le dépôt, sélectionner la branche de la PR 7, puis lancer le serveur.
+
+```bash
+git fetch origin
+git switch radar-v9-market-intelligence
+bash start.sh
+```
+
+Ouvrir le port **8501** dans le navigateur. Si le serveur tourne déjà dans le terminal, le fermer d’abord avec **Ctrl+C**.
+
+- **Vue d’ensemble** présente les résumés Web Analytics et UX/UI sur les 30 jours du relevé. Les chiffres d’emploi viennent des annonces vérifiées depuis moins de 48 heures. Les chiffres globaux incluent tous les métiers suivis.
+- **Actualités** regroupe Web Analytics, UX / UI et CRO & Convergence. Les filtres par langue, source et texte restent disponibles.
+- **369 Market Intelligence** compare deux métiers, deux recruteurs ou deux périodes de 7, 14, 30 ou 60 jours. L’écart en points est la part du deuxième groupe moins celle du premier. Les deux bases et les fiches sources sont accessibles.
+- **Dates de publication** utilise les annonces datées conservées, y compris les annonces closes, analysées avec la version courante du dictionnaire. Par défaut, les employeurs sont présents sur les deux périodes. La sélection des annonces conservées favorise les annonces encore actives.
+- **Premières observations** écarte le premier relevé de chaque recruteur et demande trois jours distincts exploitables par entreprise et dix nouvelles annonces par période. La couverture, les hausses et les baisses sont affichées séparément des alertes de progression.
+- **Compétences demandées** distingue les mentions, les cooccurrences et les exemples d’usage métier. Les raisons proposées sont éditoriales et les extraits permettent de vérifier chaque annonce.
+- **Évolution métiers** compare la part des publications par thème sur deux périodes identiques. Les titres et résumés sont classés par mots-clés. La chronologie documentée 2017–2026 est indépendante des statistiques de recrutement et des recherches Google.
+
+Les périodes se terminent le jour de la dernière collecte correspondante, selon le calendrier UTC. Les résultats décrivent les sources suivies. Les résumés sont calculés localement, sans clé API.
+
+## Fonctionnalités historiques de la V8
 
 ### Web Analytics
 Veille ciblée sur GA4, Contentsquare, Air360, Amplitude, Mixpanel, Tealium, Adobe Analytics, Piano Analytics, Matomo, Product Analytics, tracking et data quality.

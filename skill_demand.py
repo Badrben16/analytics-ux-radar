@@ -130,7 +130,7 @@ def role_emerging(ledger, payload, role, companies=None, related=False, days=30,
     """Historic new-job IDs are linked to retained role titles. Unmatched IDs
     do not create evidence or enter the denominator. Preserve period coverage."""
     mapping={(j.get("company"), j.get("id")):j for j in unique_offers(payload.get("jobs",[]))
-             if j.get("id") and role_match(j,role,related)}
+             if j.get("id") and (role is None or role_match(j,role,related))}
     filtered={"days":[]}
     for day in ledger.get("days", []):
         sources=[]

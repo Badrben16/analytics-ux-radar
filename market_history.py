@@ -69,7 +69,7 @@ def emerging(ledger, days=30, today=None, min_days=MIN_DAYS, min_jobs=MIN_NEW_JO
     today=today or datetime.now(timezone.utc).date()
     recent_start=today-timedelta(days=days-1)
     previous_start=recent_start-timedelta(days=days)
-    coverage=[Counter(),Counter()]
+    coverage=[defaultdict(set),defaultdict(set)]
     groups=[defaultdict(dict),defaultdict(dict)]
     for day in ledger.get("days",[]):
         date=parse_stamp(day.get("date"))
@@ -78,24 +78,32 @@ def emerging(ledger, days=30, today=None, min_days=MIN_DAYS, min_jobs=MIN_NEW_JO
         for row in day.get("sources",[]):
             if row.get("status")!="OK" or row.get("baseline"): continue
             company=row["company"]
-            coverage[period][company]+=1
+            coverage[period][company].add(date.date())
             for j in row.get("new_jobs",[]):
                 groups[period][company][j["id"]]=set(j.get("skills",[]))
-    common=sorted(c for c,n in coverage[0].items() if n>=min_days and coverage[1][c]>=min_days)
+    common=sorted(c for c,n in coverage[0].items() if len(n)>=min_days and len(coverage[1][c])>=min_days)
     jobs=[{(c,key):skills for c in common for key,skills in period[c].items()} for period in groups]
     # Source ID is unique; remove repeat/reappearance from recent group.
     jobs[1]={key:skills for key,skills in jobs[1].items() if key not in jobs[0]}
     n0,n1=map(len,jobs)
     result={"companies":common,"previous_n":n0,"recent_n":n1,"ready":bool(common and n0>=min_jobs and n1>=min_jobs),
-            "previous_start":str(previous_start),"recent_start":str(recent_start),"end":str(today),"signals":[]}
+            "previous_start":str(previous_start),"recent_start":str(recent_start),"end":str(today),"signals":[],"movements":[],
+            "observed_days":[len({day for dates in group.values() for day in dates}) for group in coverage],
+            "covered_companies":[sum(len(dates)>=min_days for dates in group.values()) for group in coverage],
+            "min_days":min_days,"min_jobs":min_jobs}
     if not result["ready"]: return result
     counts=[Counter(s for skillset in period.values() for s in skillset) for period in jobs]
-    for skill,n in counts[1].items():
-        old=counts[0][skill]; delta=100*(n/n1-old/n0)
-        if n>=3 and delta>=5:
-            result["signals"].append({"skill":skill,"previous_count":old,"recent_count":n,"previous_share":round(100*old/n0,1),
-                "recent_share":round(100*n/n1,1),"delta_pp":round(delta,1),"label":"Nouvellement observée" if old==0 else "En progression",
+    for skill in sorted(counts[0].keys() | counts[1].keys()):
+        n=counts[1][skill]
+        old=counts[0][skill]
+        delta=100*(n/n1-old/n0)
+        row={"skill":skill,"previous_count":old,"recent_count":n,"previous_share":round(100*old/n0,1),
+             "recent_share":round(100*n/n1,1),"delta_pp":round(delta,1)}
+        result["movements"].append(row)
+        if n>=3 and delta>=5-1e-10:
+            result["signals"].append({**row,"label":"Nouvellement observée" if old==0 else "En progression",
                 "evidence_ids":[key[1] for key,ss in jobs[1].items() if skill in ss][:5]})
+    result["movements"].sort(key=lambda s:-abs(s["delta_pp"]))
     result["signals"].sort(key=lambda s:(s["delta_pp"],s["recent_count"]),reverse=True)
     return result
 

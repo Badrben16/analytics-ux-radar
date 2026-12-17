@@ -5,7 +5,9 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 from radar_core import decision_metrics
-from market_history import emerging, build_db
+from market_history import build_db
+from comparison_ui import render_comparator
+from radar_ui import stamp
 from sources_v9 import SOURCE_URLS, LISTED_STATUS
 from jobs_radar import SOURCES, WATCH
 
@@ -19,50 +21,23 @@ def show_sources(jobs):
     st.dataframe(pd.DataFrame(rows),hide_index=True,use_container_width=True,column_config={"Source":st.column_config.LinkColumn("Source officielle")})
     st.caption("Hub’Sales : référencement historique, activité non confirmée. Elevate et Equancy : liens officiels de veille, pas de scraping LinkedIn. Une erreur ou une source non couverte n’est jamais un zéro.")
 
-def render_intelligence(jobs, ledger, news_history, origin):
+def render_intelligence(jobs, ledger, news_history, origin, jobs_origin=""):
     st.title("369 Market Intelligence")
-    st.caption("Compétences, preuves et évolution des recrutements surveillés")
+    st.caption(f"Comparaison des compétences citées dans les annonces · Offres du {stamp(jobs.get('generated_at'))} (Paris) · {jobs_origin}")
     m=decision_metrics({},jobs)
     active=m["evidence_jobs"]
     analyzed=[j for j in active if j.get("analysis")]
-    k1,k2,k3,k4=st.columns(4)
-    k1.metric("Offres vérifiées",len(active))
-    k2.metric("Analyses contextualisées",len(analyzed))
-    k3.metric("Collectes historisées",len(ledger.get("days",[])))
-    k4.metric("Entreprises avec collecte OK",m["ats_ok"])
-    st.caption(origin)
-    tab1,tab2,tab3,tab4=st.tabs(["Compétences émergentes","Analyse des offres","Couverture des recruteurs","Base historique"])
+    if m["jobs_age"] is None or m["jobs_age"]>48:
+        st.warning("Collecte des offres absente ou ancienne. Les comparaisons d’offres actives nécessitent une collecte de moins de 48 h. Les archives restent consultables dans Périodes.")
+    tab1,tab2,tab3,tab4=st.tabs(["Comparaisons","Analyse des offres","Couverture des recruteurs","Base historique"])
     with tab1:
-        st.subheader("Signaux observés et comparaison historique")
-        st.caption("Nouvelles offres uniques avec description, mêmes entreprises, deux fenêtres de durée égale ; aucun zéro créé à partir d'une source indisponible.")
-        period=st.selectbox("Fenêtre de comparaison", [7,14,30,60],index=2,format_func=lambda n:f"{n} jours vs {n} jours précédents")
-        result=emerging(ledger,period)
-        st.caption(f"Période précédente : {result['previous_start']} → veille du {result['recent_start']}. Période récente : {result['recent_start']} → {result['end']}.")
-        a,b,c=st.columns(3)
-        a.metric("Entreprises comparables",len(result["companies"]))
-        b.metric("Nouvelles offres, avant",result["previous_n"])
-        c.metric("Nouvelles offres, récent",result["recent_n"])
-        if not result["ready"]:
-            st.info("Historique insuffisant pour mesurer une émergence : au moins 3 journées réussies par entreprise dans chaque fenêtre et 10 nouvelles offres décrites par fenêtre. Les collectes commenceront à alimenter ces indicateurs, sans reconstituer artificiellement le passé.")
-        elif result["signals"]:
-            frame=pd.DataFrame(result["signals"])
-            st.bar_chart(frame.set_index("skill")["delta_pp"],horizontal=True,color="#ff7900")
-            st.dataframe(frame.rename(columns={"skill":"Compétence","previous_count":"Avant (offres)","recent_count":"Récent (offres)","previous_share":"Avant (%)","recent_share":"Récent (%)","delta_pp":"Variation (pts)","label":"Signal","evidence_ids":"Références"}),hide_index=True)
-            st.caption("Seuil : 3 nouvelles offres et +5 points de pourcentage. Signal descriptif, non test statistique de significativité.")
-        else:
-            st.info("Aucune compétence ne franchit les seuils descriptifs dans les périodes comparées.")
-        st.subheader("Compétences visibles maintenant")
-        counts=Counter(s for j in active for s in set(j.get("skills") or []))
-        if counts:
-            st.bar_chart(pd.DataFrame(counts.most_common(15),columns=["Compétence","Offres"]).set_index("Compétence"),horizontal=True,color="#475569")
-            st.caption(" mentions dans les offres vérifiées actuelles ; ne constitue pas un signal de croissance.")
-        else: st.info("Aucune offre récente vérifiée.")
+        render_comparator(jobs,ledger)
+    with tab2:
         candidates=Counter(s for j in analyzed for s in set(j["analysis"].get("candidate_skills",[])))
         st.subheader("Nouveaux termes à qualifier")
         if candidates: st.dataframe(pd.DataFrame(candidates.most_common(),columns=["Terme candidat","Offres"]),hide_index=True)
         else: st.caption("Aucun terme candidat détecté. Les suggestions IA sont consultables sur chaque offre enrichie.")
         st.caption("Candidats non validés, exclus des statistiques jusqu'à intégration contrôlée au dictionnaire.")
-    with tab2:
         st.subheader("Analyse contextualisée par fiche")
         all_jobs=[j for j in jobs.get("jobs",[]) if j.get("id")]
         if not all_jobs:
@@ -90,9 +65,14 @@ def render_intelligence(jobs, ledger, news_history, origin):
                 else: st.caption("IA générative optionnelle non exécutée pour cette fiche.")
     with tab3:
         st.subheader("État des sources")
+        k1,k2,k3=st.columns(3)
+        k1.metric("Offres vérifiées",len(active))
+        k2.metric("Fiches contextualisées",len(analyzed))
+        k3.metric("Sources disponibles",f"{m['ats_ok']}/{m['ats_total']}")
         show_sources(jobs)
     with tab4:
         st.subheader("Historique et export SQL")
+        st.caption(f"{len(ledger.get('days',[]))} journées enregistrées · {origin}")
         rows=[{"Date":d["date"],"Sources OK":sum(r.get("status")=="OK" for r in d["sources"]),"Offres décrites":sum(r.get("described") or 0 for r in d["sources"] if r.get("status")=="OK"),"Nouvelles offres":sum(len(r.get("new_jobs",[])) for r in d["sources"] if r.get("status")=="OK")} for d in ledger.get("days",[])]
         if rows:
             frame=pd.DataFrame(rows)

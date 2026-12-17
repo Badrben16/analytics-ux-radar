@@ -6,7 +6,7 @@ RadarV369 est une plateforme de veille métier conçue pour un squad **UX + Anal
 
 > Les usages changent → les technologies accélèrent → les métiers évoluent → les frontières se rapprochent → le squad s’adapte.
 
-## Ce que fait la V2
+## Ce que fait la V8
 
 ### Web Analytics
 Veille ciblée sur GA4, Contentsquare, Air360, Amplitude, Mixpanel, Tealium, Adobe Analytics, Piano Analytics, Matomo, Product Analytics, tracking et data quality.
@@ -23,7 +23,7 @@ Generative Engine Optimization, AI Overviews, AI Mode, ChatGPT Search, Perplexit
 ### Tendances
 - momentum des sujets dans les sources surveillées ;
 - Google Trends séparé du scoring métier ;
-- historique quotidien jusqu’à 120 jours.
+- historique quotidien jusqu’à 365 snapshots.
 
 ### Skills Radar
 Détecte les compétences visibles dans la veille et permet de comparer avec les compétences déjà maîtrisées.
@@ -36,7 +36,7 @@ Compare un CV avec une fiche de poste pour détecter les compétences explicites
 
 ## Sources
 
-La V2 est **curated-first** : pas de recherche web générique.
+La veille est **curated-first** : pas de recherche web générique.
 
 - blogs et sites officiels / spécialisés ciblés ;
 - Google News uniquement avec requêtes `site:` et marque ;
@@ -45,7 +45,7 @@ La V2 est **curated-first** : pas de recherche web générique.
 - Google Trends ;
 - LinkedIn Watch via liens de recherche ciblés, sans scraping.
 
-GDELT n’est plus utilisé dans la V2 car il générait trop de bruit hors sujet.
+GDELT n’est plus utilisé car il générait trop de bruit hors sujet.
 
 ## Lancer dans GitHub Codespaces
 
@@ -58,7 +58,7 @@ Ouvrir ensuite le port **8501** proposé par Codespaces.
 
 ## Refresh automatique
 
-Le workflow GitHub Actions `.github/workflows/refresh.yml` exécute un refresh en semaine, met à jour :
+Le workflow GitHub Actions `.github/workflows/refresh.yml` exécute un refresh quotidien, met à jour :
 
 - `data/news.json`
 - `data/history.json`
@@ -86,7 +86,39 @@ Elle tient compte de :
 - [x] Skills Radar
 - [x] Learning Hub
 - [x] CV Lab
-- [ ] Jobs Radar avec statistiques de compétences demandées
+- [x] Jobs Radar avec statistiques de compétences demandées
 - [ ] Connecteur LinkedIn officiel si accès Community Management approuvé
-- [ ] Digest Teams / email
-- [ ] Benchmark concurrence
+- [x] Digest exportable + livraison Teams / email configurable (désactivée par défaut)
+- [x] Benchmark concurrence (offres et compétences, couverture explicite)
+
+
+## V8 — Intelligence décisionnelle
+
+- **Vue d’ensemble** : indicateurs de freshness, offres vérifiées selon les critères du radar, compétences demandées versus mentions dans la veille et évolution des snapshots.
+- **Benchmark** : volume d’offres actives observées par entreprise, matrice des compétences (part des offres), bases et couverture visibles. Les concurrents non collectés apparaissent comme inconnus, jamais comme zéro offre.
+- **Digest** : prévisualisation et téléchargement dans l’application ; génération en ligne de commande et livraison facultative Teams/email.
+
+### Qualité et périmètre
+
+Les offres vérifiées sont celles déclarées actives dans un snapshot de moins de 48 heures pour une entreprise dont la dernière collecte a réussi. Ce n’est pas une vérification individuelle en temps réel. Les offres précédemment actives d’une source en erreur restent dans l’historique mais sont exclues des statistiques vérifiées. Les compétences sont des mentions détectées, pas des niveaux de maîtrise ni une représentativité du marché. Les tendances de veille dépendent du périmètre et de la disponibilité des sources.
+
+Les snapshots sont écrits atomiquement et validés lors de la synchronisation GitHub. Les offres d’une source échouée restent inchangées. Les données existantes et l’historique restent compatibles.
+
+### Digest et configuration
+
+```bash
+python -m scripts.digest
+```
+
+Le fichier `radar369-digest.md` est généré sans envoi. Le workflow `Radar 369 weekly digest` génère un artefact le lundi à 07:30 UTC (08:30 ou 09:30 à Paris). L'envoi n'est activé que si la variable GitHub Actions `RADAR_DIGEST_ENABLED` vaut `true`, à définir **après** validation des destinataires et des autorisations Orange Business.
+
+Pour Teams, configurer un workflow autorisé capable de recevoir un webhook Adaptive Card et enregistrer son URL dans le secret `RADAR_TEAMS_WEBHOOK`. Pour email (SMTP STARTTLS), configurer les secrets `RADAR_SMTP_HOST`, `RADAR_SMTP_FROM`, `RADAR_SMTP_TO` (destinataires séparés par des virgules), `RADAR_SMTP_USER` et `RADAR_SMTP_PASSWORD` si authentification. La variable facultative `RADAR_SMTP_PORT` utilise 587 par défaut. Ne pas inscrire d'URL privée, de mot de passe ou de destinataire dans le code ou les issues d'un dépôt public. L'envoi réel dépend du fournisseur, des droits et de sa configuration.
+
+### Vérification
+
+```bash
+python -m unittest discover -s tests -p 'test_*.py'
+python -m streamlit run app.py
+```
+
+Les tests couvrent les pages, les historiques des offres, les erreurs de source, les dates de snapshots, l'écriture atomique et les dénominateurs des statistiques.

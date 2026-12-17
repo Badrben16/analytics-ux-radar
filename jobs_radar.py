@@ -4,6 +4,7 @@ from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from collections import Counter
 import requests
+from concurrent.futures import ThreadPoolExecutor
 from radar_core import atomic_json
 from semantic import analyze, role_patterns
 from sources_v9 import SOURCE_URLS, LISTED_STATUS, collect_hubsales, collect_department
@@ -25,11 +26,19 @@ SOURCES = [
     ("UX-Republic", "department", "smile"),
     ("Ekimetrics", "lever", "ekimetrics"),
     ("Sia (France)", "smartrecruiters_fr", "Sia"),
+    ("Niji", "teamtailor_focused", "carrieres.niji.fr"),
+    ("Cosmo5 / Labelium", "smartrecruiters_targeted", "Labelium"),
+    ("CITECH", "smartrecruiters_targeted", "CITECH"),
+    ("Coface", "smartrecruiters_targeted", "Coface"),
+    ("Inetum", "smartrecruiters_targeted", "Inetum2"),
+    ("EcoVadis", "smartrecruiters_targeted", "ecovadis"),
+    ("Contentsquare", "lever", "contentsquare"),
+    ("Equativ", "lever", "equativ"),
 ]
 WATCH = ["Hub’Sales","Elevate","Equancy / DigitaLinkers","Cartelis","Optimal Ways","UX-Republic","Usabilis","Niji","frog","Accenture Song","Sia Experience","LunaWeb","Scalian"]
 ROLES = {
     "UX / UI / Design": r"\bux\b|\bui\b|product design|service design|design system|user research|designer|ergonom|product builder",
-    "Analytics / Tracking": r"analytics|web analyst|digital analyst|tracking|tagging|measurement|product analyst|mesure d.audience",
+    "Analytics / Tracking": r"analytics|web analyst|digital analyst|tracking|tagging|measurement|product analyst|mesure d.audience|web analyse|web performance|analyste web|analyste digital|analyste produit",
     "CRO": r"\bcro\b|conversion|experiment|expériment",
     "Product": r"product manager|product owner|product lead|product builder|chef de produit",
     "Data / IA": r"data analyst|data engineer|data scientist|power bi|conseil data|analytics engineer|ai engineer|ia engineer|machine learning|consultant data|consultant ia|modélisation|marketing mix modeling|\bmmm\b",
@@ -128,6 +137,31 @@ def collect(kind, slug):
     elif kind=="lever":
         for j in get(f"https://api.lever.co/v0/postings/{slug}",mode="json"):
             yield j["id"],j["text"],j["hostedUrl"],j.get("descriptionPlain","")+" "+ " ".join(x.get("content","") for x in j.get("lists",[])),None,j.get("categories",{}).get("location")
+    elif kind=="smartrecruiters_targeted":
+        # Public Posting API: title/location keyword queries, including every
+        # page of each search; deduplicate IDs across queries.
+        # https://developers.smartrecruiters.com/docs/endpoints
+        postings={}
+        for query in ("analytics","tracking","web analyst","digital analyst","product analyst",
+                      "analyste web","UX","UI designer","product designer","design system","CRO"):
+            offset=0
+            while True:
+                result=get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings",
+                           q=query,limit=100,offset=offset)
+                content=result["content"]
+                for j in content:
+                    if any(re.search(p,j["name"],re.I) for p in ROLES.values()):
+                        postings[j["id"]]=j
+                offset+=len(content)
+                if offset>=result["totalFound"]: break
+                if not content or offset>=5000: raise ValueError("Pagination recherche incomplète")
+        for j in postings.values():
+            if not str(j.get("ref","")).startswith("https://api.smartrecruiters.com/"):
+                raise ValueError("URL détail non reconnue")
+            d=get(j["ref"])
+            loc=j.get("location") or {}
+            location=", ".join(str(loc[k]) for k in ("city","country") if loc.get(k))
+            yield j["id"],j["name"],f"https://jobs.smartrecruiters.com/{slug}/{j['id']}", " ".join(v.get("text","") for v in d.get("jobAd",{}).get("sections",{}).values()),j.get("releasedDate"),location
     elif kind in ("smartrecruiters","smartrecruiters_fr"):
         offset=0
         while True:
@@ -144,7 +178,7 @@ def collect(kind, slug):
             offset+=len(page["content"])
             if offset>=page["totalFound"]: break
             if not page["content"] or offset>=5000: raise ValueError("Pagination incomplète")
-    elif kind=="teamtailor":
+    elif kind in ("teamtailor","teamtailor_focused"):
         # Public career pages expose structured JobPosting JSON-LD, no private API.
         from bs4 import BeautifulSoup
         from urllib.parse import urljoin,urlparse
@@ -174,6 +208,10 @@ def collect(kind, slug):
             if len(by_id)==before: break
         links=set(by_id.values())
         if not links: raise ValueError("No job links detected; source requires review")
+        # Focused sources can expose hundreds of unrelated openings. The URL
+        # slug is used only as a prefilter; description/title still verified.
+        if kind=="teamtailor_focused":
+            links={u for u in links if re.search(r"analytics|analyst|tracking|tagging|data|design|\bux\b|\bui\b|digital|marketing|cro|product|produit|ergonom|measurement|research|conversion|performance",urlparse(u).path,re.I)}
         for u in sorted(links):
             parsed=False
             for tag in page(u).select('script[type="application/ld+json"]'):
@@ -192,7 +230,7 @@ def refresh():
     old=load()
     now=datetime.now(timezone.utc).isoformat()
     jobs={}
-    teamtailor_companies={company for company,kind,slug in SOURCES if kind=="teamtailor"}
+    teamtailor_companies={company for company,kind,slug in SOURCES if kind in ("teamtailor","teamtailor_focused")}
     for j in old["jobs"]:
         if j["company"] in teamtailor_companies:
             match=re.search(r"/jobs/(\d+)",j.get("url",""))
@@ -201,42 +239,54 @@ def refresh():
     status=[]
     ai_left=ai_enrichment.budget() if ai_enrichment.enabled() else 0
     prior_status={r.get("company"):r for r in old.get("sources",[])}
-    for company,kind,slug in SOURCES:
-        seen=set()
-        staged={}
-        try:
-            rows=list(collect(kind,slug))
-            for ident,title,url,desc,published,loc in rows:
-                if not isinstance(url,str) or not url.startswith("https://"): raise ValueError("URL de fiche absente ou invalide")
-                if not isinstance(title,str) or not title.strip() or ident is None: raise ValueError("Fiche sans titre ou identifiant")
-                key=f"{company}:{ident}"
-                description=plain(desc)
-                analysis=analyze(title,description,ROLES,SKILLS)
-                lanes=[r["role"] for r in analysis["role_evidence"]]
-                if not lanes: continue
-                skills=[r["skill"] for r in analysis["skill_evidence"]]
-                prior=jobs.get(key,{})
-                existing=prior.get("analysis") or {}
-                if existing.get("fingerprint")==analysis["fingerprint"] and existing.get("ai"):
-                    analysis["ai"]=existing["ai"]
-                elif ai_left and description:
-                    ai_left-=1
-                    try:
-                        ai=ai_enrichment.enrich(title,description)
-                        if ai: analysis["ai"]=ai
-                    except Exception:
-                        analysis["ai_status"]="Enrichissement indisponible ; analyse locale conservée"
-                staged[key]={"id":key,"company":company,"title":title,"url":url,"location":plain(loc),"published_at":published,"first_seen":jobs.get(key,{}).get("first_seen",now),"last_seen":now,"active":True,"lanes":lanes,"skills":skills,"description_available":bool(description),"description_excerpt":description[:180],"analysis":analysis,"verification":"listed_unconfirmed" if kind=="official_reference" else "source_verified","source_kind":kind}
-                seen.add(key)
-            jobs.update(staged)
-            for j in jobs.values():
-                if j["company"]==company and j["id"] not in seen: j["active"]=False
-            status.append({"company":company,"status":LISTED_STATUS if kind=="official_reference" else "OK","count":len(seen),"last_success":now,"method":kind,"url":SOURCE_URLS.get(company,"")})
-        except Exception as e:
-            status.append({"company":company,"status":"Erreur / à vérifier","detail":str(e)[:180],"last_success":prior_status.get(company,{}).get("last_success"),"method":kind,"url":SOURCE_URLS.get(company,"")})
+    # Network I/O is parallelised conservatively; analysis and writes stay serial.
+    with ThreadPoolExecutor(max_workers=4) as executor:
+        futures={company:executor.submit(lambda k=kind,s=slug:list(collect(k,s))) for company,kind,slug in SOURCES}
+        for company,kind,slug in SOURCES:
+            seen=set()
+            staged={}
+            try:
+                rows=futures[company].result()
+                for ident,title,url,desc,published,loc in rows:
+                    if not isinstance(url,str) or not url.startswith("https://"): raise ValueError("URL de fiche absente ou invalide")
+                    if not isinstance(title,str) or not title.strip() or ident is None: raise ValueError("Fiche sans titre ou identifiant")
+                    key=f"{company}:{ident}"
+                    description=plain(desc)
+                    analysis=analyze(title,description,ROLES,SKILLS)
+                    lanes=[r["role"] for r in analysis["role_evidence"]]
+                    if not lanes: continue
+                    skills=[r["skill"] for r in analysis["skill_evidence"]]
+                    prior=jobs.get(key,{})
+                    existing=prior.get("analysis") or {}
+                    if existing.get("fingerprint")==analysis["fingerprint"] and existing.get("ai"):
+                        analysis["ai"]=existing["ai"]
+                    elif ai_left and description:
+                        ai_left-=1
+                        try:
+                            ai=ai_enrichment.enrich(title,description)
+                            if ai: analysis["ai"]=ai
+                        except Exception:
+                            analysis["ai_status"]="Enrichissement indisponible ; analyse locale conservée"
+                    staged[key]={"id":key,"company":company,"title":title,"url":url,"location":plain(loc),"published_at":published,"first_seen":jobs.get(key,{}).get("first_seen",now),"last_seen":now,"active":True,"lanes":lanes,"skills":skills,"description_available":bool(description),"description_excerpt":description[:180],"analysis":analysis,"verification":"listed_unconfirmed" if kind=="official_reference" else "source_verified","source_kind":kind}
+                    seen.add(key)
+                jobs.update(staged)
+                for j in jobs.values():
+                    if j["company"]==company and j["id"] not in seen: j["active"]=False
+                status.append({"company":company,"status":LISTED_STATUS if kind=="official_reference" else "OK","count":len(seen),"described":sum(bool(j.get("description_available")) for j in staged.values()),"last_success":now,"method":kind,"url":SOURCE_URLS.get(company,"")})
+                print(f"{company}: {len(seen)} offre(s), {sum(bool(j.get('description_available')) for j in staged.values())} description(s)",flush=True)
+            except Exception as e:
+                status.append({"company":company,"status":"Erreur / à vérifier","detail":str(e)[:180],"last_success":prior_status.get(company,{}).get("last_success"),"method":kind,"url":SOURCE_URLS.get(company,"")})
+                print(f"{company}: collecte indisponible ({type(e).__name__})",flush=True)
     if not any(s["status"] in ("OK",LISTED_STATUS) for s in status): raise RuntimeError("All sources failed; last good snapshot preserved")
-    payload={"generated_at":now,"sources":status,"jobs":list(jobs.values())}
+    payload={"generated_at":now,"collector_version":"9.4","sources":status,"jobs":list(jobs.values())}
     from market_history import update_ledger
     update_ledger(PATH.with_name("market_history.json"),payload)
     atomic_json(PATH,payload)
+    from skill_demand import ROLES as DEMAND_ROLES, current_sample, ranking
+    for role in DEMAND_ROLES:
+        active,described,_=current_sample(payload,role,related=True)
+        summary={"role":role,"active":len(active),"described":len(described),
+                 "companies":sorted({j["company"] for j in described}),
+                 "top":ranking(described)[:8]}
+        print("DEMAND_SUMMARY "+json.dumps(summary,ensure_ascii=False),flush=True)
 if __name__=="__main__": refresh()

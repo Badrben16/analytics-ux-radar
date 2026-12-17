@@ -13,6 +13,15 @@ SOURCE_URLS={
     "Elevate":"https://www.elevate-agency.com/carrieres",
     "Equancy / DigitaLinkers":"https://www.equancy.com/nous-rejoindre",
     "Converteo":"https://jobs.converteo.com/jobs",
+    "fifty-five":"https://apply.workable.com/fifty-five/",
+    "Niji":"https://carrieres.niji.fr/jobs",
+    "Cosmo5 / Labelium":"https://jobs.smartrecruiters.com/Labelium",
+    "CITECH":"https://jobs.smartrecruiters.com/CITECH",
+    "Coface":"https://jobs.smartrecruiters.com/Coface",
+    "Inetum":"https://jobs.smartrecruiters.com/Inetum2",
+    "EcoVadis":"https://jobs.smartrecruiters.com/ecovadis",
+    "Contentsquare":"https://jobs.lever.co/contentsquare/",
+    "Equativ":"https://jobs.lever.co/equativ/",
 }
 LISTED_STATUS="Référencée · activité non confirmée"
 

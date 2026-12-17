@@ -3,7 +3,8 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 from skill_demand import (ROLES, YEARS, annual_matrix, candidates, current_sample,
-                          evidence, historical_sample, ranking, role_emerging)
+                          evidence, historical_sample, ranking, role_emerging,
+                          coverage_rows, heatmap_rows, role_match)
 
 def _csv(frame):
     return frame.to_csv(index=False,sep=";").encode("utf-8-sig")
@@ -16,9 +17,9 @@ def render_skill_demand(jobs, ledger, origin):
     st.caption("Ce que les offres d’emploi mentionnent réellement · Web Analytics / UX-UI")
     st.caption(f"Dernière collecte : {jobs.get('generated_at') or 'inconnue'} · {origin}")
     role=st.radio("Métier",ROLES,horizontal=True,key="demand_role")
-    related=st.checkbox("Inclure aussi les métiers proches (data, produit, conseil)",value=False,key="demand_related",
-                        help="Sans cette option, seuls les intitulés identifiant explicitement le métier sont retenus.")
-    company_options=sorted({j["company"] for j in jobs.get("jobs",[]) if j.get("company")})
+    related=st.checkbox("Inclure aussi les métiers proches (data, produit, conseil)",value=True,key="demand_related",
+                        help="Sans cette option, seuls les intitulés explicites ou les profils présentant plusieurs compétences Web Analytics spécifiques sont retenus.")
+    company_options=sorted({j["company"] for j in jobs.get("jobs",[]) if j.get("company")}|{s["company"] for s in jobs.get("sources",[]) if s.get("company")})
     companies=st.multiselect("Recruteurs (vide = tous)",company_options,key="demand_companies")
     all_rows, described, metrics=current_sample(jobs,role,companies,related)
     stats=ranking(described)
@@ -35,6 +36,10 @@ def render_skill_demand(jobs, ledger, origin):
             st.warning("Petit échantillon de descriptions : les résultats sont utiles pour lire les offres, mais ne représentent pas tout le marché.")
         if len(all_rows)>len(described):
             st.caption(f"{len(all_rows)-len(described)} offre(s) sans description exploitable ou preuve suffisante : exclues des pourcentages.")
+        core=sum(role_match(j,role,False) for j in described)
+        st.caption(f"{core} fiche(s) du métier ciblé · {len(described)-core} profil(s) proche(s) avec description.")
+        if len({j["company"] for j in described})<2 and described:
+            st.warning("Un seul recruteur fournit des descriptions exploitables dans ce filtre : ne pas généraliser ces compétences au marché.")
         if not stats:
             st.info("Aucune compétence documentée dans ce périmètre. Modifier les filtres ou actualiser la collecte.")
         else:
@@ -47,6 +52,26 @@ def render_skill_demand(jobs, ledger, origin):
             st.subheader("Top compétences dans les offres")
             st.altair_chart(chart.properties(height=max(200,27*len(top))),use_container_width=True)
             st.caption("Exemple : 3 offres sur 10 = 30 %. Une compétence est comptée une seule fois par offre, et une offre peut citer plusieurs compétences.")
+            st.subheader("Carte de chaleur · compétences × entreprises")
+            limit=st.selectbox("Nombre de compétences dans la carte",[10,15,25,40],index=1,key="demand_heat_limit")
+            top_skills=[r["Compétence"] for r in stats[:limit]]
+            heat=pd.DataFrame(heatmap_rows(all_rows,described,top_skills))
+            if not heat.empty:
+                order=list(dict.fromkeys(heat["Entreprise"]))
+                base=alt.Chart(heat).encode(
+                    x=alt.X("Entreprise:N",sort=order,axis=alt.Axis(labelAngle=-40,title=None,labelLimit=150)),
+                    y=alt.Y("Compétence:N",sort=top_skills,axis=alt.Axis(title=None,labelLimit=260)),
+                    tooltip=["Entreprise","Compétence","Offres","Base",alt.Tooltip("Part (%):Q",format=".1f")]
+                )
+                cell=base.mark_rect(stroke="#ffffff",strokeWidth=1).encode(
+                    color=alt.condition("datum.Base > 0",
+                        alt.Color("Part (%):Q",scale=alt.Scale(domain=[0,100],scheme="oranges"),title="Part (%)"),
+                        alt.value("#e5e7eb")))
+                labels=base.mark_text(fontSize=10).encode(text="Cellule:N",
+                    color=alt.condition("datum.Base > 0 && datum['Part (%)'] >= 65",alt.value("#ffffff"),alt.value("#344054")))
+                st.altair_chart((cell+labels).properties(height=max(200,28*len(top_skills))),use_container_width=True)
+                st.caption("Chaque case : offres mentionnant la compétence / descriptions analysées de l’entreprise. Orange foncé = part plus élevée ; gris « — » = aucune description disponible. Un 0/n signifie aucune mention dans les n fiches analysées.")
+                st.download_button("Exporter la carte de chaleur (CSV)",_csv(heat),"radar369-heatmap-recruteurs.csv","text/csv",key="demand_heat_export")
             table=pd.DataFrame(stats)
             st.dataframe(table,hide_index=True,use_container_width=True,column_config={
                 "Base":st.column_config.NumberColumn("Descriptions analysées"),
@@ -55,11 +80,16 @@ def render_skill_demand(jobs, ledger, origin):
             st.download_button("Exporter les compétences (CSV)",_csv(table),"radar369-demande-competences.csv","text/csv",key="demand_export")
             st.subheader("Quelles entreprises recherchent cette compétence ?")
             selected=st.selectbox("Compétence à explorer",[r["Compétence"] for r in stats],key="demand_evidence")
-            ev=pd.DataFrame(evidence(described,selected))
+            ev=pd.DataFrame(evidence(described,selected,role))
             st.dataframe(ev,hide_index=True,use_container_width=True,column_config={
                 "Lien":st.column_config.LinkColumn("Offre originale",display_text="Voir l’offre"),
                 "Extrait de la mention":st.column_config.TextColumn(width="large")})
             st.download_button("Exporter les offres sources (CSV)",_csv(ev),"radar369-offres-sources.csv","text/csv",key="demand_ev_export")
+        st.subheader("Couverture des recruteurs")
+        coverage=pd.DataFrame(coverage_rows(jobs,role,companies,related))
+        if not coverage.empty:
+            st.dataframe(coverage,hide_index=True,use_container_width=True)
+            st.caption("Une entreprise peut ne pas avoir d’offre pour le métier, être indisponible ou publier des annonces sans description. Ces cas ne sont pas assimilés à une compétence non demandée.")
         st.caption("Les détections sont des mentions textuelles (outil ou pratique), pas une garantie qu’il s’agit d’un prérequis obligatoire. Les liens permettent de contrôler le contexte. Google Analytics regroupe les versions, sans présumer GA4.")
     with changes:
         st.subheader("Qu’est-ce qui ressort davantage qu’avant ?")

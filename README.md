@@ -184,3 +184,24 @@ les nouvelles offres réellement observées de recruteurs comparables. Le tablea
 possède une vraie date de publication et une description. Il n'est pas une
 archive représentative des annonces historiques. Les jalons d'outils restent
 un contexte optionnel et ne déterminent plus les signaux de recrutement.
+
+### V9.4 — Vue d’ensemble filtrable et couverture des compétences
+
+- Filtrer tous les indicateurs, graphiques et la synthèse de la vue d'ensemble
+  par Web Analytics ou UX/UI. L'historique utilise les décomptes de la catégorie
+  principale ; les jours non détaillés n'y deviennent pas des zéros.
+- La carte de chaleur des compétences compare les mentions dans les
+  descriptions réellement disponibles pour chaque recruteur (n/base et %).
+  Les entreprises dont les annonces manquent de descriptions restent visibles
+  en gris ; la couverture distingue absence d'offre et échec de collecte.
+- Les profils proches sont inclus par défaut, avec possibilité de revenir au
+  métier ciblé. Un consultant analytics générique n'est reconnu comme cœur
+  Web Analytics que s'il présente plusieurs mentions de la pile spécialisée.
+- Sources publiques supplémentaires : Niji, Cosmo5/Labelium, CITECH, Coface,
+  Inetum, EcoVadis, Contentsquare, Equativ. Les sources SmartRecruiters
+  ciblées utilisent les requêtes publiques par intitulé ; toutes les pages
+  sont parcourues et les offres dédupliquées. Aucune disponibilité n'est présumée.
+- La branche Radar dispose de sa propre collecte au changement du collecteur
+  (et via workflow manuel). Les snapshots vérifiés de la branche et de main
+  sont comparés aux copies locales ; une collecte enrichie fraîche est préférée
+  à un ancien flux V8. Les actualités restent synchronisées depuis main.

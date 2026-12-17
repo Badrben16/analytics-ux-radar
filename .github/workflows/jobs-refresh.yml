@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: '35 5 * * *'
   push:
-    branches: [main]
+    branches: [main, radar-v9-market-intelligence]
     paths:
       - jobs_radar.py
       - jobs_ui.py
@@ -33,6 +33,8 @@ on:
       - skill_timeline_ui.py
       - skill_demand.py
       - skill_demand_ui.py
+      - overview.py
+      - overview_metrics.py
       - scripts/validate_sources.py
       - tests/**
       - .github/workflows/jobs-refresh.yml
@@ -44,7 +46,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

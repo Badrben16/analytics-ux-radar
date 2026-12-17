@@ -111,27 +111,51 @@ LANE_TERMS = {
     ],
 }
 
+# Editorial implications for the observed topics, never measured adoption.
+def _topic(title, terms, why, horizon="Aujourd’hui"):
+    return {"topic": title, "terms": terms.split("|"), "why": why, "horizon": horizon}
+
+
 EVOLUTION_TOPICS = {
     "Web Analytics": [
-        {"topic": "AI / Agentic Analytics", "terms": ["agent analytics", "analytics agent", "analytics copilot", "conversational analytics"], "horizon": "2026–2028", "why": "L’analyse passe progressivement du dashboard à l’assistant capable d’explorer, diagnostiquer et recommander."},
-        {"topic": "AI Search & GEO Measurement", "terms": ["ai search", "generative engine optimization", "ai referrals", "llm citations", "ai overviews", "chatgpt search"], "horizon": "2026–2028", "why": "Le Web Analyst doit mesurer les nouveaux parcours de recherche et la visibilité dans les moteurs génératifs."},
-        {"topic": "Human + Agent Journeys", "terms": ["human and agent journeys", "agent journeys", "human and agent experience"], "horizon": "2026–2029", "why": "Les parcours ne concernent plus uniquement des humains : agents et assistants deviennent eux-mêmes des acteurs du parcours."},
-        {"topic": "Privacy & Server-side Measurement", "terms": ["server-side tagging", "consent mode", "privacy", "data quality"], "horizon": "Maintenant", "why": "La qualité et la gouvernance de la mesure deviennent aussi importantes que le volume de données collecté."},
-        {"topic": "Product Analytics", "terms": ["product analytics", "retention", "activation", "cohort", "feature adoption"], "horizon": "Maintenant", "why": "Le métier se rapproche de la décision produit : activation, rétention, adoption et impact plutôt que simple audience."},
+        _topic("Mesure et collecte web", "ga4|google analytics|analytics 4|tracking|tagging|gtm|measurement protocol|tealium|matomo|adobe analytics|piano analytics|plan de marquage",
+               "Comparer les événements reçus aux actions réelles, en particulier lors des changements de domaine."),
+        _topic("Recherche IA et visibilité", "ai search|generative engine optimization|ai referrals|llm citations|ai overview|ai overviews|chatgpt search|ai mode|generative ai performance|recherche générative",
+               "Isoler les visites issues des moteurs IA et suivre les conversions de ce canal."),
+        _topic("Analyse assistée par IA", "agent analytics|analytics agent|analytics copilot|conversational analytics|analytics advisor|ai analytics|assistant analytics",
+               "Tester les réponses d’un assistant sur des indicateurs dont le calcul est connu."),
+        _topic("Parcours humains et agents", "human and agent journeys|agent journeys|human and agent experience|agent traffic",
+               "Séparer les visites humaines du trafic automatisé avant d’interpréter un taux de conversion."),
+        _topic("Qualité et confidentialité", "server-side tagging|consent mode|privacy|data quality|consentement|qualité des données|gdpr|rgpd",
+               "Vérifier les événements après acceptation, refus et retrait du consentement."),
+        _topic("Analyse produit", "product analytics|retention|activation|cohort|cohorts|feature adoption|rétention|analyse produit",
+               "Suivre les utilisateurs de la première activation jusqu’au retour sur le produit."),
     ],
     "UX / UI": [
-        {"topic": "AI-assisted Design & Prototyping", "terms": ["ai design", "ai prototyping", "figma", "design to code", "code to canvas"], "horizon": "2026–2028", "why": "Le designer explore plus vite, prototype plus tôt et travaille davantage entre canvas, code et produit."},
-        {"topic": "Human–AI Interaction", "terms": ["human ai interaction", "ai ux", "conversational ux", "conversational interface"], "horizon": "2026–2029", "why": "La conception doit couvrir confiance, contrôle, transparence, erreurs et coopération avec l’IA."},
-        {"topic": "Agentic & Adaptive Interfaces", "terms": ["agentic ux", "adaptive interface", "multimodal"], "horizon": "2027–2029", "why": "Les interfaces deviennent plus adaptatives, multimodales et parfois pilotées par des agents."},
-        {"topic": "Accessibility by Design", "terms": ["accessibility", "wcag", "rgaa", "axe-core"], "horizon": "Maintenant", "why": "L’accessibilité reste un socle non négociable et doit suivre les nouveaux usages IA."},
-        {"topic": "Research + AI", "terms": ["ux research", "user research", "design research", "ai"], "horizon": "2026–2028", "why": "L’IA accélère la synthèse et l’exploration, mais augmente l’importance du jugement, de la méthode et de la validation humaine."},
+        _topic("Figma et prototypage", "figma|prototype|prototypes|prototyping|prototypage|design to code|code to canvas",
+               "Tester le parcours sur un prototype, puis vérifier sa cohérence avec les composants livrés."),
+        _topic("Design assisté par IA", "ai design|ai prototyping|figma agent|figma make|ai-assisted design|design with ai|design assisté",
+               "Comparer les variantes générées avec les besoins exprimés pendant les tests."),
+        _topic("Interaction avec les assistants", "human ai interaction|human-ai interaction|ai ux|conversational ux|conversational interface|chatgpt|agentic ux|adaptive interface|multimodal",
+               "Prévoir comment corriger une réponse et reprendre la main après une erreur de l’assistant."),
+        _topic("Accessibilité", "accessibility|accessible|accessibilité|wcag|rgaa|axe-core",
+               "Intégrer un test au clavier et une vérification des contrastes dès la maquette."),
+        _topic("Recherche utilisateur", "ux research|user research|design research|usability|user testing|tests utilisateurs|recherche utilisateur",
+               "Relier les observations en entretien aux difficultés constatées sur le parcours."),
+        _topic("Systèmes de design", "design system|design systems|design tokens|component library",
+               "Vérifier que les composants réutilisables couvrent les erreurs et les états vides."),
     ],
     "Convergence": [
-        {"topic": "Experience Analytics", "terms": ["experience analytics", "ux analytics", "session replay", "friction"], "horizon": "Maintenant", "why": "Quantitatif et qualitatif se rapprochent pour expliquer non seulement quoi, mais pourquoi."},
-        {"topic": "AI Experimentation", "terms": ["ai experimentation", "prompt based experimentation", "experimentation", "a/b testing"], "horizon": "2026–2028", "why": "L’IA réduit le coût de création des variantes ; la valeur se déplace vers la qualité des hypothèses et de la décision."},
-        {"topic": "Continuous Optimization", "terms": ["cro", "conversion", "personalization", "decisioning", "continuous discovery"], "horizon": "Maintenant", "why": "Observer → comprendre → concevoir → tester → mesurer devient une boucle continue et partagée."},
-        {"topic": "Voice of Customer + Behavior", "terms": ["qualtrics", "voice of customer", "customer feedback", "behavior analytics"], "horizon": "Maintenant", "why": "Les verbatims et comportements sont combinés pour prioriser les problèmes d’expérience."},
-        {"topic": "Human + Agent Experience", "terms": ["human and agent experience", "agent journeys", "digital experience"], "horizon": "2026–2029", "why": "UX et Analytics convergent pour mesurer et concevoir des expériences où humains et agents interagissent."},
+        _topic("Analyse des parcours", "experience analytics|ux analytics|session replay|friction|heatmap|frictions",
+               "Rapprocher un abandon mesuré des difficultés observées pendant les tests."),
+        _topic("Expérimentation", "experimentation|a/b testing|ab testing|a/b test|expérimentation|guardrail metrics|experiments",
+               "Définir un critère de réussite et un indicateur à protéger avant chaque test."),
+        _topic("Conversion et personnalisation", "cro|conversion|personalization|decisioning|continuous discovery|personnalisation",
+               "Confronter chaque variante à un objectif mesurable sur le parcours."),
+        _topic("Voix du client", "qualtrics|voice of customer|customer feedback|behavior analytics|verbatims",
+               "Relier les retours clients aux étapes où le taux d’abandon est élevé."),
+        _topic("Expérience et agents IA", "human and agent experience|agent journeys|digital experience|agent performance|agent opportunity|ai teammate",
+               "Vérifier si l’assistant résout le problème ou déplace le contact vers un autre canal."),
     ],
 }
 

@@ -57,6 +57,24 @@ def get(url, **params):
     r=requests.get(url, params=params, timeout=20, headers={"User-Agent":"RadarV369/3.0"})
     r.raise_for_status()
     return r.json()
+def workable_jobs(slug):
+    """Use Workable's documented public published-jobs feed with details=true.
+    Fall back to the public widget if the first route is unavailable.
+    See https://help.workable.com/hc/en-us/articles/115012771647
+    """
+    from urllib.parse import quote
+    slug=quote(str(slug),safe="")
+    for url in (f"https://www.workable.com/api/accounts/{slug}",
+                f"https://apply.workable.com/api/v1/widget/accounts/{slug}"):
+        try:
+            data=get(url,details="true")
+            rows=data["jobs"]
+            if isinstance(rows,list):
+                return rows
+        except (requests.RequestException,ValueError,TypeError,KeyError):
+            continue
+    raise ValueError("Workable public job feed unavailable")
+
 def workable_description(slug, ident, fallback=""):
     """Read the publicly accessible job detail page rather than treating a
     widget listing with no description as an analysed job. No credentials."""
@@ -96,9 +114,9 @@ def collect(kind, slug):
         for j in get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs", content="true")["jobs"]:
             yield j["id"],j["title"],j["absolute_url"],j.get("content"),None,j.get("location",{}).get("name")
     elif kind=="workable":
-        for j in get(f"https://apply.workable.com/api/v1/widget/accounts/{slug}")["jobs"]:
+        for j in workable_jobs(slug):
             ident=j.get("shortcode") or j["url"]
-            desc=j.get("description")
+            desc=" ".join(str(j.get(key) or "") for key in ("description","requirements")).strip()
             # Fetch details for relevant titles only. A missing detail remains
             # explicitly description_available=False; no zero is imputed.
             if j.get("shortcode") and any(re.search(p,j["title"],re.I) for p in ROLES.values()):

@@ -1,6 +1,6 @@
 """Read-only live smoke test; transient source failures are distinct from zero."""
 import json
-from jobs_radar import collect, get, workable_description
+from jobs_radar import collect, get, workable_description, workable_jobs
 from sources_v9 import collect_hubsales, collect_department
 
 def sia_probe():
@@ -10,9 +10,8 @@ def sia_probe():
     return value["content"]
 
 def workable_probe():
-    widget=get("https://apply.workable.com/api/v1/widget/accounts/fifty-five")
-    sample=[j for j in widget["jobs"] if j.get("shortcode") and "analytics" in j.get("title","").lower()][:3]
-    return [j for j in sample if workable_description("fifty-five",j["shortcode"],j.get("description"))]
+    sample=[j for j in workable_jobs("fifty-five") if j.get("shortcode") and "analytics" in j.get("title","").lower()][:3]
+    return [j for j in sample if workable_description("fifty-five",j["shortcode"]," ".join(str(j.get(key) or "") for key in ("description","requirements")).strip())]
 
 def main():
     report=[]

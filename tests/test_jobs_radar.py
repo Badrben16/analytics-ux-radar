@@ -31,3 +31,8 @@ class JobsTest(unittest.TestCase):
             text="<html>Listing without job description</html>"
         with patch.object(j.requests,"get",return_value=Empty()):
             self.assertEqual(j.workable_description("test","XYZ"),"")
+
+    def test_workable_requests_public_feed_details(self):
+        with patch.object(j,"get",return_value={"jobs":[{"description":"SQL","title":"Consultant"}]}) as request:
+            self.assertEqual(len(j.workable_jobs("test")),1)
+            request.assert_called_once_with("https://www.workable.com/api/accounts/test",details="true")

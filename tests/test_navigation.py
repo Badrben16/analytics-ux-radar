@@ -17,7 +17,7 @@ class NavigationTest(unittest.TestCase):
             app.sidebar.radio[0].set_value("Jobs & Concurrents").run()
             self.assertFalse(app.exception, str(app.exception))
             self.assertTrue(any("UX Designer" in s.value for s in app.subheader))
-            for page in ("Benchmark concurrence", "Digest Teams / email", "369 Market Intelligence"):
+            for page in ("Benchmark concurrence", "Digest Teams / email", "369 Market Intelligence", "Trends"):
                 app.sidebar.radio[0].set_value(page).run()
                 self.assertFalse(app.exception, str(app.exception))
             app.sidebar.radio[0].set_value("UX / UI").run()

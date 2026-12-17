@@ -25,6 +25,10 @@ on:
       - market_history.py
       - ai_enrichment.py
       - intelligence_ui.py
+      - benchmark.py
+      - benchmark_metrics.py
+      - trends_history.py
+      - trends_history_ui.py
       - scripts/validate_sources.py
       - tests/**
       - .github/workflows/jobs-refresh.yml

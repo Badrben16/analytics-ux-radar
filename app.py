@@ -227,14 +227,14 @@ with st.sidebar:
     logo=Path(__file__).resolve().parent/"assets"/"ace_logo.svg"
     st.markdown('<img alt="ACE by Orange Business" style="width:100%;height:auto;max-width:290px;display:block;margin:0 0 16px" src="data:image/svg+xml;base64,'+base64.b64encode(logo.read_bytes()).decode()+'">',unsafe_allow_html=True)
     st.markdown("## RadarV369")
-    st.caption("Veille & Upskilling · V9")
+    st.caption("Veille & Upskilling · V9.1")
     page=st.radio("Navigation",["Vue d’ensemble","Jobs & Concurrents","Benchmark concurrence","369 Market Intelligence","Digest Teams / email","Web Analytics","UX / UI","CRO & Convergence","Formations","Évolution métiers","Trends","Sources & mises à jour","À propos du Radar"],label_visibility="collapsed")
     st.divider()
     if st.button("Actualiser les données",use_container_width=True):
         snapshot.clear()
         st.rerun()
     st.link_button("Collectes automatiques", "https://github.com/Badrben16/analytics-ux-radar/actions")
-    st.caption("V9 · données actualisées au rechargement, cache 5 min.")
+    st.caption("V9.1 · données actualisées au rechargement, cache 5 min.")
 if page=="Vue d’ensemble":
     from overview import render_overview
     job_data,job_origin=snapshot("jobs.json",{"jobs":[],"sources":[],"generated_at":None})
@@ -356,10 +356,13 @@ elif page=="Évolution métiers":
             st.line_chart(hist_df.set_index("Date"))
 
 elif page=="Trends":
+    from trends_history_ui import render_historical_trends
+    render_historical_trends()
+    st.divider()
     st.markdown("<div class='kicker'>Worldwide · métier uniquement</div>", unsafe_allow_html=True)
     st.markdown("<div class='section-title'>Google Trends Monde — UX/UI, Web Analytics et Convergence</div>", unsafe_allow_html=True)
     st.markdown(
-        "<div class='section-desc'>Aucun Trending Now grand public. On compare uniquement des termes structurants des deux métiers sur 5 ans, à l’échelle mondiale.</div>",
+        "<div class='section-desc'>Aucun Trending Now grand public. En complément de la comparaison historique depuis 2017, ces paniers comparent des thèmes structurants sur 5 ans, à l’échelle mondiale.</div>",
         unsafe_allow_html=True,
     )
 

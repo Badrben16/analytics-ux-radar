@@ -149,3 +149,9 @@ python -m scripts.validate_sources
 ```
 
 Le test public en lecture seule rapporte individuellement les sources accessibles, les indisponibilités et les nombres de fiches détectées (pas de fausses confirmations d'activité).
+
+### V9.1 — Tendances historiques et benchmark lisible
+
+Dans **Trends**, la comparaison officielle Google Trends des groupes de termes Web Analyst / Digital Analyst / Analyste Web et UX Designer / UI Designer / UX UI Designer couvre le 1er janvier 2017 jusqu'au jour courant (France par défaut, monde en option). Utiliser le lien direct puis télécharger **un seul CSV contenant les deux séries** ; le déposer dans Radar pour afficher une courbe native et l'exporter. Aucun appel Google externe automatique ni série fictive. L'indice 0–100 mesure l'intérêt de recherche relatif, pas les recrutements ni les effectifs. Les valeurs censurées (< 1) restent identifiées et ne sont pas imputées.
+
+Dans **Benchmark concurrence**, le périmètre par défaut est Web Analytics + UX/UI ; l'ensemble des métiers reste disponible. L'offre est dédupliquée puis chaque compétence est comptée une fois au maximum par offre. Nombre d'offres distinctes, base et part sont affichés séparément. Exemple : 120 offres sur 250 = 48 %. Un nombre d'offres peut dépasser 100 ; une part est bornée à 100 %. Les cellules de la matrice affichent n/N et le pourcentage, avec une carte de chaleur sur la même échelle 0–100. Les compétences ne sont pas mutuellement exclusives et leur somme peut dépasser 100 %.

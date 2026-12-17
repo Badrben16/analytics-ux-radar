@@ -8,6 +8,10 @@ on:
     paths:
       - jobs_radar.py
       - jobs_ui.py
+      - semantic.py
+      - sources_v9.py
+      - market_history.py
+      - ai_enrichment.py
       - .github/workflows/jobs-refresh.yml
   pull_request:
     paths:
@@ -16,6 +20,12 @@ on:
       - app.py
       - translation.py
       - snapshots.py
+      - semantic.py
+      - sources_v9.py
+      - market_history.py
+      - ai_enrichment.py
+      - intelligence_ui.py
+      - scripts/validate_sources.py
       - tests/**
       - .github/workflows/jobs-refresh.yml
 permissions:
@@ -33,16 +43,24 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt beautifulsoup4
-      - run: python -m py_compile jobs_radar.py jobs_ui.py app.py translation.py radar.py source_catalog.py snapshots.py
+      - run: python -m compileall -q .
       - run: python -m unittest discover -s tests -p 'test_*.py'
+      - name: Public source smoke test (read only)
+        if: github.event_name == 'pull_request'
+        run: python -m scripts.validate_sources
       - run: python jobs_radar.py
         if: github.event_name != 'pull_request'
+        env:
+          RADAR_AI_ENABLED: ${{ vars.RADAR_AI_ENABLED }}
+          RADAR_AI_MODEL: ${{ vars.RADAR_AI_MODEL }}
+          RADAR_AI_MAX_JOBS: ${{ vars.RADAR_AI_MAX_JOBS || '5' }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       - name: Save history
         if: github.event_name != 'pull_request'
         run: |
           git config user.name "radar-jobs-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/jobs.json
+          git add data/jobs.json data/market_history.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh jobs radar"
             git pull --rebase

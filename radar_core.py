@@ -20,6 +20,9 @@ def parse_stamp(value):
 
 
 def valid_snapshot(name, value):
+    if name == "market_history.json":
+        from market_history import valid_ledger
+        return valid_ledger(value)
     if name == "history.json":
         return isinstance(value, list) and all(isinstance(row, dict) and parse_stamp(row.get("date")) for row in value)
     field = {"news.json": "items", "jobs.json": "jobs"}.get(name)
@@ -68,7 +71,7 @@ def decision_metrics(news, jobs, now=None, freshness_hours=48):
     jobs_age = age_hours(jobs.get("generated_at"), now)
     news_age = age_hours(news.get("generated_at"), now)
     fresh_jobs = jobs_age is not None and jobs_age <= freshness_hours
-    verified = [job for job in active if fresh_jobs and job.get("company") in verified_companies]
+    verified = [job for job in active if fresh_jobs and job.get("company") in verified_companies and job.get("verification")!="listed_unconfirmed"]
     skills = Counter(skill for job in verified for skill in set(job.get("skills") or []))
     companies = Counter(job.get("company") or "Non renseignée" for job in verified)
     lanes = Counter(article.get("lane") or "Autre" for article in articles)

@@ -4,6 +4,7 @@ import pandas as pd
 import streamlit as st
 from radar_core import decision_metrics
 from jobs_radar import SOURCES, WATCH
+from sources_v9 import LISTED_STATUS, SOURCE_URLS
 
 
 def benchmark_rows(jobs, now=None):
@@ -21,8 +22,10 @@ def benchmark_rows(jobs, now=None):
             "Entreprise": name,
             "Couverture": ("Vérifiée" if confirmed else
                           "Collecte ancienne" if source.get("status") == "OK" else
+                          "Annonce référencée · non confirmée" if source.get("status")==LISTED_STATUS else
                           "Erreur" if source else "À surveiller / non collectée"),
             "Offres": len(subset) if confirmed else None,
+            "Source": source.get("url") or SOURCE_URLS.get(name,""),
             "Compétences dominantes": ", ".join(f"{s} ({n})" for s, n in skills.most_common(5)),
         })
     return rows, evidence

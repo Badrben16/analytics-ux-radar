@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent
 
 @st.cache_data(ttl=300, show_spinner=False)
 def snapshot(name, default):
-    if name not in ("news.json", "jobs.json", "history.json"):
+    if name not in ("news.json", "jobs.json", "history.json", "market_history.json"):
         raise ValueError("Unsupported snapshot")
     try:
         local = json.loads((ROOT / "data" / name).read_text(encoding="utf-8"))

@@ -5,6 +5,9 @@ from datetime import datetime, timezone, timedelta
 from collections import Counter
 import requests
 from radar_core import atomic_json
+from semantic import analyze, role_patterns
+from sources_v9 import SOURCE_URLS, LISTED_STATUS, collect_hubsales, collect_department
+import ai_enrichment
 
 PATH = Path(__file__).resolve().parent / "data" / "jobs.json"
 # Candidate ATS identifiers: status is reported separately for each source.
@@ -18,6 +21,10 @@ SOURCES = [
     ("Talan", "smartrecruiters", "Talan"),
     ("VO2 Group", "lever", "vo2group"),
     ("Dashlane", "greenhouse", "dashlane"),
+    ("Hub’Sales", "official_reference", "hubsales"),
+    ("UX-Republic", "department", "smile"),
+    ("Ekimetrics", "lever", "ekimetrics"),
+    ("Sia (France)", "smartrecruiters_fr", "Sia"),
 ]
 WATCH = ["Hub’Sales","Elevate","Equancy / DigitaLinkers","Cartelis","Optimal Ways","UX-Republic","Usabilis","Niji","frog","Accenture Song","Sia Experience","LunaWeb","Scalian"]
 ROLES = {
@@ -25,7 +32,7 @@ ROLES = {
     "Analytics / Tracking": r"analytics|web analyst|digital analyst|tracking|tagging|measurement|product analyst|mesure d.audience",
     "CRO": r"\bcro\b|conversion|experiment|expériment",
     "Product": r"product manager|product owner|product lead|product builder|chef de produit",
-    "Data / IA": r"data analyst|data engineer|data scientist|ai engineer|ia engineer|machine learning|consultant data|consultant ia|modélisation|marketing mix modeling|\bmmm\b",
+    "Data / IA": r"data analyst|data engineer|data scientist|power bi|conseil data|analytics engineer|ai engineer|ia engineer|machine learning|consultant data|consultant ia|modélisation|marketing mix modeling|\bmmm\b",
     "MarTech / CRM / GEO": r"martech|\bcrm\b|\bgeo\b|\bseo\b|digital marketing|marketing automation",
 }
 SKILLS = {
@@ -51,7 +58,11 @@ def get(url, **params):
     r.raise_for_status()
     return r.json()
 def collect(kind, slug):
-    if kind=="greenhouse":
+    if kind=="official_reference":
+        yield from collect_hubsales()
+    elif kind=="department":
+        yield from collect_department()
+    elif kind=="greenhouse":
         for j in get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs", content="true")["jobs"]:
             yield j["id"],j["title"],j["absolute_url"],j.get("content"),None,j.get("location",{}).get("name")
     elif kind=="workable":
@@ -63,16 +74,22 @@ def collect(kind, slug):
     elif kind=="lever":
         for j in get(f"https://api.lever.co/v0/postings/{slug}",mode="json"):
             yield j["id"],j["text"],j["hostedUrl"],j.get("descriptionPlain","")+" "+ " ".join(x.get("content","") for x in j.get("lists",[])),None,j.get("categories",{}).get("location")
-    elif kind=="smartrecruiters":
+    elif kind in ("smartrecruiters","smartrecruiters_fr"):
         offset=0
         while True:
             page=get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings",limit=100,offset=offset)
             for j in page["content"]:
-                if not any(re.search(p,j["name"],re.I) for p in ROLES.values()): continue
+                if kind=="smartrecruiters_fr":
+                    country=str(j.get("location",{}).get("country") or "").lower()
+                    if not country: raise ValueError("Pays manquant : périmètre France non vérifiable")
+                    if country not in ("fr","france"): continue
+                if not any(re.search(p,j["name"],re.I) for p in ROLES.values()) and not re.search(r"digital|data|performance|experience|marketing",j["name"],re.I): continue
+                if not str(j.get("ref","")).startswith("https://api.smartrecruiters.com/"): raise ValueError("URL détail non reconnue")
                 d=get(j["ref"])
                 yield j["id"],j["name"],f"https://jobs.smartrecruiters.com/{slug}/{j['id']}", " ".join(v.get("text","") for v in d.get("jobAd",{}).get("sections",{}).values()),j.get("releasedDate"),j.get("location",{}).get("city")
             offset+=len(page["content"])
-            if not page["content"] or offset>=page["totalFound"]: break
+            if offset>=page["totalFound"]: break
+            if not page["content"] or offset>=5000: raise ValueError("Pagination incomplète")
     elif kind=="teamtailor":
         # Public career pages expose structured JobPosting JSON-LD, no private API.
         from bs4 import BeautifulSoup
@@ -128,6 +145,7 @@ def refresh():
             if match: j={**j,"id":j["company"]+":"+match.group(1)}
         jobs[j["id"]]=j
     status=[]
+    ai_left=ai_enrichment.budget() if ai_enrichment.enabled() else 0
     prior_status={r.get("company"):r for r in old.get("sources",[])}
     for company,kind,slug in SOURCES:
         seen=set()
@@ -135,20 +153,36 @@ def refresh():
         try:
             rows=list(collect(kind,slug))
             for ident,title,url,desc,published,loc in rows:
-                if not isinstance(url,str) or not url.startswith("https://"): continue
-                lanes=[k for k,p in ROLES.items() if re.search(p,title,re.I)]
-                if not lanes: continue
+                if not isinstance(url,str) or not url.startswith("https://"): raise ValueError("URL de fiche absente ou invalide")
+                if not isinstance(title,str) or not title.strip() or ident is None: raise ValueError("Fiche sans titre ou identifiant")
                 key=f"{company}:{ident}"
                 description=plain(desc)
-                skills=[k for k,p in SKILLS.items() if re.search(p,title+" "+description,re.I)]
-                staged[key]={"id":key,"company":company,"title":title,"url":url,"location":plain(loc),"published_at":published,"first_seen":jobs.get(key,{}).get("first_seen",now),"last_seen":now,"active":True,"lanes":lanes,"skills":skills,"description_available":bool(description),"description_excerpt":description[:180]}
+                analysis=analyze(title,description,ROLES,SKILLS)
+                lanes=[r["role"] for r in analysis["role_evidence"]]
+                if not lanes: continue
+                skills=[r["skill"] for r in analysis["skill_evidence"]]
+                prior=jobs.get(key,{})
+                existing=prior.get("analysis") or {}
+                if existing.get("fingerprint")==analysis["fingerprint"] and existing.get("ai"):
+                    analysis["ai"]=existing["ai"]
+                elif ai_left and description:
+                    ai_left-=1
+                    try:
+                        ai=ai_enrichment.enrich(title,description)
+                        if ai: analysis["ai"]=ai
+                    except Exception:
+                        analysis["ai_status"]="Enrichissement indisponible ; analyse locale conservée"
+                staged[key]={"id":key,"company":company,"title":title,"url":url,"location":plain(loc),"published_at":published,"first_seen":jobs.get(key,{}).get("first_seen",now),"last_seen":now,"active":True,"lanes":lanes,"skills":skills,"description_available":bool(description),"description_excerpt":description[:180],"analysis":analysis,"verification":"listed_unconfirmed" if kind=="official_reference" else "source_verified","source_kind":kind}
                 seen.add(key)
             jobs.update(staged)
             for j in jobs.values():
                 if j["company"]==company and j["id"] not in seen: j["active"]=False
-            status.append({"company":company,"status":"OK","count":len(seen),"last_success":now})
+            status.append({"company":company,"status":LISTED_STATUS if kind=="official_reference" else "OK","count":len(seen),"last_success":now,"method":kind,"url":SOURCE_URLS.get(company,"")})
         except Exception as e:
-            status.append({"company":company,"status":"Erreur / à vérifier","detail":str(e)[:180],"last_success":prior_status.get(company,{}).get("last_success")})
-    if not any(s["status"]=="OK" for s in status): raise RuntimeError("All sources failed; last good snapshot preserved")
-    atomic_json(PATH,{"generated_at":now,"sources":status,"jobs":list(jobs.values())})
+            status.append({"company":company,"status":"Erreur / à vérifier","detail":str(e)[:180],"last_success":prior_status.get(company,{}).get("last_success"),"method":kind,"url":SOURCE_URLS.get(company,"")})
+    if not any(s["status"] in ("OK",LISTED_STATUS) for s in status): raise RuntimeError("All sources failed; last good snapshot preserved")
+    payload={"generated_at":now,"sources":status,"jobs":list(jobs.values())}
+    from market_history import update_ledger
+    update_ledger(PATH.with_name("market_history.json"),payload)
+    atomic_json(PATH,payload)
 if __name__=="__main__": refresh()

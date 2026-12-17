@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-16T16:16:19.134602+00:00",
+  "days": [
+    {
+      "date": "2026-12-16",
+      "collected_at": "2026-12-16T16:16:19.134602+00:00",
+      "sources": [
+        {
+          "company": "Artefact",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "verified": 6,
+          "described": 6,
+          "skills": {
+            "BigQuery": 2,
+            "Data Quality": 2,
+            "IA générative": 2,
+            "Python": 3,
+            "SQL": 3
+          },
+          "new_jobs": []
+        },
+        {
+          "company": "fifty-five",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "verified": 21,
+          "described": 0,
+          "skills": {},
+          "new_jobs": []
+        },
+        {
+          "company": "Converteo",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "verified": 15,
+          "described": 15,
+          "skills": {
+            "A/B Testing": 3,
+            "Amplitude": 2,
+            "BigQuery": 3,
+            "CRM": 5,
+            "CRO": 3,
+            "Data Quality": 3,
+            "Figma": 1,
+            "GA4": 3,
+            "GEO": 1,
+            "GTM": 2,
+            "IA agentique": 5,
+            "IA générative": 4,
+            "MMM": 3,
+            "MarTech": 3,
+            "Mixpanel": 2,
+            "Piano Analytics": 2,
+            "Power BI": 2,
+            "Privacy": 3,
+            "Product Discovery": 2,
+            "Prototypage": 2,
+            "Python": 6,
+            "SEO": 1,
+            "SQL": 3,
+            "Server-side": 2,
+            "Tealium": 2,
+            "Tracking": 4
+          },
+          "new_jobs": []
+        },
+        {
+          "company": "Keyrus",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "verified": 16,
+          "described": 16,
+          "skills": {
+            "BigQuery": 8,
+            "CRM": 4,
+            "Data Quality": 1,
+            "IA générative": 8,
+            "JavaScript": 1,
+            "Power BI": 2,
+            "Privacy": 1,
+            "Prototypage": 7,
+            "Python": 13,
+            "SQL": 12
+          },
+          "new_jobs": []
+        },
+        {
+          "company": "Hubvisory",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "verified": 13,
+          "described": 13,
+          "skills": {
+            "A/B Testing": 1,
+            "Amplitude": 1,
+            "Data Quality": 1,
+            "Design Ops": 1,
+            "Design System": 1,
+            "Figma": 2,
+            "IA générative": 6,
+            "Power BI": 1,
+            "Privacy": 1,
+            "Product Discovery": 10,
+            "Prototypage": 4,
+            "Python": 2,
+            "SQL": 4,
+            "UX Research": 1
+          },
+          "new_jobs": []
+        },
+        {
+          "company": "NEXTON",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "verified": 54,
+          "described": 54,
+          "skills": {
+            "A/B Testing": 5,
+            "Accessibilité": 3,
+            "BigQuery": 3,
+            "CRM": 6,
+            "CRO": 1,
+            "Data Quality": 2,
+            "Design System": 13,
+            "Figma": 15,
+            "GA4": 1,
+            "IA agentique": 2,
+            "IA générative": 11,
+            "JavaScript": 1,
+            "Power BI": 4,
+            "Privacy": 5,
+            "Product Discovery": 4,
+            "Prototypage": 15,
+            "Python": 13,
+            "SQL": 9,
+            "Server-side": 1,
+            "Service Design": 1,
+            "UX Research": 5
+          },
+          "new_jobs": []
+        },
+        {
+          "company": "Talan",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "verified": 68,
+          "described": 68,
+          "skills": {
+            "A/B Testing": 1,
+            "Accessibilité": 1,
+            "BigQuery": 4,
+            "CRM": 8,
+            "Data Quality": 11,
+            "IA agentique": 4,
+            "IA générative": 17,
+            "JavaScript": 3,
+            "Power BI": 10,
+            "Privacy": 5,
+            "Product Discovery": 1,
+            "Prototypage": 3,
+            "Python": 32,
+            "SQL": 34
+          },
+          "new_jobs": []
+        },
+        {
+          "company": "VO2 Group",
+          "status": "Erreur / à vérifier",
+          "latest_attempt": "Erreur / à vérifier",
+          "baseline": true
+        },
+        {
+          "company": "Dashlane",
+          "status": "OK",
+          "latest_attempt": "OK",
+          "baseline": true,
+          "verified": 9,
+          "described": 9,
+          "skills": {
+            "Accessibilité": 3,
+            "Design System": 3,
+            "Figma": 3,
+            "IA agentique": 8,
+            "Privacy": 3,
+            "Product Discovery": 9,
+            "Prototypage": 9,
+            "UX Research": 1
+          },
+          "new_jobs": []
+        }
+      ]
+    }
+  ]
+}

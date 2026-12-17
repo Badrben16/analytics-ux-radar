@@ -122,3 +122,30 @@ python -m streamlit run app.py
 ```
 
 Les tests couvrent les pages, les historiques des offres, les erreurs de source, les dates de snapshots, l'écriture atomique et les dénominateurs des statistiques.
+
+## V9 — Market Intelligence
+
+### Sources et qualité
+- Hub’Sales : [page carrière officielle](https://www.hubsales.fr/carriere), fiches référencées (publication parfois ancienne). **Jamais classées comme offres actives vérifiées** ; désactiver le filtre « offres vérifiées uniquement » pour les voir dans Jobs Radar.
+- UX-Republic : [département carrière Smile](https://jobs.smile.eu/departments/ux-republic), récupération des fiches JobPosting ; zéro seulement si la page indique explicitement l'absence d'offres.
+- Ekimetrics : [offres Lever](https://jobs.lever.co/ekimetrics/).
+- Sia (France) : [SmartRecruiters](https://jobs.smartrecruiters.com/Sia), filtre pays France ; ce périmètre ne désigne pas uniquement la division Experience.
+- Elevate et Equancy : liens officiels en surveillance ; leurs pages ne donnent pas un inventaire exploitable de postes de manière directe. Pas de scraping LinkedIn.
+- Les sources en erreur et les annonces historiques sont visibles sans être assimilées à zéro. Les recruteurs peuvent avoir des périmètres géographiques différents : le benchmark reste descriptif.
+
+### Analyse contextualisée
+La collecte utilise un classifieur bilingue transparent à prototypes et similarité de texte, combiné à des règles et à des extraits de preuve. Le score n'est pas une probabilité ni un modèle validé statistiquement. GA4 est distingué des anciennes mentions de Google Analytics, et certains acronymes exigent un contexte. Les notions émergentes (RAG, MCP, LLMOps, agents IA, AI Search, Consent Mode…) figurent au dictionnaire ; les termes nouveaux sont des candidats à examiner.
+
+Un enrichissement **IA générative optionnel** produit une synthèse et des suggestions assorties d'extraits textuels. Par défaut aucune requête facturable. Pour l'activer, définir en variables GitHub Actions `RADAR_AI_ENABLED=true`, `RADAR_AI_MODEL` (modèle autorisé prenant en charge les sorties structurées), `RADAR_AI_MAX_JOBS` (5 par défaut, plafond 20 par exécution) et le secret `OPENAI_API_KEY` ; obtenir préalablement les autorisations relatives à la transmission de textes publics à l'API. Les textes sont traités comme données, aucun plugin ni outil externe n'est donné au modèle. Une erreur conserve l'analyse locale ; les suggestions génératives ne modifient jamais automatiquement les statistiques.
+
+### Archive durable et émergence
+`data/market_history.json` est une archive versionnée des observations journalières par source. La première ligne est une **base de référence issue du snapshot du 16 décembre 2026** ; elle ne constitue pas un historique V9 rétroactif. Les collectes suivantes alimentent les comptes, les compétences et les nouvelles offres uniques. La première collecte réussie de chaque nouvelle source est exclue des nouvelles offres (effet de stock initial). Les réexécutions du même jour ne doublent pas les nouvelles offres. Le dashboard compare deux fenêtres de durée égale en retenant les mêmes sociétés avec au moins 3 journées réussies par fenêtre et 10 nouvelles offres décrites par fenêtre. Signal descriptif : au moins 3 mentions récentes et +5 points de part. Aucune conclusion si l'historique est insuffisant.
+  
+Dans **369 Market Intelligence**, préparer l'export SQLite normalisé (tables collectes, entreprises par jour, compétences par jour, nouvelles offres, offres, preuves et historique de veille). La base est reconstruite depuis les archives JSON ; pas de binaire commité ni de serveur SQL à administrer. Tester l'intégrité avec `PRAGMA integrity_check`. Le catalogue de postes existants et l’historique de veille sont conservés sans reconstitution fictive des dates antérieures.
+
+```bash
+python -m unittest discover -s tests -p 'test_*.py'
+python -m scripts.validate_sources
+```
+
+Le test public en lecture seule rapporte individuellement les sources accessibles, les indisponibilités et les nombres de fiches détectées (pas de fausses confirmations d'activité).

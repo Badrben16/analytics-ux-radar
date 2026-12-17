@@ -24,7 +24,7 @@ def render_jobs():
     verified_ids={j.get("id") for j in coverage["evidence_jobs"]}
     st.caption(f"{coverage['ats_ok']}/{coverage['ats_total']} entreprises avec collecte réussie · {coverage['verified_jobs']} offres actives vérifiées · {coverage['unverified_jobs']} offres actives au dernier relevé mais non vérifiées.")
     if coverage["unverified_jobs"]:
-        st.warning("Certaines offres actives au dernier relevé proviennent d’une source en erreur ou d’un snapshot ancien.")
+        st.warning("Certaines offres référencées sont non confirmées, proviennent d’une source en erreur ou d’un snapshot ancien.")
     history_jobs=list(data.get("jobs",[]))
     archive_path=Path(__file__).resolve().parent/"data"/"job_archive.json"
     try:
@@ -103,7 +103,7 @@ def render_jobs():
             page=st.selectbox("Page",list(range(1,pages+1)),key="job_page") if pages>1 else 1
             for job in matched[(page-1)*page_size:page*page_size]:
                 with st.container(border=True):
-                    st.caption(job["company"]+" · "+job["location"]+" · "+("Active" if job.get("active") else "Archive / statut non confirmé"))
+                    st.caption(job["company"]+" · "+job["location"]+" · "+("Référencée · activité non confirmée" if job.get("verification")=="listed_unconfirmed" else "Vérifiée au relevé" if job.get("id") in verified_ids else "Dernier statut actif non confirmé" if job.get("active") else "Archive / statut non confirmé"))
                     if lanes and not set(lanes)&set(job["lanes"]): st.caption("Métier proche · compétences communes")
                     st.subheader(job["title"],anchor=False)
                     st.write("**Compétences :** "+(", ".join(job["skills"]) or "Non renseignées"))

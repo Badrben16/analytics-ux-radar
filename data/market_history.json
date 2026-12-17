@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T13:27:11.498022+00:00",
+  "generated_at": "2026-12-17T14:02:06.276636+00:00",
   "days": [
     {
       "date": "2026-12-16",
@@ -201,7 +201,7 @@
     },
     {
       "date": "2026-12-17",
-      "collected_at": "2026-12-17T13:27:11.498022+00:00",
+      "collected_at": "2026-12-17T14:02:06.276636+00:00",
       "sources": [
         {
           "company": "Artefact",
@@ -211,6 +211,20 @@
           "skill_schema": "9.3",
           "verified": 10,
           "described": 10,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 2,
+              "Web Analytics": 2,
+              "UX/UI": 0,
+              "CRO": 0,
+              "Profil hybride": 0,
+              "Tout le Radar": 10,
+              "Les deux métiers · ciblé": 0,
+              "Web Analytics · ciblé": 0,
+              "UX/UI · ciblé": 0
+            }
+          },
           "skills": {
             "BigQuery": 2,
             "CRM": 2,
@@ -274,6 +288,20 @@
           "skill_schema": "9.3",
           "verified": 26,
           "described": 26,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 17,
+              "Web Analytics": 17,
+              "UX/UI": 0,
+              "CRO": 2,
+              "Profil hybride": 0,
+              "Tout le Radar": 26,
+              "Les deux métiers · ciblé": 14,
+              "Web Analytics · ciblé": 14,
+              "UX/UI · ciblé": 0
+            }
+          },
           "skills": {
             "A/B Testing": 1,
             "Adobe Analytics": 2,
@@ -373,6 +401,20 @@
           "skill_schema": "9.3",
           "verified": 16,
           "described": 16,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 4,
+              "Web Analytics": 3,
+              "UX/UI": 1,
+              "CRO": 3,
+              "Profil hybride": 0,
+              "Tout le Radar": 16,
+              "Les deux métiers · ciblé": 3,
+              "Web Analytics · ciblé": 3,
+              "UX/UI · ciblé": 0
+            }
+          },
           "skills": {
             "A/B Testing": 3,
             "Adobe Analytics": 2,
@@ -437,6 +479,20 @@
           "skill_schema": "9.3",
           "verified": 28,
           "described": 28,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 0,
+              "Web Analytics": 0,
+              "UX/UI": 0,
+              "CRO": 0,
+              "Profil hybride": 0,
+              "Tout le Radar": 28,
+              "Les deux métiers · ciblé": 0,
+              "Web Analytics · ciblé": 0,
+              "UX/UI · ciblé": 0
+            }
+          },
           "skills": {
             "Agents IA / orchestration": 3,
             "BigQuery": 9,
@@ -546,6 +602,20 @@
           "skill_schema": "9.3",
           "verified": 14,
           "described": 14,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 1,
+              "Web Analytics": 0,
+              "UX/UI": 1,
+              "CRO": 0,
+              "Profil hybride": 0,
+              "Tout le Radar": 14,
+              "Les deux métiers · ciblé": 1,
+              "Web Analytics · ciblé": 0,
+              "UX/UI · ciblé": 1
+            }
+          },
           "skills": {
             "A/B Testing": 1,
             "Amplitude": 1,
@@ -577,6 +647,20 @@
           "skill_schema": "9.3",
           "verified": 58,
           "described": 58,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 19,
+              "Web Analytics": 0,
+              "UX/UI": 19,
+              "CRO": 4,
+              "Profil hybride": 1,
+              "Tout le Radar": 58,
+              "Les deux métiers · ciblé": 18,
+              "Web Analytics · ciblé": 0,
+              "UX/UI · ciblé": 18
+            }
+          },
           "skills": {
             "A/B Testing": 5,
             "AI Search / LLM visibility": 2,
@@ -667,6 +751,20 @@
           "skill_schema": "9.3",
           "verified": 89,
           "described": 89,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 7,
+              "Web Analytics": 7,
+              "UX/UI": 0,
+              "CRO": 0,
+              "Profil hybride": 0,
+              "Tout le Radar": 89,
+              "Les deux métiers · ciblé": 0,
+              "Web Analytics · ciblé": 0,
+              "UX/UI · ciblé": 0
+            }
+          },
           "skills": {
             "A/B Testing": 5,
             "Accessibilité": 1,
@@ -931,6 +1029,20 @@
           "skill_schema": "9.3",
           "verified": 11,
           "described": 11,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 3,
+              "Web Analytics": 0,
+              "UX/UI": 3,
+              "CRO": 0,
+              "Profil hybride": 0,
+              "Tout le Radar": 11,
+              "Les deux métiers · ciblé": 3,
+              "Web Analytics · ciblé": 0,
+              "UX/UI · ciblé": 3
+            }
+          },
           "skills": {
             "Accessibilité": 3,
             "Design System": 3,
@@ -971,6 +1083,20 @@
           "skill_schema": "9.3",
           "verified": 0,
           "described": 0,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 0,
+              "Web Analytics": 0,
+              "UX/UI": 0,
+              "CRO": 0,
+              "Profil hybride": 0,
+              "Tout le Radar": 0,
+              "Les deux métiers · ciblé": 0,
+              "Web Analytics · ciblé": 0,
+              "UX/UI · ciblé": 0
+            }
+          },
           "skills": {},
           "new_jobs": []
         },
@@ -982,6 +1108,20 @@
           "skill_schema": "9.3",
           "verified": 14,
           "described": 14,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 1,
+              "Web Analytics": 1,
+              "UX/UI": 0,
+              "CRO": 0,
+              "Profil hybride": 0,
+              "Tout le Radar": 14,
+              "Les deux métiers · ciblé": 0,
+              "Web Analytics · ciblé": 0,
+              "UX/UI · ciblé": 0
+            }
+          },
           "skills": {
             "A/B Testing": 1,
             "Data Quality": 3,
@@ -1005,6 +1145,20 @@
           "skill_schema": "9.3",
           "verified": 22,
           "described": 22,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 1,
+              "Web Analytics": 1,
+              "UX/UI": 0,
+              "CRO": 0,
+              "Profil hybride": 0,
+              "Tout le Radar": 22,
+              "Les deux métiers · ciblé": 0,
+              "Web Analytics · ciblé": 0,
+              "UX/UI · ciblé": 0
+            }
+          },
           "skills": {
             "A/B Testing": 7,
             "CRM": 4,
@@ -1037,6 +1191,20 @@
           "skill_schema": "9.3",
           "verified": 43,
           "described": 43,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 17,
+              "Web Analytics": 7,
+              "UX/UI": 10,
+              "CRO": 0,
+              "Profil hybride": 5,
+              "Tout le Radar": 43,
+              "Les deux métiers · ciblé": 6,
+              "Web Analytics · ciblé": 0,
+              "UX/UI · ciblé": 6
+            }
+          },
           "skills": {
             "A/B Testing": 2,
             "Accessibilité": 2,
@@ -1078,6 +1246,20 @@
           "skill_schema": "9.3",
           "verified": 10,
           "described": 10,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 6,
+              "Web Analytics": 6,
+              "UX/UI": 0,
+              "CRO": 2,
+              "Profil hybride": 1,
+              "Tout le Radar": 10,
+              "Les deux métiers · ciblé": 3,
+              "Web Analytics · ciblé": 3,
+              "UX/UI · ciblé": 0
+            }
+          },
           "skills": {
             "A/B Testing": 1,
             "AB Tasty": 1,
@@ -1122,6 +1304,20 @@
           "skill_schema": "9.3",
           "verified": 21,
           "described": 21,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 8,
+              "Web Analytics": 6,
+              "UX/UI": 2,
+              "CRO": 2,
+              "Profil hybride": 1,
+              "Tout le Radar": 21,
+              "Les deux métiers · ciblé": 4,
+              "Web Analytics · ciblé": 2,
+              "UX/UI · ciblé": 2
+            }
+          },
           "skills": {
             "A/B Testing": 3,
             "AB Tasty": 1,
@@ -1168,6 +1364,20 @@
           "skill_schema": "9.3",
           "verified": 7,
           "described": 7,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 2,
+              "Web Analytics": 2,
+              "UX/UI": 0,
+              "CRO": 0,
+              "Profil hybride": 0,
+              "Tout le Radar": 7,
+              "Les deux métiers · ciblé": 1,
+              "Web Analytics · ciblé": 1,
+              "UX/UI · ciblé": 0
+            }
+          },
           "skills": {
             "Accessibilité": 1,
             "Contentsquare": 1,
@@ -1191,6 +1401,20 @@
           "skill_schema": "9.3",
           "verified": 92,
           "described": 92,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 11,
+              "Web Analytics": 6,
+              "UX/UI": 5,
+              "CRO": 1,
+              "Profil hybride": 0,
+              "Tout le Radar": 92,
+              "Les deux métiers · ciblé": 6,
+              "Web Analytics · ciblé": 3,
+              "UX/UI · ciblé": 3
+            }
+          },
           "skills": {
             "A/B Testing": 1,
             "AB Tasty": 1,
@@ -1253,6 +1477,20 @@
           "skill_schema": "9.3",
           "verified": 7,
           "described": 7,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 2,
+              "Web Analytics": 2,
+              "UX/UI": 0,
+              "CRO": 0,
+              "Profil hybride": 0,
+              "Tout le Radar": 7,
+              "Les deux métiers · ciblé": 2,
+              "Web Analytics · ciblé": 2,
+              "UX/UI · ciblé": 0
+            }
+          },
           "skills": {
             "A/B Testing": 2,
             "Amplitude": 2,
@@ -1289,6 +1527,20 @@
           "skill_schema": "9.3",
           "verified": 1,
           "described": 1,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 1,
+              "Web Analytics": 0,
+              "UX/UI": 1,
+              "CRO": 0,
+              "Profil hybride": 0,
+              "Tout le Radar": 1,
+              "Les deux métiers · ciblé": 1,
+              "Web Analytics · ciblé": 0,
+              "UX/UI · ciblé": 1
+            }
+          },
           "skills": {
             "Contentsquare": 1,
             "IA agentique": 1,
@@ -1307,6 +1559,20 @@
           "skill_schema": "9.3",
           "verified": 1,
           "described": 1,
+          "profiles": {
+            "version": 1,
+            "counts": {
+              "Les deux métiers": 0,
+              "Web Analytics": 0,
+              "UX/UI": 0,
+              "CRO": 0,
+              "Profil hybride": 0,
+              "Tout le Radar": 1,
+              "Les deux métiers · ciblé": 0,
+              "Web Analytics · ciblé": 0,
+              "UX/UI · ciblé": 0
+            }
+          },
           "skills": {
             "IA agentique": 1,
             "Python": 1,

@@ -9,10 +9,12 @@ from radar_core import atomic_json
 from semantic import analyze, role_patterns
 from sources_v9 import SOURCE_URLS, LISTED_STATUS, collect_hubsales, collect_department
 import ai_enrichment
+from market_sources import BOARDS
 
 PATH = Path(__file__).resolve().parent / "data" / "jobs.json"
 # Candidate ATS identifiers: status is reported separately for each source.
 SOURCES = [
+    *((name,kind,slug) for name,kind,slug,_,_ in BOARDS),
     ("Artefact", "greenhouse", "artefactjobs"),
     ("fifty-five", "workable", "fifty-five"),
     ("Converteo", "teamtailor", "jobs.converteo.com"),
@@ -119,6 +121,11 @@ def collect(kind, slug):
         yield from collect_hubsales()
     elif kind=="department":
         yield from collect_department()
+    elif kind=="market_greenhouse":
+        for j in get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs",content="true")["jobs"]:
+            if not re.search(r"\b(?:ux|ui|cro|analytics|tracking|tagging|measurement|researcher|designer|design systems?|product analyst|digital analyst|web analyst|experiment(?:ation)?)\b",j["title"],re.I):
+                continue
+            yield j["id"],j["title"],j["absolute_url"],html.unescape(j.get("content") or ""),j.get("first_published"),(j.get("location") or {}).get("name")
     elif kind=="greenhouse":
         for j in get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs", content="true")["jobs"]:
             yield j["id"],j["title"],j["absolute_url"],j.get("content"),None,j.get("location",{}).get("name")
@@ -278,7 +285,7 @@ def refresh():
                 status.append({"company":company,"status":"Erreur / à vérifier","detail":str(e)[:180],"last_success":prior_status.get(company,{}).get("last_success"),"method":kind,"url":SOURCE_URLS.get(company,"")})
                 print(f"{company}: collecte indisponible ({type(e).__name__})",flush=True)
     if not any(s["status"] in ("OK",LISTED_STATUS) for s in status): raise RuntimeError("All sources failed; last good snapshot preserved")
-    payload={"generated_at":now,"collector_version":"9.4","sources":status,"jobs":list(jobs.values())}
+    payload={"generated_at":now,"collector_version":"9.7","sources":status,"jobs":list(jobs.values())}
     from market_history import update_ledger
     update_ledger(PATH.with_name("market_history.json"),payload)
     atomic_json(PATH,payload)

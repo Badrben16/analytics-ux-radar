@@ -76,7 +76,7 @@ def render_overview(news, jobs, history, news_origin, jobs_origin, history_origi
                     st.write(f"{job.get('company', '')} · {job.get('title', '')}")
                     url = job.get("url") or ""
                     if url.startswith(("https://", "http://")):
-                        st.link_button("Consulter l'offre", url)
+                        st.link_button(f"Consulter l’offre · {skill} · {job.get('company', '')}", url)
     else:
         st.info("Les priorités d’upskilling fondées sur les offres seront calculées après une collecte vérifiée.")
     st.caption("Priorités indicatives à partir des offres observées : une mention n’est pas une preuve de niveau attendu.")

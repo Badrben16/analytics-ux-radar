@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:33:57.801207+00:00",
+  "generated_at": "2026-12-19T10:57:50.064969+00:00",
   "sources": [
     {
       "company": "Artefact",
@@ -14,7 +14,7 @@
     {
       "company": "Converteo",
       "status": "OK",
-      "count": 16
+      "count": 15
     },
     {
       "company": "Keyrus",
@@ -29,7 +29,7 @@
     {
       "company": "NEXTON",
       "status": "OK",
-      "count": 57
+      "count": 58
     },
     {
       "company": "Talan",
@@ -76,7 +76,7 @@
       "location": "9th arrondissement of Paris, 75009, Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -95,7 +95,7 @@
       "location": "9th arrondissement of Paris, 75009, Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -117,7 +117,7 @@
       "location": "9th arrondissement of Paris, 75009, Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -136,7 +136,7 @@
       "location": "9th arrondissement of Paris, 75009, Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -175,7 +175,7 @@
       "location": "9th arrondissement of Paris, 75009, Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -192,7 +192,7 @@
       "location": "9th arrondissement of Paris, 75009, Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -229,7 +229,7 @@
       "location": "London",
       "published_at": "2026-11-12",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -246,7 +246,7 @@
       "location": "Paris",
       "published_at": "2026-11-27",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -263,7 +263,7 @@
       "location": "London",
       "published_at": "2026-11-12",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -280,7 +280,7 @@
       "location": "London",
       "published_at": "2026-10-02",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -297,7 +297,7 @@
       "location": "London",
       "published_at": "2025-02-28",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -314,7 +314,7 @@
       "location": "Paris",
       "published_at": "2026-12-04",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -334,7 +334,7 @@
       "location": "Geneva",
       "published_at": "2026-12-04",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -351,7 +351,7 @@
       "location": "Paris",
       "published_at": "2026-12-04",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -368,7 +368,7 @@
       "location": "Paris",
       "published_at": "2026-12-04",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -385,7 +385,7 @@
       "location": "Paris",
       "published_at": "2026-11-27",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking",
@@ -403,7 +403,7 @@
       "location": "London",
       "published_at": "2026-05-14",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking",
@@ -421,7 +421,7 @@
       "location": "London",
       "published_at": "2026-05-21",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -438,7 +438,7 @@
       "location": "Paris",
       "published_at": "2026-11-27",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -455,7 +455,7 @@
       "location": "Taipei",
       "published_at": "2026-07-07",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -472,7 +472,7 @@
       "location": "Geneva",
       "published_at": "2026-12-04",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -489,7 +489,7 @@
       "location": "London",
       "published_at": "2026-10-29",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -506,7 +506,7 @@
       "location": "Paris",
       "published_at": "2026-11-23",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -525,7 +525,7 @@
       "location": "Geneva",
       "published_at": "2026-09-09",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -544,7 +544,7 @@
       "location": "Paris",
       "published_at": "2026-10-28",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -563,7 +563,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': 'Metro-Wagner', 'addressLocality': 'Milan', 'postalCode': '20145', 'addressCountry': 'IT', 'addressRegion': 'Italia', '@type': 'PostalAddress'}}]",
       "published_at": "2026-12-01T08:26:04+01:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -585,7 +585,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2023-09-06T15:32:53+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -607,7 +607,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2024-01-04T16:19:50+01:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -629,7 +629,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2025-12-10T10:22:18+01:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design",
@@ -651,7 +651,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2026-04-09T11:26:45+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -681,7 +681,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2026-04-13T13:55:41+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -711,7 +711,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2026-04-15T14:14:37+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -732,7 +732,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2026-05-27T19:03:16+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -753,7 +753,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2026-09-25T23:14:13+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA",
@@ -778,7 +778,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2026-09-30T10:08:22+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -820,7 +820,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '79 Bd de Stalingrad', 'addressLocality': 'Villeurbanne', 'postalCode': '69100', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2026-07-09T13:46:45+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -843,7 +843,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '79 Bd de Stalingrad', 'addressLocality': 'Villeurbanne', 'postalCode': '69100', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2026-07-09T13:49:49+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -865,7 +865,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '235 Rue Denis Papin, Le Tourillon Bât. C', 'addressLocality': 'Aix-en-Provence', 'postalCode': '13290', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': '400 Avenue de Roumanille - B.P. 309', 'addressLocality': 'Sophia-Antipolis', 'postalCode': '06906', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2026-07-15T11:09:18+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -889,7 +889,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '235 Rue Denis Papin, Le Tourillon Bât. C', 'addressLocality': 'Aix-en-Provence', 'postalCode': '13290', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': '400 Avenue de Roumanille - B.P. 309', 'addressLocality': 'Sophia-Antipolis', 'postalCode': '06906', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2026-07-15T11:27:51+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -908,7 +908,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': 'Hangar 15, Quai des Chartrons (Now Coworking)', 'addressLocality': 'Bordeaux', 'postalCode': '33300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': \"2 Rue de l'Allier (Vacouva)\", 'addressLocality': 'Nantes', 'postalCode': '44000', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2026-08-19T12:32:06+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -931,7 +931,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': 'Hangar 15, Quai des Chartrons (Now Coworking)', 'addressLocality': 'Bordeaux', 'postalCode': '33300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': \"2 Rue de l'Allier (Vacouva)\", 'addressLocality': 'Nantes', 'postalCode': '44000', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2026-08-19T12:34:53+02:00",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -975,7 +975,7 @@
       "location": "Paris",
       "published_at": "2026-11-24 10:38:33 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1017,7 +1017,7 @@
       "location": "Paris",
       "published_at": "2026-11-23 17:02:31 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1053,7 +1053,7 @@
       "location": "Paris",
       "published_at": "2026-12-10 13:00:11 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1074,7 +1074,7 @@
       "location": "Paris",
       "published_at": "2026-11-16 14:01:12 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1093,7 +1093,7 @@
       "location": "Paris",
       "published_at": "2026-11-06 14:04:52 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1117,7 +1117,7 @@
       "location": "Paris",
       "published_at": "2026-11-30 16:59:12 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1137,7 +1137,7 @@
       "location": "Lille",
       "published_at": "2026-11-03 13:35:02 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1156,7 +1156,7 @@
       "location": "Lille",
       "published_at": "2026-10-06 08:22:56 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1176,7 +1176,7 @@
       "location": "Paris",
       "published_at": "2026-09-08 07:56:14 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1195,7 +1195,7 @@
       "location": "Lille",
       "published_at": "2026-08-31 08:21:18 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1216,7 +1216,7 @@
       "location": "Paris",
       "published_at": "2026-08-18 11:56:34 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1238,7 +1238,7 @@
       "location": "Paris",
       "published_at": "2026-03-23 16:30:42 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1260,7 +1260,7 @@
       "location": "Paris",
       "published_at": "2026-03-23 16:21:44 UTC",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1279,7 +1279,7 @@
       "location": "Lille",
       "published_at": "2026-12-07T10:30:05.639Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1300,7 +1300,7 @@
       "location": "Paris",
       "published_at": "2026-12-04T15:27:07.671Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1321,7 +1321,7 @@
       "location": "Paris",
       "published_at": "2026-12-04T15:25:29.191Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1342,7 +1342,7 @@
       "location": "Dubai",
       "published_at": "2026-12-03T14:24:46.164Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1363,7 +1363,7 @@
       "location": "Dubai",
       "published_at": "2026-12-03T10:16:20.780Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1384,7 +1384,7 @@
       "location": "Paris",
       "published_at": "2026-12-02T13:25:18.474Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -1405,7 +1405,7 @@
       "location": "Paris",
       "published_at": "2026-12-02T13:20:40.433Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1422,7 +1422,7 @@
       "location": "Bordeaux",
       "published_at": "2026-12-02T08:17:35.994Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1443,7 +1443,7 @@
       "location": "Bordeaux",
       "published_at": "2026-12-02T08:14:37.209Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1462,7 +1462,7 @@
       "location": "Paris",
       "published_at": "2026-12-01T16:07:22.460Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1484,7 +1484,7 @@
       "location": "Paris",
       "published_at": "2026-11-30T15:11:45.154Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1505,7 +1505,7 @@
       "location": "Paris",
       "published_at": "2026-11-30T15:07:52.113Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1526,7 +1526,7 @@
       "location": "Paris",
       "published_at": "2026-11-30T15:00:49.788Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design",
@@ -1547,7 +1547,7 @@
       "location": "Lyon",
       "published_at": "2026-11-27T16:18:34.568Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1570,7 +1570,7 @@
       "location": "Lyon",
       "published_at": "2026-11-27T16:08:25.974Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1587,7 +1587,7 @@
       "location": "Lyon",
       "published_at": "2026-11-27T15:56:22.692Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1607,7 +1607,7 @@
       "location": "Lille",
       "published_at": "2026-11-27T15:48:40.170Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1624,7 +1624,7 @@
       "location": "Lille",
       "published_at": "2026-11-27T14:41:35.352Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1644,7 +1644,7 @@
       "location": "Paris",
       "published_at": "2026-11-27T11:29:44.884Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1663,7 +1663,7 @@
       "location": "Paris",
       "published_at": "2026-11-27T11:26:29.246Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1683,7 +1683,7 @@
       "location": "Paris",
       "published_at": "2026-11-26T13:53:27.126Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1700,7 +1700,7 @@
       "location": "Paris",
       "published_at": "2026-11-26T13:22:13.663Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1721,7 +1721,7 @@
       "location": "Paris",
       "published_at": "2026-11-25T15:58:28.933Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1738,7 +1738,7 @@
       "location": "Bordeaux",
       "published_at": "2026-11-25T14:18:01.112Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1758,7 +1758,7 @@
       "location": "Paris",
       "published_at": "2026-11-25T09:19:47.203Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1777,7 +1777,7 @@
       "location": "Paris",
       "published_at": "2026-11-25T09:12:45.692Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1798,7 +1798,7 @@
       "location": "Paris",
       "published_at": "2026-11-23T15:31:12.777Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design",
@@ -1821,7 +1821,7 @@
       "location": "Paris",
       "published_at": "2026-11-23T10:40:35.439Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1841,7 +1841,7 @@
       "location": "Paris",
       "published_at": "2026-11-23T10:38:27.732Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1858,7 +1858,7 @@
       "location": "Paris",
       "published_at": "2026-11-23T10:21:48.706Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1879,7 +1879,7 @@
       "location": "Paris",
       "published_at": "2026-11-20T12:52:33.120Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -1896,7 +1896,7 @@
       "location": "Paris",
       "published_at": "2026-11-20T10:59:46.779Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1917,7 +1917,7 @@
       "location": "Paris",
       "published_at": "2026-11-20T10:30:57.753Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -1938,7 +1938,7 @@
       "location": "Paris",
       "published_at": "2026-11-20T10:24:13.254Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -1980,7 +1980,7 @@
       "published_at": "2026-11-19T15:41:14.828Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
       "last_seen": "2026-12-18T11:33:57.801207+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "UX / UI / Design"
       ],
@@ -2001,7 +2001,7 @@
       "location": "Bordeaux",
       "published_at": "2026-11-16T16:17:15.826Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2377,7 +2377,7 @@
       "location": "Paris",
       "published_at": "2026-11-04T12:45:48.843Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2397,7 +2397,7 @@
       "location": "Paris",
       "published_at": "2026-09-28T14:19:21.269Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -2419,7 +2419,7 @@
       "location": "Paris",
       "published_at": "2026-09-18T17:09:04.333Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -2439,7 +2439,7 @@
       "location": "Paris",
       "published_at": "2026-06-04T12:51:36.958Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -2459,7 +2459,7 @@
       "location": "Paris",
       "published_at": "2026-02-13T12:45:44.156Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -2499,7 +2499,7 @@
       "location": "Paris",
       "published_at": "2026-12-04T17:52:22.864Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2518,7 +2518,7 @@
       "location": "Niort",
       "published_at": "2026-12-03T17:39:04.958Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -2537,7 +2537,7 @@
       "location": "Paris",
       "published_at": "2026-12-03T14:46:29.331Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -2595,7 +2595,7 @@
       "location": "Lyon",
       "published_at": "2026-12-01T15:43:34.417Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -2636,7 +2636,7 @@
       "location": "Nantes",
       "published_at": "2026-12-01T09:41:52.688Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -2710,7 +2710,7 @@
       "location": "Paris",
       "published_at": "2026-11-30T08:54:45.960Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2765,7 +2765,7 @@
       "location": "Bordeaux",
       "published_at": "2026-11-23T10:47:29.416Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2820,7 +2820,7 @@
       "location": "Paris",
       "published_at": "2026-11-17T15:49:00.580Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -2842,7 +2842,7 @@
       "location": "Paris",
       "published_at": "2026-11-17T15:46:33.485Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2862,7 +2862,7 @@
       "location": "Paris",
       "published_at": "2026-11-16T09:18:57.400Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -2900,7 +2900,7 @@
       "location": "Aix-en-Provence",
       "published_at": "2026-11-12T11:08:15.052Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2920,7 +2920,7 @@
       "location": "Aix-en-Provence",
       "published_at": "2026-11-12T10:57:16.159Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2939,7 +2939,7 @@
       "location": "Warsaw",
       "published_at": "2026-11-11T08:32:43.176Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2961,7 +2961,7 @@
       "location": "Madrid",
       "published_at": "2026-11-11T08:32:04.689Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -2983,7 +2983,7 @@
       "location": "Paris",
       "published_at": "2026-11-10T15:02:08.607Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3003,7 +3003,7 @@
       "location": "Houston",
       "published_at": "2026-11-06T14:50:02.823Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3024,7 +3024,7 @@
       "location": "Lille",
       "published_at": "2026-11-05T07:19:23.303Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3043,7 +3043,7 @@
       "location": "Lille",
       "published_at": "2026-11-05T07:18:55.623Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3064,7 +3064,7 @@
       "location": "Marseille",
       "published_at": "2026-11-04T15:37:48.055Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -3085,7 +3085,7 @@
       "location": "Marseille",
       "published_at": "2026-11-04T15:20:09.617Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3141,7 +3141,7 @@
       "location": "Luxembourg",
       "published_at": "2026-10-22T10:04:06.840Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3160,7 +3160,7 @@
       "location": "Luxembourg",
       "published_at": "2026-10-22T09:59:54.403Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3180,7 +3180,7 @@
       "location": "Luxembourg",
       "published_at": "2026-10-22T09:59:25.476Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3201,7 +3201,7 @@
       "location": "Aix-en-Provence",
       "published_at": "2026-10-22T07:46:03.190Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3241,7 +3241,7 @@
       "location": "Lyon",
       "published_at": "2026-10-21T06:46:12.888Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3316,7 +3316,7 @@
       "location": "Nantes",
       "published_at": "2026-10-14T11:59:31.345Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3353,7 +3353,7 @@
       "location": "Warsaw",
       "published_at": "2026-10-09T08:52:30.946Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -3376,7 +3376,7 @@
       "location": "Paris",
       "published_at": "2026-10-06T14:36:04.374Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3396,7 +3396,7 @@
       "location": "Paris",
       "published_at": "2026-10-06T08:38:46.976Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -3485,7 +3485,7 @@
       "location": "Nantes",
       "published_at": "2026-09-10T12:59:50.111Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3506,7 +3506,7 @@
       "location": "Paris",
       "published_at": "2026-09-09T08:54:04.886Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3544,7 +3544,7 @@
       "location": "Paris",
       "published_at": "2026-07-28T15:44:30.803Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3566,7 +3566,7 @@
       "location": "Paris",
       "published_at": "2026-07-25T16:14:55.474Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -3590,7 +3590,7 @@
       "location": "Paris",
       "published_at": "2026-07-10T11:59:33.054Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3669,7 +3669,7 @@
       "location": "Brussels",
       "published_at": "2026-04-29T07:04:56.306Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking",
@@ -3687,7 +3687,7 @@
       "location": "Nantes",
       "published_at": "2026-04-10T13:56:40.458Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -3704,7 +3704,7 @@
       "location": "Luxembourg",
       "published_at": "2026-04-10T12:43:25.232Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3724,7 +3724,7 @@
       "location": "Paris",
       "published_at": "2026-04-10T09:09:26.526Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -3765,7 +3765,7 @@
       "location": "Luxembourg",
       "published_at": "2026-04-01T14:09:01.212Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3784,7 +3784,7 @@
       "location": "Paris",
       "published_at": "2026-03-23T15:59:15.596Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3804,7 +3804,7 @@
       "location": "Luxembourg",
       "published_at": "2026-03-18T09:38:41.533Z",
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -3882,7 +3882,7 @@
       "location": "Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -3906,7 +3906,7 @@
       "location": "New York, NY",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -3931,7 +3931,7 @@
       "location": "Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -3957,7 +3957,7 @@
       "location": "Paris, France",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -3978,7 +3978,7 @@
       "location": "New York, NY",
       "published_at": null,
       "first_seen": "2026-12-07T12:38:33.615845+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -3999,7 +3999,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '30 Adelaide St E', 'addressLocality': 'Toronto', 'postalCode': 'M5C 3G6', 'addressCountry': 'CA', 'addressRegion': 'Canada', '@type': 'PostalAddress'}}]",
       "published_at": "2026-12-05T00:18:52+01:00",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "MarTech / CRM / GEO"
@@ -4019,7 +4019,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2022-12-01T19:13:55+01:00",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "MarTech / CRM / GEO"
@@ -4065,7 +4065,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '40 Av. des Terroirs de France', 'addressLocality': 'Paris', 'postalCode': '75012', 'addressCountry': 'FR', 'addressRegion': 'France', '@type': 'PostalAddress'}}]",
       "published_at": "2026-07-21T15:23:27+02:00",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -4086,7 +4086,7 @@
       "published_at": "2026-11-03T09:09:58+01:00",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
       "last_seen": "2026-12-18T11:33:57.801207+00:00",
-      "active": true,
+      "active": false,
       "lanes": [
         "MarTech / CRM / GEO"
       ],
@@ -4108,7 +4108,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '157 Rue Anatole France', 'addressLocality': 'Levallois-Perret', 'postalCode': '92300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2021-03-23T09:21:58+01:00",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -4127,7 +4127,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '157 Rue Anatole France', 'addressLocality': 'Levallois-Perret', 'postalCode': '92300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2023-06-09T00:00:00+02:00",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -4149,7 +4149,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '235 Rue Denis Papin, Le Tourillon Bât. C', 'addressLocality': 'Aix-en-Provence', 'postalCode': '13290', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2022-04-04T16:26:46+02:00",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "CRO",
@@ -4167,7 +4167,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '157 Rue Anatole France', 'addressLocality': 'Levallois-Perret', 'postalCode': '92300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2023-06-09T00:00:00+02:00",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -4187,7 +4187,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '157 Rue Anatole France', 'addressLocality': 'Levallois-Perret', 'postalCode': '92300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2022-10-29T22:03:29+02:00",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -4207,7 +4207,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '157 Rue Anatole France', 'addressLocality': 'Levallois-Perret', 'postalCode': '92300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2026-07-08T17:52:13+02:00",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -4230,7 +4230,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '157 Rue Anatole France', 'addressLocality': 'Levallois-Perret', 'postalCode': '92300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2026-07-08T17:52:18+02:00",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -4254,7 +4254,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '235 Rue Denis Papin, Le Tourillon Bât. C', 'addressLocality': 'Aix-en-Provence', 'postalCode': '13290', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': '400 Avenue de Roumanille - B.P. 309', 'addressLocality': 'Sophia-Antipolis', 'postalCode': '06906', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2026-07-15T13:27:48+02:00",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -4276,7 +4276,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': 'Hangar 15, Quai des Chartrons (Now Coworking)', 'addressLocality': 'Bordeaux', 'postalCode': '33300', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': \"2 Rue de l'Allier (Vacouva)\", 'addressLocality': 'Nantes', 'postalCode': '44000', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2026-08-19T12:38:30+02:00",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -4298,7 +4298,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '235 Rue Denis Papin, Le Tourillon Bât. C', 'addressLocality': 'Aix-en-Provence', 'postalCode': '13290', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}, {'@type': 'Place', 'address': {'streetAddress': '400 Avenue de Roumanille - B.P. 309', 'addressLocality': 'Sophia-Antipolis', 'postalCode': '06906', 'addressCountry': 'FR', 'addressRegion': None, '@type': 'PostalAddress'}}]",
       "published_at": "2026-09-11T15:27:08+02:00",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -4339,7 +4339,7 @@
       "location": "Paris",
       "published_at": "2026-10-08T08:55:30.868Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "MarTech / CRM / GEO"
@@ -4358,7 +4358,7 @@
       "location": "Paris",
       "published_at": "2026-09-24T07:31:48.218Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "MarTech / CRM / GEO"
@@ -4377,7 +4377,7 @@
       "location": "Paris",
       "published_at": "2026-11-10T14:14:25.506Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "MarTech / CRM / GEO"
@@ -4397,7 +4397,7 @@
       "location": "Montpellier",
       "published_at": "2026-10-22T09:43:45.185Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "MarTech / CRM / GEO"
@@ -4418,7 +4418,7 @@
       "location": "Lyon",
       "published_at": "2026-10-12T14:27:29.879Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -4435,7 +4435,7 @@
       "location": "Paris",
       "published_at": "2026-09-22T08:49:03.015Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "MarTech / CRM / GEO"
@@ -4456,7 +4456,7 @@
       "location": "Paris",
       "published_at": "2026-09-22T08:42:31.440Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "MarTech / CRM / GEO"
@@ -4475,7 +4475,7 @@
       "location": "Lyon",
       "published_at": "2026-09-10T12:39:25.403Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -4492,7 +4492,7 @@
       "location": "Bordeaux",
       "published_at": "2026-09-10T12:38:41.403Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -4509,7 +4509,7 @@
       "location": "Nantes",
       "published_at": "2026-09-10T12:38:08.071Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -4526,7 +4526,7 @@
       "location": "Toulouse",
       "published_at": "2026-09-10T12:37:18.608Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -4543,7 +4543,7 @@
       "location": "Lille",
       "published_at": "2026-09-10T12:36:54.916Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -4560,7 +4560,7 @@
       "location": "Paris",
       "published_at": "2026-09-10T12:34:40.166Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -4577,7 +4577,7 @@
       "location": "Lyon",
       "published_at": "2026-08-13T08:56:04.741Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -4594,7 +4594,7 @@
       "location": "Paris",
       "published_at": "2026-07-27T12:10:28.301Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -4611,7 +4611,7 @@
       "location": "Paris",
       "published_at": "2026-07-27T12:07:56.326Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -4631,7 +4631,7 @@
       "location": "Lyon",
       "published_at": "2026-07-24T12:52:27.487Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -4651,7 +4651,7 @@
       "location": "Toulouse",
       "published_at": "2026-07-02T12:50:25.770Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "MarTech / CRM / GEO"
@@ -4670,7 +4670,7 @@
       "location": "Nantes",
       "published_at": "2026-06-23T15:05:50.075Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "CRO"
@@ -4687,7 +4687,7 @@
       "location": "Montpellier",
       "published_at": "2026-05-18T13:01:40.424Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "MarTech / CRM / GEO"
@@ -4706,7 +4706,7 @@
       "location": "Paris",
       "published_at": "2026-04-09T12:13:25.407Z",
       "first_seen": "2026-12-07T14:28:55.652201+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "MarTech / CRM / GEO"
@@ -4727,7 +4727,7 @@
       "location": "Paris",
       "published_at": "2026-12-08T16:24:31.902Z",
       "first_seen": "2026-12-08T17:05:47.064291+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -4750,7 +4750,7 @@
       "location": "Paris",
       "published_at": "2026-12-08T10:32:28.858Z",
       "first_seen": "2026-12-08T17:05:47.064291+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -4788,7 +4788,7 @@
       "location": "Paris",
       "published_at": "2026-12-07T15:58:15.891Z",
       "first_seen": "2026-12-08T17:05:47.064291+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -4809,7 +4809,7 @@
       "location": "Paris",
       "published_at": "2026-12-07T15:54:09.393Z",
       "first_seen": "2026-12-08T17:05:47.064291+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -4826,7 +4826,7 @@
       "location": "Paris",
       "published_at": "2026-12-07T15:53:20.075Z",
       "first_seen": "2026-12-08T17:05:47.064291+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -4911,7 +4911,7 @@
       "location": "Paris",
       "published_at": "2026-12-10T15:57:14.716Z",
       "first_seen": "2026-12-10T21:15:49.972856+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "MarTech / CRM / GEO"
@@ -4932,7 +4932,7 @@
       "location": "Paris",
       "published_at": "2026-12-10T14:29:06.752Z",
       "first_seen": "2026-12-10T21:15:49.972856+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "MarTech / CRM / GEO"
@@ -4952,7 +4952,7 @@
       "location": "Madrid",
       "published_at": "2026-12-10T15:37:14.881Z",
       "first_seen": "2026-12-10T21:15:49.972856+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -4975,7 +4975,7 @@
       "location": "New York, NY",
       "published_at": null,
       "first_seen": "2026-12-10T21:15:49.972856+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -4996,7 +4996,7 @@
       "location": "Paris, France",
       "published_at": null,
       "first_seen": "2026-12-10T21:15:49.972856+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -5017,7 +5017,7 @@
       "location": "Paris, France",
       "published_at": null,
       "first_seen": "2026-12-10T21:15:49.972856+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -5038,7 +5038,7 @@
       "location": "New York, NY",
       "published_at": null,
       "first_seen": "2026-12-10T21:15:49.972856+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -5059,7 +5059,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': 'Calle de Rufino González', 'addressLocality': 'Madrid', 'postalCode': None, 'addressCountry': 'ES', 'addressRegion': 'España', '@type': 'PostalAddress'}}]",
       "published_at": "2026-12-10T09:48:39+01:00",
       "first_seen": "2026-12-11T22:19:19.077662+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "MarTech / CRM / GEO"
@@ -5102,7 +5102,7 @@
       "location": "Paris",
       "published_at": "2026-12-14T09:40:41.883Z",
       "first_seen": "2026-12-14T23:14:09.281397+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -5122,7 +5122,7 @@
       "location": "Paris",
       "published_at": "2026-12-14T09:35:41.503Z",
       "first_seen": "2026-12-14T23:14:09.281397+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -5142,7 +5142,7 @@
       "location": "Paris",
       "published_at": "2026-12-14T09:31:52.867Z",
       "first_seen": "2026-12-14T23:14:09.281397+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "MarTech / CRM / GEO"
@@ -5161,7 +5161,7 @@
       "location": "Paris",
       "published_at": "2026-12-14T09:17:21.728Z",
       "first_seen": "2026-12-14T23:14:09.281397+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -5183,7 +5183,7 @@
       "location": "Paris",
       "published_at": "2026-12-14T09:14:17.426Z",
       "first_seen": "2026-12-14T23:14:09.281397+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "MarTech / CRM / GEO"
@@ -5202,7 +5202,7 @@
       "location": "Paris",
       "published_at": "2026-12-14T09:59:34.302Z",
       "first_seen": "2026-12-14T23:14:09.281397+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -5223,7 +5223,7 @@
       "location": "Paris",
       "published_at": "2026-12-14T08:58:23.792Z",
       "first_seen": "2026-12-14T23:14:09.281397+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -5240,7 +5240,7 @@
       "location": "Geneva",
       "published_at": "2026-12-15",
       "first_seen": "2026-12-16T01:28:44.290355+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -5257,7 +5257,7 @@
       "location": "Hong Kong",
       "published_at": "2026-12-16",
       "first_seen": "2026-12-16T16:16:19.134602+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -5274,7 +5274,7 @@
       "location": "Paris",
       "published_at": "2026-12-16T13:55:03.862Z",
       "first_seen": "2026-12-16T16:16:19.134602+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -5294,7 +5294,7 @@
       "location": "Clermont-Ferrand",
       "published_at": "2026-12-16T10:33:30.998Z",
       "first_seen": "2026-12-16T16:16:19.134602+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -5316,7 +5316,7 @@
       "location": "Lausanne",
       "published_at": "2026-12-16T08:55:18.871Z",
       "first_seen": "2026-12-16T16:16:19.134602+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -5337,7 +5337,7 @@
       "location": "Lyon",
       "published_at": "2026-12-16T16:16:56.220Z",
       "first_seen": "2026-12-17T11:52:49.668091+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "UX / UI / Design"
@@ -5359,7 +5359,7 @@
       "location": "Bordeaux",
       "published_at": "2026-12-17T09:58:26.786Z",
       "first_seen": "2026-12-17T11:52:49.668091+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -5384,7 +5384,7 @@
       "location": "Geneva",
       "published_at": "2026-12-17T09:09:54.171Z",
       "first_seen": "2026-12-17T11:52:49.668091+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -5404,7 +5404,7 @@
       "location": "[{'@type': 'Place', 'address': {'streetAddress': '30 Adelaide St E', 'addressLocality': 'Toronto', 'postalCode': 'M5C 3G6', 'addressCountry': 'CA', 'addressRegion': 'Canada', '@type': 'PostalAddress'}}]",
       "published_at": "2026-12-17T18:35:45+01:00",
       "first_seen": "2026-12-18T11:33:57.801207+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Analytics / Tracking"
@@ -5438,7 +5438,7 @@
       "location": "Bordeaux",
       "published_at": "2026-12-18T09:57:32.121Z",
       "first_seen": "2026-12-18T11:33:57.801207+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -5455,7 +5455,7 @@
       "location": "Lille",
       "published_at": "2026-12-17T16:47:39.384Z",
       "first_seen": "2026-12-18T11:33:57.801207+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Product"
@@ -5472,7 +5472,7 @@
       "location": "Lyon",
       "published_at": "2026-12-18T09:08:49.452Z",
       "first_seen": "2026-12-18T11:33:57.801207+00:00",
-      "last_seen": "2026-12-18T11:33:57.801207+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
       "active": true,
       "lanes": [
         "Data / IA"
@@ -5486,6 +5486,44 @@
       ],
       "description_available": true,
       "description_excerpt": "Talan est un groupe international de conseil en transformation et en innovation par la technologie, créé en 2002. Nos 6000 consultants et consultants partagent à travers le monde l"
+    },
+    {
+      "id": "NEXTON:744000167934760",
+      "company": "NEXTON",
+      "title": "Product Owner Data & IA Senior H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000167934760",
+      "location": "Paris",
+      "published_at": "2026-12-18T17:03:22.127Z",
+      "first_seen": "2026-12-19T10:57:50.064969+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
+      "active": true,
+      "lanes": [
+        "Product"
+      ],
+      "skills": [],
+      "description_available": true,
+      "description_excerpt": "Qui sommes-nous ? Rejoindre NEXTON, c'est intégrer une entreprise où convergent l'esprit d'un cabinet de conseil, la créativité d'une Factory et la dynamique d'une ESN ! Grâce à no"
+    },
+    {
+      "id": "NEXTON:744000167924042",
+      "company": "NEXTON",
+      "title": "Support Engineer CRM / IT Production Expert Marketing H/F",
+      "url": "https://jobs.smartrecruiters.com/NEXTON/744000167924042",
+      "location": "Lille",
+      "published_at": "2026-12-18T16:11:21.780Z",
+      "first_seen": "2026-12-19T10:57:50.064969+00:00",
+      "last_seen": "2026-12-19T10:57:50.064969+00:00",
+      "active": true,
+      "lanes": [
+        "MarTech / CRM / GEO"
+      ],
+      "skills": [
+        "MarTech",
+        "CRM",
+        "SQL"
+      ],
+      "description_available": true,
+      "description_excerpt": "Qui sommes-nous ? Rejoindre NEXTON, c'est intégrer une entreprise où convergent l'esprit d'un cabinet de conseil, la créativité d'une Factory et la dynamique d'une ESN ! Grâce à no"
     }
   ]
 }

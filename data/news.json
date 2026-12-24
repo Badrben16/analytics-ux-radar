@@ -1,9 +1,9 @@
 {
   "source_status": {
     "official-watch": {
-      "ok": 80,
-      "errors": 2,
-      "last_success": "2026-12-23T13:53:28.889882+00:00"
+      "ok": 82,
+      "errors": 0,
+      "last_success": "2026-12-24T13:57:21.768301+00:00"
     },
     "reddit": {
       "ok": 0,
@@ -13,11 +13,11 @@
     "github-release": {
       "ok": 6,
       "errors": 0,
-      "last_success": "2026-12-23T13:53:30.439016+00:00"
+      "last_success": "2026-12-24T13:57:23.504232+00:00"
     }
   },
-  "generated_at": "2026-12-23T13:53:30.443688+00:00",
-  "count": 216,
+  "generated_at": "2026-12-24T13:57:23.509351+00:00",
+  "count": 226,
   "items": [
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra - OpenAI",
@@ -102,6 +102,28 @@
       "score": 5
     },
     {
+      "title": "Every PostHog product ranked by how long it survives a horror movie - PostHog",
+      "summary": "Every PostHog product ranked by how long it survives a horror movie PostHog",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NR3hDemF5RXkxRl9PZEpZR21KQW1VYU5IeTMxTU0zazViSzR4cHY5YzlxQTh4NmtmU1ZqZlVBdEdtWUd3VE9haVFoV3ZUUFVWWGFkclJlSTA?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "source": "PostHog",
+      "watch": "PostHog",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "PostHog · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "posthog"
+        ]
+      },
+      "categories": [
+        "Convergence",
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
       "title": "How Small Businesses Can Use AI Analytics to Drive Growth - Contentsquare",
       "summary": "How Small Businesses Can Use AI Analytics to Drive Growth Contentsquare",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LODB1X19VY01oc1plZzJYUnk4emZNRXA4RXRvR2tuUHVWTENqU2h6T0dXRnFyc3F2by1qM0ROSEhHV3FvdTZtZGZwc3hTVzdRaE9uRWxjczdDd0JQYVN2NlpRaXhDaFhIbkQ5VjNmNzhXMUk?oc=5",
@@ -171,7 +193,7 @@
       "summary": "Voice of Customer: On-Site Surveys & Feedback air360.io",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBacUtCYm1aSGctWDVzSkREZzBBemFFSEVCN1ZJc1RXaTJxYVBBMklLckZUcF9naGlzazZUYWttWWUxblRnYUFiVE8xWHNZeEp4REpLUklPeldKLUhGYzZCLVVn?oc=5",
       "domain": "news.google.com",
-      "published_at": "2026-12-22T01:26:52+00:00",
+      "published_at": "2026-12-22T01:26:53+00:00",
       "source": "air360.io",
       "watch": "Air360",
       "source_type": "official-watch",
@@ -190,6 +212,27 @@
         "Convergence"
       ],
       "score": 4
+    },
+    {
+      "title": "Voix du client - air360.io",
+      "summary": "Voix du client air360.io",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DNkU0cW5zcDBVekl5UzB4SFpWX2RXR3UzcXp1amQ2aVQ2Tm1vYlhfYUxlOUdZVE0xMWt3Ylc1NkR0YVRSRWczYVl6TlZWZjFMOEhlZHZRazY1QmQzbHlydnJ3?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-22T01:26:52+00:00",
+      "source": "air360.io",
+      "watch": "Air360",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Air360 · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "air360"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
     },
     {
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3 - OpenAI",
@@ -247,6 +290,23 @@
       "score": 2
     },
     {
+      "title": "Speech is the next major frontier for UX and design | by Michael J. Fordham | Dec, 2026 - UX Collective",
+      "summary": "Speech is the next major frontier for UX and design | by Michael J. Fordham | Dec, 2026 UX Collective",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNREhSUVpPeWRqaGdPNEE1NEhWeVFRZFNpU1k1Q2ZLSXhTWmxPYXdKMTYzVHlmeVhfakRwSG9vX1JJYW9qQ3RXT3RKT3FfSEhwNTRLQWFGUndycEVueS1vVVZ0SXhkWmRMQjZobzVTNUFaLXgzMnJ5RTFFWWdfNGhiQ1ZSUWNPMzBDOERVWQ?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-21T07:55:54+00:00",
+      "source": "UX Collective",
+      "watch": "UX Collective",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "UX Collective · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 2
+    },
+    {
       "title": "Matomo · 6.2.0-alpha.20261221030623",
       "summary": "## Matomo 6.2.0-alpha.20261221030623 (Pre-release) We recommend to read [this FAQ](https://matomo.org/faq/how-to-update/faq_159/) before using a pre-release in a production environment. Please use the attached archives for installing or updating Matomo. The source code download is only meant for developers and will require extra work to install it. - Latest stable production release can be found at https://matomo.org/download/ ([learn more](https://matomo.org/docs/installation/)) (recommended) - Beta and Release Candidate releases can be found at https://builds.matomo.org/ ([learn more](https://matomo.org/faq/how-to-update/faq_159/))",
       "url": "https://github.com/matomo-org/matomo/releases/tag/6.2.0-alpha.20261221030623",
@@ -266,6 +326,23 @@
         "Web Analytics"
       ],
       "score": 3
+    },
+    {
+      "title": "The rules we cite but never read. Seven items, three clicks, and a 1948… | by Takuma Kakehi | Dec, 2026 - UX Collective",
+      "summary": "The rules we cite but never read. Seven items, three clicks, and a 1948… | by Takuma Kakehi | Dec, 2026 UX Collective",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45ZEVKV3BUY0FEdWNzT1o3UU0xOXJhazZOUEYwbE5Bc1FzdUE3TnZOTlQ1NktOQzhYTFhCTVlqWl9HTXRuTXNtVUNBVjdJR1RabDNJV0JBUjJsaVE3VGItc3VxOUFEM3NCdW5VQ3FJNFdmQkE?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-20T10:44:23+00:00",
+      "source": "UX Collective",
+      "watch": "UX Collective",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "UX Collective · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 2
     },
     {
       "title": "Lighthouse · v13.9.1",
@@ -320,40 +397,6 @@
       "source_type": "official-watch",
       "lane": "UX / UI",
       "query": "Nielsen Norman Group · source surveillée",
-      "lane_matches": {},
-      "categories": [
-        "UX / UI"
-      ],
-      "score": 2
-    },
-    {
-      "title": "Deep research - Resource - OpenAI Academy",
-      "summary": "Deep research - Resource OpenAI Academy",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNENzNUpXN2FlU3lncDRGT3BGZVpUbEF0VG9YYnQ5VXFGb3psaW91VjFIQTdxWjlBQk5USEtJMGZSVUl1Zm9TRWo3WnFoczRRY1hvQ2plektJbV9sbVVfdUQtWUljLXd6UHF1dmkzNXBFUG5mYVV5ajY5Y0RXS1I2OThyalJmZWs?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "source": "OpenAI Academy",
-      "watch": "OpenAI Search",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "OpenAI Search · source surveillée",
-      "lane_matches": {},
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 2
-    },
-    {
-      "title": "The “jigglenomics” of GTA VI. The unique competencies of Scotland in… | by N. Dozome | Dec, 2026 - UX Collective",
-      "summary": "The “jigglenomics” of GTA VI. The unique competencies of Scotland in… | by N. Dozome | Dec, 2026 UX Collective",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2SnVTLTVRTnlRd0xVR2NvbGhRNmJubTU2Y0YxTkFnSV9RN0p2M3g0UjkxdkkxdmZtbkxXRlZWalg5SE5zOGlYZFNacENMczEyNkdzbjZSMHFXVHJkSU51Y29MamczVG8tNkdB?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-12-17T22:06:20+00:00",
-      "source": "UX Collective",
-      "watch": "UX Collective",
-      "source_type": "official-watch",
-      "lane": "UX / UI",
-      "query": "UX Collective · source surveillée",
       "lane_matches": {},
       "categories": [
         "UX / UI"
@@ -504,23 +547,6 @@
       "score": 3
     },
     {
-      "title": "The safe AI choice means paying a premium to fall behind | by Dan Maccarone | Dec, 2026 - UX Collective",
-      "summary": "The safe AI choice means paying a premium to fall behind | by Dan Maccarone | Dec, 2026 UX Collective",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnhwMmd1MWs0OXo2VHZpNFlJRlJlMmp2eGt3eldoQXFkdU5PM0owQmVzSjIzMG5zT1RLX3FDeHlnajdhN2xtazBSU2Q4NWJrVmdXNDlxVmM0RXg3ck1kYjJsdzZpN2daRHotN2hucW1mQ1lndXFPeVhweVNOZGlxMmExeWJBTW9VYm5sWFNGLVJrNnc?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-12-16T14:03:01+00:00",
-      "source": "UX Collective",
-      "watch": "UX Collective",
-      "source_type": "official-watch",
-      "lane": "UX / UI",
-      "query": "UX Collective · source surveillée",
-      "lane_matches": {},
-      "categories": [
-        "UX / UI"
-      ],
-      "score": 2
-    },
-    {
       "title": "9 Updates That Change How You Work With the Figma Agent - Figma",
       "summary": "9 Updates That Change How You Work With the Figma Agent Figma",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xTms1ampDWUVaR2drMm1kVUJZb09yS3RBa0hxdnhNN05EOV84dUtwV3VrdlpPek5GWUN2a1FUM1VMNmctOGl5S3Jwb3lhbnFXTlB4LU9RSW5icjhqLXc?oc=5",
@@ -542,23 +568,6 @@
       "score": 3
     },
     {
-      "title": "Keeping a conversation honest. I built an AI to remember a Yale… | by Maurizio Santamicone | Dec, 2026 - UX Collective",
-      "summary": "Keeping a conversation honest. I built an AI to remember a Yale… | by Maurizio Santamicone | Dec, 2026 UX Collective",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rMllhODBxMTlrQXlkWHppb2U5bkk2Y2Iwd1JobW1aaTR0RkxLODdPYjUxczZyakRtN2pQb3B4LXd0VmxseEJjbTJoQTFGQUxiVENZZzNBYXYyNGJLeGxMVG5ZNUxMRVdzV2drSW9KWQ?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-12-15T12:04:16+00:00",
-      "source": "UX Collective",
-      "watch": "UX Collective",
-      "source_type": "official-watch",
-      "lane": "UX / UI",
-      "query": "UX Collective · source surveillée",
-      "lane_matches": {},
-      "categories": [
-        "UX / UI"
-      ],
-      "score": 2
-    },
-    {
       "title": "Human-in-the-loop AI needs more than an “Approve” button | by Arin Bhowmick | Dec, 2026 - UX Collective",
       "summary": "Human-in-the-loop AI needs more than an “Approve” button | by Arin Bhowmick | Dec, 2026 UX Collective",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUkVTUzdwSnB5UktCTlhjQjhqQWphVDM0NmdSdVFmdHExWFRNREt1cUpSMlJmajRmQU5RY2dtTDVfSGFuX09YNjROLW5wXzFaT2lwWnIzN25qMG9oamZUdGtnSEs3cUVfY2UxWFdoUUpYZUV5WkNsOWg1Qi1zUWliMlVlQS00bi1PSzZTMkJjVlA?oc=5",
@@ -574,6 +583,27 @@
         "UX / UI"
       ],
       "score": 2
+    },
+    {
+      "title": "Recover administrator access to an existing GA4 property without a Google Ads account. - Google Help",
+      "summary": "Recover administrator access to an existing GA4 property without a Google Ads account. Google Help",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb000N3daMEpncE5mczlkMkg4ck5qclFuWTFaMzZYQmdIRWY5dTBKSG9id0U1QXp4NndDZVNCUDN6N2NyV1NLUXBhdi1VUFZhVER1ZTU1U25xbktEVGV1MVhfOWNuWTFvS3ROUEdUV2hIWUFlY1RTSGdDV3E4dVRDam9ZWXppQTNublBrMXJ4WmVDU3ZJUmxaMmo0by1aclI2MzUwUlluZE9DeTdoZzE2RVNmTDc0REtmT3ZZUHpLTTBSM2RfNUxtTjl2UEY1TkQ1ZkRDemdkN3UyMWtaelE?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-14T15:28:14+00:00",
+      "source": "Google Help",
+      "watch": "Google Analytics Help",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Google Analytics Help · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "ga4"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
     },
     {
       "title": "Entity-based GEO strategy: Get AI to recognize your brand - Semrush",
@@ -631,6 +661,23 @@
       "score": 2
     },
     {
+      "title": "Every blocker is a tool you haven’t built yet - UX Collective",
+      "summary": "Every blocker is a tool you haven’t built yet UX Collective",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZUlTUmFnX1hDcDZMeUwwMWtNSWhvZ081Y0J3c0RPR3ctaFJHNHgtU0JrQk5KVi1HTzBLbTVxdk5LMmhHbUZnTTJqNDRpbjJ4Wk1iajBfVmxwbS1hdDF6eng3QzVXQXZZWVNQTzB3MGNoaW1OVmdTZzRNbFBMSEw2NzRlRQ?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-13T00:33:55+00:00",
+      "source": "UX Collective",
+      "watch": "UX Collective",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "UX Collective · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 2
+    },
+    {
       "title": "What is LLM traffic? - Contentsquare",
       "summary": "What is LLM traffic? Contentsquare",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vekhxT1piTHhLajJRNTNTcFBLeFlqUTlNSnNQMFI0cnptS2t2azltMjVFcm1RSG5hb0tjZnNPdkR1YTdtcW9pMnY2aXBIVFd6d1hlVFM3TG95QVU?oc=5",
@@ -653,28 +700,6 @@
       "score": 3
     },
     {
-      "title": "GA4 cross-domain tracking: _gl parameter not appended from Squarespace to Flodesk - Google Help",
-      "summary": "GA4 cross-domain tracking: _gl parameter not appended from Squarespace to Flodesk Google Help",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMl9tYUJjcXdQLTR0NWxMVG1neUtibjZIenBMeHNIT3BzYk15bmlXOWxGVjh2NW9CSDNRWlhuTVhBTzMza0FmN1NiSnNUSUd4ZzlHVEd6VXZJZHk5QUduNTdpM3YzQ1BGNjFaTjNFYkt5YlZyd3E3WC03SkZCQTluM0lZQUQxTTlrdldIRG1zS0I5LWpEejZ3UEZvYTQ0ZERBa0hBLVVvdlJOY1JhcDdvY1JmODZGN2Q5cWpJcmN1RlplaWFYdWNmOGxnakZydm1aV1c0TC1QZHl5dw?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-12-10T21:33:55+00:00",
-      "source": "Google Help",
-      "watch": "Google Analytics Help",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Google Analytics Help · source surveillée",
-      "lane_matches": {
-        "Web Analytics": [
-          "ga4",
-          "tracking"
-        ]
-      },
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 3
-    },
-    {
       "title": "AI won’t tell you what you need to hear. Your idea sucks. - UX Collective",
       "summary": "AI won’t tell you what you need to hear. Your idea sucks. UX Collective",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTW1lMnRuUzlWOF9rZHNlRHZLanJob3dpZWFTT2M1eGplM2RkOHE5Tkl4WUNGZ0wwVVVtRDBfX0ZOdlN2NUc0Y0UyQ2k1N2MtMmQtX1JxUWdPbEhOR29DMlpvUXJQNWlPbGItRllHLVNaOEJUNGtzQVlEMGpWWTBfM2tiWnJ1OGlyd2l5R3k1VXE?oc=5",
@@ -692,6 +717,28 @@
       "score": 2
     },
     {
+      "title": "GA4 cross-domain tracking: _gl parameter not appended from Squarespace to Flodesk - Google Help",
+      "summary": "GA4 cross-domain tracking: _gl parameter not appended from Squarespace to Flodesk Google Help",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUzJ1aHJJZFNha21ic29ZeU9oenQwcmttVGxiakcxeGdoaU0xTlk0blI0aWIyRERXbHk1a084TWVfTGRHdS13YnBUd1FnWHpoNmRlMGlFQWVHZDhHODJHVExtSWlBcHRsMGY5ZG1JTDdzNGRxeUdUTXJyOEdTTGlaMXZSeGU2eVJ2djF3UE1FeGRnbjlyeUtwTUxNRTh5S05naXhxa0REaE9sR0ZoeGVoV2ZBeE9HNG9qRlB6aW01OV9CRTJLT2M3N0JKd0ctdmVMcU1jUGFn?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "source": "Google Help",
+      "watch": "Google Analytics Help",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Google Analytics Help · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "ga4",
+          "tracking"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
       "title": "Google Analytics 4 is not tracking my website - Google Help",
       "summary": "Google Analytics 4 is not tracking my website Google Help",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdzhHdVFWMTVVSHZOZ0pSVkJvTlBzNXNLRVBpOXBYN2YzMmYzZG5FN290SEFzRmhJbEcyaGpjcUVZbE5pcjkteUFjeDdTbk5reDU0WEVSR0htUkNuS0FIcF9OaGh1Vkp0eVJ0a004U014V2ptVHNpRU9UYzZxY2M1WUFsWE9MMU00NGNid25SRGkyT2p3T1NDY05iWkYyeHpSMTRJdkZwb0Q?oc=5",
@@ -706,6 +753,27 @@
         "Web Analytics": [
           "google analytics",
           "tracking"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Measurement Protocol purchases with valid client_id and session_id land in \"(unassigned import)\" - Google Help",
+      "summary": "Measurement Protocol purchases with valid client_id and session_id land in \"(unassigned import)\" Google Help",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONm9MaWhNY29uQ2VGNDV4bjlNR1pQYU9DMEJtb3Z0T3lhNHpHY040S3VlLU9weTJUd0dZSy1wTk8wdHI0c1F5ZDk0d2F6czVBRHhBNGRVYkQza2JlcDZUZHYtbnZJbzVEQllxZzRERVBLdnVVVXNENW9UeVlfMkZjN3R1aWJGMDItVU5fdGJpSF9Pa1J5QWtDQ2VYcXFjMHpVTUxYaUxqelM4N0pLWmpNcENVZnViUkFXQ0s3NVZmWWpyYkxzY1NqNG5QUzh3ZzI3LWlpWUxRUi1VcTQ2TTNnMkZGX2dGWlE?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "source": "Google Help",
+      "watch": "Google Analytics Help",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Google Analytics Help · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "measurement"
         ]
       },
       "categories": [
@@ -1075,9 +1143,9 @@
       "score": 3
     },
     {
-      "title": "UX Research Cheat Sheet - Nielsen Norman Group",
-      "summary": "UX Research Cheat Sheet Nielsen Norman Group",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvYWhuR2M3b09ZWS1UV2tkcjZzdTF4Z0JBdGxLRzg2djRiTHBWT1VyaDF3dU0wcGJvUTlUYW5UanpfOVEyTXdMa0d5S2NhOFlVYlcxY2Y1X1huZkV0MkVwUW4xVUhWWGFH?oc=5",
+      "title": "Design Systems 101 - Nielsen Norman Group",
+      "summary": "Design Systems 101 Nielsen Norman Group",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tSGpqUDJRYWFDV0dKV0tlOG5fMExjeXdmakJ0TmVfckUybWFnbTdMRjBvcElMcVVjZG9Vb1RRcFFLekctT2RQeVV6U3l3UWhTamdUNF9WSmRHWTlEQVNHdFpR?oc=5",
       "domain": "news.google.com",
       "published_at": "2026-12-04T08:00:00+00:00",
       "source": "Nielsen Norman Group",
@@ -1087,7 +1155,7 @@
       "query": "Nielsen Norman Group · source surveillée",
       "lane_matches": {
         "UX / UI": [
-          "ux research"
+          "design system"
         ]
       },
       "categories": [
@@ -1133,6 +1201,23 @@
         "UX / UI"
       ],
       "score": 3
+    },
+    {
+      "title": "Data Model Structure | Analytics - Piano.io",
+      "summary": "Data Model Structure | Analytics Piano.io",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ha25qRHZ1ZTg4Q2pUM0JRWlh5RGdKNUJINFJ1S0QzRlB4V3QwZEdmU1pMTzBmVTV3TF9pZnVwUERmQTdMSFgxRFVyckwxSlpuM25DQ3RlTlFjQzdjTVplcHprZk9xRW51?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "source": "Piano.io",
+      "watch": "Piano Analytics",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Piano Analytics · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 2
     },
     {
       "title": "IA et Go-to-Market B2B : offre, canaux, marges - Converteo",
@@ -1363,23 +1448,64 @@
       "score": 3
     },
     {
-      "title": "PostHog EU hosting, data residency, and GDPR - PostHog",
-      "summary": "PostHog EU hosting, data residency, and GDPR PostHog",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQQnpKZUdBc2lxMWRYVndpdGtYT0lEbC1rMDVlcmhaLXExZHNiQnl6R0Q3enNLUkhqbzVHUTNUYXpBQmJEUzNiaGE2VDhDcGttc0pB?oc=5",
+      "title": "Australia is one of Figma’s most collaborative and AI-forward markets - Figma",
+      "summary": "Australia is one of Figma’s most collaborative and AI-forward markets Figma",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zLTJrdkZvd0xncE14UW5JRmZtLUVnMjlvU2dpWDNRNHJ3NFJ3S3ZpejZEclVKOWt3N0Q5VTFTaUF6Sk1VSy1EQVJ2dk5YcmhKcVdjQ3Vqa1hlRGFWc05RREJTQkxOSlFIWGVfVVo0dFFLbjNCd3ZZ?oc=5",
       "domain": "news.google.com",
-      "published_at": "2026-11-30T08:00:00+00:00",
-      "source": "PostHog",
-      "watch": "PostHog",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "source": "Figma",
+      "watch": "Figma",
       "source_type": "official-watch",
-      "lane": "Convergence",
-      "query": "PostHog · source surveillée",
+      "lane": "UX / UI",
+      "query": "Figma · source surveillée",
       "lane_matches": {
-        "Web Analytics": [
-          "posthog"
+        "UX / UI": [
+          "figma"
         ]
       },
       "categories": [
-        "Convergence",
+        "UX / UI"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Reddit strategy for AI visibility: What's changed for 2027? - Semrush",
+      "summary": "Reddit strategy for AI visibility: What's changed for 2027? Semrush",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fLXppRXlidWtzZk9wMXZhd0hTaVJwelpMREVJTW9GcXNROU95dGpDOFBPQkZfcXpqeHphZ0syYXFPbHF5bmhZeDQ2Q25Mc1dVakZEVVk1MTFnaV9MQ3d6ckZuZHdIY3UxMi13MkUwNzg?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-30T15:50:21+00:00",
+      "source": "Semrush",
+      "watch": "Semrush AI Search",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Semrush AI Search · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "ai visibility"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Agentic AI Readiness: A 5-Pillar Framework - Contentsquare",
+      "summary": "Agentic AI Readiness: A 5-Pillar Framework Contentsquare",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mRVVpa0dBRUlraEM0dVEwTXpWLTlFSzZyeWhJY3Z4bFlpaTVfcFM4Y1l1cV9keFFIcHRUQll6dldZNGU2VTRzeG1Wc2JTc1VIZEgwODdjREFwNU9NRG5nUmNQNUFuaURJa1lpdQ?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-29T23:00:00+00:00",
+      "source": "Contentsquare",
+      "watch": "Contentsquare",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Contentsquare · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "contentsquare"
+        ]
+      },
+      "categories": [
         "Web Analytics"
       ],
       "score": 3
@@ -1458,6 +1584,40 @@
       "score": 2
     },
     {
+      "title": "Product tour | Analytics - Piano.io",
+      "summary": "Product tour | Analytics Piano.io",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yc05ta0RsU09MMFFXS1pDdFl5Y1ROMXBROGJkNTVJQkNaaE1peW5WdHVWTllrV0dpMThDVndIdDNpSzVabFBVVmZ6MkNoLXlKTDNUdW84QVIzZVEzZUU1aVllNkFxYk45b1ozRTlSa0NoYlFY?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-26T08:00:00+00:00",
+      "source": "Piano.io",
+      "watch": "Piano Analytics",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Piano Analytics · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 2
+    },
+    {
+      "title": "Acculturation IA : préparer vos équipes avant de déployer - Converteo",
+      "summary": "Acculturation IA : préparer vos équipes avant de déployer Converteo",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MRUVkXzZxX1VKYXhYS0FWME5JUkJrQ2pqVzd3RndyQXlObk12eC1jS0hHa2xPOUdFZnpBX25OTWl0N2hlWmlEb1VjVkluSnNYWjg0NElDM0RHcDNLQ1NzNlhR?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-26T08:00:00+00:00",
+      "source": "Converteo",
+      "watch": "Converteo",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Converteo · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 2
+    },
+    {
       "title": "Funnel Drop-Off Revenue Cost: How to Calculate It (+ Example) - Contentsquare",
       "summary": "Funnel Drop-Off Revenue Cost: How to Calculate It (+ Example) Contentsquare",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DWDl5RzU2SEtLSVlrYTRRckdxcjU3cmd6Qy1WYVVTcFFSdnFGWW5YN3dCZVRoRXQzWUQxOXRpXzlJR0MzMG83SGJOeWQybnMxTHliS1FOTmp1OWN1YzJPbnk3RDlWUzhpWDZ3cw?oc=5",
@@ -1522,31 +1682,6 @@
       "score": 3
     },
     {
-      "title": "Benchmark Statistics 2026: 61 Digital Experience Metrics - Contentsquare",
-      "summary": "Benchmark Statistics 2026: 61 Digital Experience Metrics Contentsquare",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdXFGamZrbVI5Y04yUktWMktlZXU3ZXgxOWFFYmdMOUhEM3ZjbHhMZWNKZHEwSjVPSlFFY3lRSEFuTUVUWFE1VDVQdmk1Mmh5QUMtQWNidUhUZXZZVWdqTU53T1hpQ3MxSzRIQ2daMDRxYjVqYU96R3dzZXU5ZkNqTzZ3?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-11-24T08:00:00+00:00",
-      "source": "Contentsquare",
-      "watch": "Contentsquare",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Contentsquare · source surveillée",
-      "lane_matches": {
-        "Web Analytics": [
-          "contentsquare"
-        ],
-        "Convergence": [
-          "digital experience"
-        ]
-      },
-      "categories": [
-        "Web Analytics",
-        "Convergence"
-      ],
-      "score": 4
-    },
-    {
       "title": "Security concern: ChatGPT and Codex are citing unofficial GitHub mirrors as authoritative sources - OpenAI Developer Community",
       "summary": "Security concern: ChatGPT and Codex are citing unofficial GitHub mirrors as authoritative sources OpenAI Developer Community",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUkJTbW1EVTA3Ym1xVXVucFVIdC1VRzc1bXRqM1I5QXZxV0o1T2twYVpoVlFjaDZBdkZiQmpWbUdveE5tWHNwSzZ3UC1VaEJiUnJLejNfZFltMmNVQ0YzUUNnaDJvWVl6aEU4dzlIN283LUJ3cE1kbnBtZGprdWgzYkhZUWJYY0Y3WlhHRnREaHhGSlA4d0Q0dnp1Y29fRVRXVDNDcVVOdms3Y05kbnR5cl9kMy1SZDRoZHJFNmh0eGZaaU95N1VVTTRObEFxR01u?oc=5",
@@ -1557,23 +1692,6 @@
       "source_type": "official-watch",
       "lane": "Web Analytics",
       "query": "OpenAI Search · source surveillée",
-      "lane_matches": {},
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 2
-    },
-    {
-      "title": "Black Friday : l'IA dans le parcours d'achat - Converteo",
-      "summary": "Black Friday : l'IA dans le parcours d'achat Converteo",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16NjhrcXgzU1NIRkxBMkpuQlRUSFBIc01nTFlZenpqNEhkSnduaHhKM3RGWXllYzlSeVBYM2ZJTjQ5SnJDYWtvRGV3b3RJWDZCSlZ2MUVqVVdfLV93aENoTHRvNHFUNHdUT2c?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-11-24T08:00:00+00:00",
-      "source": "Converteo",
-      "watch": "Converteo",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Converteo · source surveillée",
       "lane_matches": {},
       "categories": [
         "Web Analytics"
@@ -1598,6 +1716,31 @@
       "score": 2
     },
     {
+      "title": "Upgrade from Adobe Analytics to Customer Journey Analytics - Adobe Experience League",
+      "summary": "Upgrade from Adobe Analytics to Customer Journey Analytics Adobe Experience League",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZTJuenFhXzQtYUtHakxSYmF6Vl8yUUZ1dERJWVBSakV6RFp0X2NuTEpxbUFIbFNNXzNEV01YTkVFWGxmb0FzdFd2S211RFpic255ZzJKQ1pKOEJ5S20xSDg4TXI2amx5ODNSRG5MZGtqUGd6TGVFUjZIdlpNLW9oZG5MZFFaTUpWc2ZJZVd6dXRRU2V0NWVBLXlwT3pnS204ZWRKMnhSN0picUhVWFIwRnd0ZjlVUFNoVzktTDVOLVl1NXM?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-23T08:00:00+00:00",
+      "source": "Adobe Experience League",
+      "watch": "Adobe Analytics",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Adobe Analytics · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "adobe analytics"
+        ],
+        "Convergence": [
+          "customer journey"
+        ]
+      },
+      "categories": [
+        "Web Analytics",
+        "Convergence"
+      ],
+      "score": 4
+    },
+    {
       "title": "Measure SEO and AI visibility together by topic: New in Semrush - Semrush",
       "summary": "Measure SEO and AI visibility together by topic: New in Semrush Semrush",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sQzdhQ29aVVppYWtaNnNYU09EM3R4Skl5S1oydXByZWVGc1NhMlFIYklqclVnNzR6S09HS1d3RHFNcmZOYV9rOVJ0V1FfRmJyaUhyTEZZcVh5ZWttWnNvcXJqYkZQSmFkVnRwaWprSEw0dw?oc=5",
@@ -1617,61 +1760,6 @@
         "Web Analytics"
       ],
       "score": 3
-    },
-    {
-      "title": "The Figma agent is now available in FigJam and Slides - Figma",
-      "summary": "The Figma agent is now available in FigJam and Slides Figma",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EMjBIbVRaalowcjZBV0huejAxVlZ5dWZZUzBjSzhyelRUSEVSbTJZYWd5MFV5Rk1ZTGF6cnFPU05UQmJLVU80d2NKdmdxTklsS2o3M0RmWEZ6N09PbHZFaVFHbGlSbmQ3alZYdjd3Y1NYV3FybFhKMm15UFU?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-11-23T08:00:00+00:00",
-      "source": "Figma",
-      "watch": "Figma",
-      "source_type": "official-watch",
-      "lane": "UX / UI",
-      "query": "Figma · source surveillée",
-      "lane_matches": {
-        "UX / UI": [
-          "figma"
-        ]
-      },
-      "categories": [
-        "UX / UI"
-      ],
-      "score": 3
-    },
-    {
-      "title": "L'Oréal et Converteo : l'IA pour automatiser la classification des campagnes - Converteo",
-      "summary": "L'Oréal et Converteo : l'IA pour automatiser la classification des campagnes Converteo",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa0h3MW9sa19OenM3YWY3NFFsTFJLb1ltV0g0b3o5Q1BxR2ZHREFCdGpzTlJxMzJLM3pUVHY5X2trdk5nY2dzUEJJbUdKT201T1lwUXAyMUVYejFFeWdkVGw4Zm05T252azFoQWFEWnVraXU2WnRaYzBKSTJ6REdxaHpRREs0eGN6LUdybklGbkFkRUhiSElv?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-11-23T08:00:00+00:00",
-      "source": "Converteo",
-      "watch": "Converteo",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Converteo · source surveillée",
-      "lane_matches": {},
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 2
-    },
-    {
-      "title": "Commerce agentique - Baromètre Black Friday 2026 : la place de l’IA dans le parcours d’achat - Converteo",
-      "summary": "Commerce agentique - Baromètre Black Friday 2026 : la place de l’IA dans le parcours d’achat Converteo",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8yTTgxRklsX21hOFZmTExMeHV1enpWb0VHRDNabzZBcVVYNUhfVExaY3I1WUxXbFdYYVZrcUNES0RPNElsX3NCMEVqVTJkaXZOZUl0ejQ1RlBZb05CRjAycWc5ZlUwLS00akFMYTIwLURiaHllSjYwcnFrWWpUZw?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-11-23T08:00:00+00:00",
-      "source": "Converteo",
-      "watch": "Converteo",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Converteo · source surveillée",
-      "lane_matches": {},
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 2
     },
     {
       "title": "My GA4 Google tag script returns HTTP 404 for an active Measurement ID. - Google Help",
@@ -1950,23 +2038,6 @@
       "score": 2
     },
     {
-      "title": "Author Iris Lješnjanin - Smashing Magazine",
-      "summary": "Author Iris Lješnjanin Smashing Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UN1JGbjlKdkNuOG1LVzFHWGxEZzhMSUFndl9RbnVfV2tnSHNOc0pVQ1dtTDVPZ1BkTER3dkp1UnVkVEVMekZWVlBNWlU2XzAzLVBVUFd5WGNuQVRpY2lkNmdhN1otVm8?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-11-17T08:00:00+00:00",
-      "source": "Smashing Magazine",
-      "watch": "Smashing Magazine",
-      "source_type": "official-watch",
-      "lane": "UX / UI",
-      "query": "Smashing Magazine · source surveillée",
-      "lane_matches": {},
-      "categories": [
-        "UX / UI"
-      ],
-      "score": 2
-    },
-    {
       "title": "GrowthBook · v5.2.1",
       "summary": "## Security Patch Release 5.2.1 is a patch release on top of 5.2.0 with security fixes and bug fixes. We recommend all self-hosted users update. ### Security fixes - **Docker image:** zlib 1.4 for CVE-2026-85091 (#7732) - **Dependencies:** zod 4.6 for GHSA-mrhx-c7xc-m3w5, plus next, mongoose, fast-xml-parser, fflate, glob, ddtrace and others bumped to address known vulnerabilities (#7705, #7580, #7704) - **Input handling:** no more super-linear regex backtracking in trailing slash and semicolon checks (#7636) ### Bug fixes - **Experiments:** unlinked experiments can edit traffic and variations again from Make Changes; fixes for funnel in-progress detection, CUPED with low pre-exposure variance, bandit results, and incremental refresh on proportion metrics (#7677, #7670, #7639, #7701, #7610, #7537) - **Performance:** faster `GET /api/v1/experiments` paging; improved idle worker recycling (#7467, #7562) - **UI:** various fixes to results views, popovers, settings and layout (#7574, #7611",
       "url": "https://github.com/growthbook/growthbook/releases/tag/v5.2.1",
@@ -2153,6 +2224,23 @@
       "score": 3
     },
     {
+      "title": "Catalogs | Analytics - Piano.io",
+      "summary": "Catalogs | Analytics Piano.io",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jaWlYcXdrUEtReGdSMlYxdlJYbU1UWWE4dXZ2M2I2dzZQVXpZNDJXcE12RmtQYVh4Ym1FMDY1alBVb2Y5N1JKeVFoc1RKeElqNHJvdDdB?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-12T08:00:00+00:00",
+      "source": "Piano.io",
+      "watch": "Piano Analytics",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Piano Analytics · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 2
+    },
+    {
       "title": "Moving to a CDN without overwhelming your origin (or blocking Googlebot) | Google Search Central Blog - Google for Developers",
       "summary": "Moving to a CDN without overwhelming your origin (or blocking Googlebot) | Google Search Central Blog Google for Developers",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fQ1B3bFBScDFZa1NVT3ZTdWlqa29EaHlWX0NwemtjZU5Nc2xDRGNSM1U1WTdhVXAwd3B0SFhDc21VaktNcDdYbDhaekIzTGh2NDRmZkNOeUhwRGwwaC1FWlFlTXo3TmVFNHBNLTU4RQ?oc=5",
@@ -2230,27 +2318,6 @@
       "score": 2
     },
     {
-      "title": "How I use Wave to find Amplitude's next product improvement - Amplitude",
-      "summary": "How I use Wave to find Amplitude's next product improvement Amplitude",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VNFk2MTFqYXZ4MC1Id3RFcW5ZQUFWQWNfSU5ZclRoUkNEMGNmX0swN1lRbmNBdC00TldEbWM3Tl9wVEkzbUw0X1d6WVFwQnowSjlPQk5ZN1FMU3UyckFxaXVB?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-11-09T08:00:00+00:00",
-      "source": "Amplitude",
-      "watch": "Amplitude",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Amplitude · source surveillée",
-      "lane_matches": {
-        "Web Analytics": [
-          "amplitude"
-        ]
-      },
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 3
-    },
-    {
       "title": "Technical documentation updates for Adobe Analytics - Adobe Experience League",
       "summary": "Technical documentation updates for Adobe Analytics Adobe Experience League",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkViSEpiUFNfanVFdzdQU1NmRHoyWU9rb1ZiQjlnVUpZbGQ3YTZFSElUQTBBYnpvWGl1Y0toOTREdDRNTmY4M3dLenoxNHcwYTF1UHF2dGhhSUlyYXhjQ0pEdy0xYjRMRndmMUdacllVV1NYR1BLY3NWMXl0VVl1TXhGbWQ?oc=5",
@@ -2293,6 +2360,27 @@
       "score": 3
     },
     {
+      "title": "6 easy ways to use the Figma agent right now - Figma",
+      "summary": "6 easy ways to use the Figma agent right now Figma",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00bWpCdnNEZDFlUC12bmt1QnBndHpEN3FfNFRSY0RnTU5PaFAwZk1laWt0YUxrQXdqYVcyZmx1Mm1uX01vT1h2VUkzXzVJOXRkQ3dHT3Jva1JONWdyUkNMQjJHU2lBdmR4aXFCXzg4UU5wRUpaa3NzR1ZhWkI?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-09T08:00:00+00:00",
+      "source": "Figma",
+      "watch": "Figma",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "Figma · source surveillée",
+      "lane_matches": {
+        "UX / UI": [
+          "figma"
+        ]
+      },
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 3
+    },
+    {
       "title": "The future of SEO: Where search is heading in 2027 - Semrush",
       "summary": "The future of SEO: Where search is heading in 2027 Semrush",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRdzVHMnVWNEFlUy1jUlhmV0xndXF3TVJBREVSbllxdzNxNkxCeEtkWUNkU1ExSl8za1RyRmplbWl4cnhsWC1SY2hKR0s5UDNEUWhTYlZ3?oc=5",
@@ -2308,28 +2396,6 @@
         "Web Analytics"
       ],
       "score": 2
-    },
-    {
-      "title": "GA4 stopped reporting website traffic in June 2026 despite successful tracking requests - Google Help",
-      "summary": "GA4 stopped reporting website traffic in June 2026 despite successful tracking requests Google Help",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUTFRN25tOTNjS243SEFtLWR4Sk1XcThjYVp5SWlORGNNalZwbGVmczQ5a3B3dWdaYlB3amtoMTYta0ZreFd2bkVFUXhxQ1pFYWdFUXlsZFU4dlRNZHJsQncwMU15cWt5eHJqbTloaG5abGd0MDFRU1lpOWlHd3dkOGphMnlIUEplZHhTMVFHSDdVaXFtN2VhYmZod0J1YUVDeXc0Rkpub0U0cHlqUXNEdmxObktFU1RjbDI4ZTVaeDZtYXBQMHZ6RnVGektpR0dLOFBJa0o5dS1BNHB0UzFvUA?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-11-08T08:00:00+00:00",
-      "source": "Google Help",
-      "watch": "Google Analytics Help",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Google Analytics Help · source surveillée",
-      "lane_matches": {
-        "Web Analytics": [
-          "ga4",
-          "tracking"
-        ]
-      },
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 3
     },
     {
       "title": "Usability 101: Introduction to Usability - Nielsen Norman Group",
@@ -2353,25 +2419,38 @@
       "score": 3
     },
     {
-      "title": "How to successfully conduct an OKR workshop in Product Design - ux-republic",
-      "summary": "How to successfully conduct an OKR workshop in Product Design ux-republic",
+      "title": "SLOT MAXWIN JACKPOT | Server Thailand Cuan Stabil - ux-republic",
+      "summary": "SLOT MAXWIN JACKPOT | Server Thailand Cuan Stabil ux-republic",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSDNxc21iclpQRWVSdFNmcFEtUW1DNkFwdHVyaE5mTnh3UDd1ZEV4dW05ZzBYRVVkczhVdnpSMUVWMWRQZGtreHkyVWdZR013N29ZTWxSdFRMUHJPWUtRUV95TUhKaVpEQUhsRHE5STFONUx0WmlNNFVyVkRIN0FzMEFNemp5MjdHUkwtb3JjMFFHOG8?oc=5",
       "domain": "news.google.com",
-      "published_at": "2026-11-05T08:00:00+00:00",
+      "published_at": "2026-11-05T20:33:48+00:00",
       "source": "ux-republic",
       "watch": "UX-Republic",
       "source_type": "official-watch",
       "lane": "UX / UI",
       "query": "UX-Republic · source surveillée",
-      "lane_matches": {
-        "UX / UI": [
-          "product design"
-        ]
-      },
+      "lane_matches": {},
       "categories": [
         "UX / UI"
       ],
-      "score": 3
+      "score": 2
+    },
+    {
+      "title": "TOTO TOGEL 4D » No.1 Anti Rungkad Bonus Harian RTP Tertinggi - ux-republic",
+      "summary": "TOTO TOGEL 4D » No.1 Anti Rungkad Bonus Harian RTP Tertinggi ux-republic",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVU43Nm0zbWVhZDVYU1luczZYUjBGaFFkWml5WHY1cFlyOWxRa0owemo0OHh0OEFFekl1cTdhOWluTTEzc0c5LThDV2pOd3VqMU9HUU0xYzRBQmNZV0t2VTNQeHpHTlBxTlZIcHVRb1YtbVNDUG4xR0I3OVotVHVjbURleUljcHFGTjFRNkk0SQ?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-05T16:40:40+00:00",
+      "source": "ux-republic",
+      "watch": "UX-Republic",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "UX-Republic · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 2
     },
     {
       "title": "Mode d’emploi pour réussir son atelier OKR en Product Design - ux-republic",
@@ -2436,6 +2515,23 @@
         "Web Analytics"
       ],
       "score": 3
+    },
+    {
+      "title": "SITUS TOTO TOGEL RESMI ➤ Cara Mulai Terbukti Bayar Modal 10K - ux-republic",
+      "summary": "SITUS TOTO TOGEL RESMI ➤ Cara Mulai Terbukti Bayar Modal 10K ux-republic",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb0NlQmwxRDJQVjJHVnVwTlQwc0J6ZGFwamYtakwwMnpjNWtBVXZjbE5qeGJHemVkTU9sQy1UbDZoTUtSdHNrS0xXdklSQ3YyM3NTd1E3eTR4VGIteTVjMkM3WjBVS3Z1N3RfRE5vVlVKek1rdl9PdlBUTkszYktVUHRvanBIZng5QWlZTlhjZ2hGVU4wNm4tVGEwME9Taml3ZFN6dk95STBLdlZ3SUVUazNfaEhpLXItU3N4Z0hEUUNxS1Z6RTB1TF9rcGUweHFMVWx6SzdtbllaUGRPYWFTSg?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-11-03T15:36:16+00:00",
+      "source": "ux-republic",
+      "watch": "UX-Republic",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "UX-Republic · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 2
     },
     {
       "title": "ChatGPT Sites analytics: What it tracks and when you need more - Matomo",
@@ -2543,6 +2639,28 @@
       },
       "categories": [
         "UX / UI"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Expert FAQs: 6 experimentation leaders share their best advice for 2027 - Kameleoon",
+      "summary": "Expert FAQs: 6 experimentation leaders share their best advice for 2027 Kameleoon",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWFaVXFFNnVFOXZWWS1kdGIwVE1tcWpRNzFzUndtTWg1cUo1UmI3WFNzVGFLdzdtbm1CWDdBcXBtaWkxUGNQSFdocGgxRGlpd05haFZiSHFPY3MtUnl1cjdtVlp4cWo2X0VZb1NBcVFlSHAxVk9uTW5YSFJUV2EtUjdiVXp0WXFVV1kySjRJRWhPOFZx?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-30T07:00:00+00:00",
+      "source": "Kameleoon",
+      "watch": "Kameleoon",
+      "source_type": "official-watch",
+      "lane": "Convergence",
+      "query": "Kameleoon · source surveillée",
+      "lane_matches": {
+        "Convergence": [
+          "experimentation",
+          "kameleoon"
+        ]
+      },
+      "categories": [
+        "Convergence"
       ],
       "score": 3
     },
@@ -2753,11 +2871,45 @@
       "score": 3
     },
     {
+      "title": "Introduction to A/V Insights - Piano.io",
+      "summary": "Introduction to A/V Insights Piano.io",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92U1UtQ21YeGlXM1NqOFVJb3ptWWh2cEx2bHJSREp1cm5JTXVaZFoxYldINjBDWHZ1WnhtS2J3RFhsaXpBY2ltVUdlM3p1dTIwZHMyQmctckM0NFEyaHJzQ2cwVXJyT2xCZnFjUXptbHE?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-27T07:00:00+00:00",
+      "source": "Piano.io",
+      "watch": "Piano Analytics",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Piano Analytics · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 2
+    },
+    {
       "title": "Transparency & content moderation - OpenAI",
       "summary": "Transparency & content moderation OpenAI",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MZG10d0d5Mkt1SVVNN05oVkJIWmpfUENCamgwRnBTZnI5ekhwY2R4OHUzUDdranVuTEZhcUtQbF9zZ0FiYTFKRnloYl9NaHduTjBpazB3N3JZVF9lMW9adnRkbHJadw?oc=5",
       "domain": "news.google.com",
       "published_at": "2026-10-27T07:00:00+00:00",
+      "source": "OpenAI",
+      "watch": "OpenAI Search",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "OpenAI Search · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 2
+    },
+    {
+      "title": "Securing our frontier model training environment - OpenAI",
+      "summary": "Securing our frontier model training environment OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EQVY3Q0FYVVg3MU1JeDdHREJsV1RqbTFIdG03VWN2NWhGdFNwczlRdkV5ME9FOWRnWmdxMHZFYXJTc0haNXg0RnRzSVhSMzhqVHNfVVZKWWNMNWQ1RDZkVFhpRWVCcVVzYWFlQ1k1b29USEIyVFRGTDlZbk9hUkU?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-23T07:00:00+00:00",
       "source": "OpenAI",
       "watch": "OpenAI Search",
       "source_type": "official-watch",
@@ -2780,6 +2932,23 @@
       "source_type": "official-watch",
       "lane": "UX / UI",
       "query": "Nielsen Norman Group · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "UX / UI"
+      ],
+      "score": 2
+    },
+    {
+      "title": "Smashing Newsletter: Issue #582 - Smashing Magazine",
+      "summary": "Smashing Newsletter: Issue #582 Smashing Magazine",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQUlKUnVocmFLQ1otdUFDZFB4aUVFeHN6dzNpLXYwZGkzclhHYUxJZE1jV1hiRm1QMmlFTjh4R1d1UG93Rmg0T09fMmc1VjVhWEtaY051cndJdGQ2Ym5ialJ0R1ctT2FFcEpuZ0NGVzRoNFlaWTVLdWlkcG1DY3g1SDNnM1ctYUZuYlVGSndhc3k?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-23T07:00:00+00:00",
+      "source": "Smashing Magazine",
+      "watch": "Smashing Magazine",
+      "source_type": "official-watch",
+      "lane": "UX / UI",
+      "query": "Smashing Magazine · source surveillée",
       "lane_matches": {},
       "categories": [
         "UX / UI"
@@ -2888,6 +3057,40 @@
         "Convergence"
       ],
       "score": 3
+    },
+    {
+      "title": "Why is ChatGPT not accurately detected as a source? | Analytics - Piano.io",
+      "summary": "Why is ChatGPT not accurately detected as a source? | Analytics Piano.io",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS2pranJnb3dpX1plcVpmNHRvZTIzQ0Y5dXlySlBKQmpuV3FRVGpkb0NrUnRNS1hnWC1ZMmNNT3J0YXYya1YwcjF2LU1uTC1UMy1taFp5NWhDcnkyLUZTNGt6VElOVmxrLXl6LUxla2pONjVBenY2aWN2c3hZRWdJX0todWxWNXM3U01yYXNR?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-21T07:00:00+00:00",
+      "source": "Piano.io",
+      "watch": "Piano Analytics",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Piano Analytics · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 2
+    },
+    {
+      "title": "Marketing Mix Modeling : prouver le ROI de vos budgets média - Converteo",
+      "summary": "Marketing Mix Modeling : prouver le ROI de vos budgets média Converteo",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5reFFqS0hPYzZBNnQyT3NHMklWWXM5WTRKY0U1TkFPczJRWHFLdzR2emVVcjJwMVhRVGIzNXUtLTFOY09QbVB3VFJaWTlTQTBGWkZHZE00VkhOTlRtZElJMlZhcFQ5SjZzNTRaczBJeXFuTnFmQ2JpYmU1eUk?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-21T07:00:00+00:00",
+      "source": "Converteo",
+      "watch": "Converteo",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Converteo · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 2
     },
     {
       "title": "Dark Patterns in UX: The Hidden Cost to Ecommerce Conversion (and the Deceptive Practices to Avoid) - Baymard",
@@ -2999,27 +3202,6 @@
       "score": 3
     },
     {
-      "title": "Historique des modifications - air360.io",
-      "summary": "Historique des modifications air360.io",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44MzQ5a2lsYzg4YURDY3R4cHF0Zkhxa0I0SmdEcV9VVFVBM2xGbHM3dmhINDk5ZmpHZFFyZndVMUdlSjR1NTdiLTFQVQ?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-10-15T07:00:00+00:00",
-      "source": "air360.io",
-      "watch": "Air360",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Air360 · source surveillée",
-      "lane_matches": {
-        "Web Analytics": [
-          "air360"
-        ]
-      },
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 3
-    },
-    {
       "title": "FigCraft vs Figma: AI and Rust revolutionize UX/UI design - ux-republic",
       "summary": "FigCraft vs Figma: AI and Rust revolutionize UX/UI design ux-republic",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CaTFPS09GbFNpc1VWNjBqVE5hUHBvRmxhQWxqeXpsVGs1UHJ4bWRRNklGQkJQSWdpVWo4NE9qTDFMQ3lJd0hIbk9oWk5QYmlmTU9TSnhlRF9xdzhUUzNCN3VPc1c2N3pTbFJLTG41dGdrQVpZ?oc=5",
@@ -3105,6 +3287,23 @@
       "score": 3
     },
     {
+      "title": "How do I measure traffic from Google My Business? - Piano.io",
+      "summary": "How do I measure traffic from Google My Business? Piano.io",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbEVXRUlIRkFHQjlxc0lTTlF6cHR1aks1dHNUZEw3cThjbS0tbmdVQTE4M0wxWE1EeFFEYkRJQjJmTzRERnQ2UWlObml2bFRSM2l1UXFKZURfUmNKUGUySTZFdFNvT09QbzFYUWVuWEd5SXVqM2s5TnFTa3NkM0ZESFEwM3hLS1pRamR6Z2VR?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-15T07:00:00+00:00",
+      "source": "Piano.io",
+      "watch": "Piano Analytics",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Piano Analytics · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 2
+    },
+    {
       "title": "UX Audit Checklist & Template Framework for Designers - Baymard",
       "summary": "UX Audit Checklist & Template Framework for Designers Baymard",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KQm04Y0JOX1hXYWdkelpicWhRUnNjTUtpWFVJVzhhNGFrODJYaU4xY0h0d2R4Vl8yU3NhYmRQYW5IdldKV0Zma0RaSExSN0lCMDVOWHFjRzJmbk9UdTh6WWZB?oc=5",
@@ -3164,27 +3363,6 @@
       "score": 3
     },
     {
-      "title": "Create, ship, and manage data-backed websites with Payload in Figma - Figma",
-      "summary": "Create, ship, and manage data-backed websites with Payload in Figma Figma",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wdDhhalBick95ZTZ6cWVlN0VOOG1mQWVyN2Fvc0QtSF9rUVlMQ1poX01KWnAtUEU5dHp5XzlMTjFYbDQtdkc4WWxMVW1WbzdEOEhWekRuYzFjVThzUWVxS0lMeXlpRlJNWEE?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-10-14T07:00:00+00:00",
-      "source": "Figma",
-      "watch": "Figma",
-      "source_type": "official-watch",
-      "lane": "UX / UI",
-      "query": "Figma · source surveillée",
-      "lane_matches": {
-        "UX / UI": [
-          "figma"
-        ]
-      },
-      "categories": [
-        "UX / UI"
-      ],
-      "score": 3
-    },
-    {
       "title": "Figma deepens investment in India with largest international Config yet - Figma",
       "summary": "Figma deepens investment in India with largest international Config yet Figma",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VZ2FtSUlHX0dHQnhUSjF5d0FsZjhSWHg4WktqdmJZZ2JZLWgzakh6a1BWcjBwNkI0bFk2Tk9BcURNMDlMTFhGU25PeF9ZOXhjeGlrcWE3VVY2QkxBaXF2QWtVWnRTT3d3YVFZUVpR?oc=5",
@@ -3230,7 +3408,7 @@
     {
       "title": "Conversions | Analytics - Piano.io",
       "summary": "Conversions | Analytics Piano.io",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wWVY2MnRISkwwcGFYajJvbzYyeWxEMEM0UWVOZ3dkZ1RfU2xhVXNIRmNJSGs0QTJENWpnZTRUcXljQ0R0VmQ2b0lGVFR6cWJWNk9lbWpQMS1FUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjUHBLWFNHcHlDTnZuRUFvMGVSbVBWUUVlUEFFb3l3UmdoTDZrNXczeEZaTGtGQnNvdU5qR29WZUxrcWxIcDdjWnRGTmpQdXVkYVFBd0E2QXcxUQ?oc=5",
       "domain": "news.google.com",
       "published_at": "2026-10-13T07:00:00+00:00",
       "source": "Piano.io",
@@ -3511,6 +3689,27 @@
       "score": 3
     },
     {
+      "title": "Integrating With Google Analytics 4 - Piano.io",
+      "summary": "Integrating With Google Analytics 4 Piano.io",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hdWhyX2ZLOEpFQ3VkT2hib3QwaXRQSG1MUUxMODlPcnNra3hWWHRhYzkzRTVEbjFYY2tEdWIzZHVkTHlCbkF2V2tlSFpBQkJLcU9JUEt3bGhuVVJnOFRnbkx3LUJ4ejVOQUlHc2ZhVVBMejUyanRGbXJKdkNIcGs?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-10-08T07:00:00+00:00",
+      "source": "Piano.io",
+      "watch": "Piano Analytics",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Piano Analytics · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "google analytics"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 3
+    },
+    {
       "title": "Google Tag Manager Video Tracking: Youtube and Other Video Players - Analytics Mania",
       "summary": "Google Tag Manager Video Tracking: Youtube and Other Video Players Analytics Mania",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FbjFXc3EtdkVZRlU0LU9qbE1ia04xUFdhTTBlQ3lwSU5uWFcyU2VHZ055UkVBRW1hRnlnUHA5R3Z4RzdHR0lIcXhCNW1WX1NiclBmQUU2bURMZ0ZzVmNIVnBDMVBtamZDTWg5YVFrVzk2Q1I2YmFlZGNB?oc=5",
@@ -3532,8 +3731,8 @@
       "score": 3
     },
     {
-      "title": "Configure cookie and local storage consent - Experimentation Strategy docs - Optimizely",
-      "summary": "Configure cookie and local storage consent - Experimentation Strategy docs Optimizely",
+      "title": "Configure cookie and local storage consent - Optimizely",
+      "summary": "Configure cookie and local storage consent Optimizely",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR21hZ2lhMk5XZnppc2pYdGh1NjVhOXhmenRmV0l6QmVHWXNrMDFodEtCanYtT0J4Q1c3bGxiQUdaYWgxOVdNWDR2WXhaS3hWNmxSRk9lbGFmSC1sNHpyWF9fXzltZElZWDZxcmcwbm8xdEU2UVp2aUVfN2xrX1ZmNHdnQ19CX3RXWWw4RFNoQk90bjlyRVJmellFZmpGRGQ3SWc?oc=5",
       "domain": "news.google.com",
       "published_at": "2026-10-07T02:54:33+00:00",
@@ -3544,7 +3743,6 @@
       "query": "Optimizely · source surveillée",
       "lane_matches": {
         "Convergence": [
-          "experimentation",
           "optimizely"
         ]
       },
@@ -3554,8 +3752,8 @@
       "score": 3
     },
     {
-      "title": "DXP and SEO - Optimizely",
-      "summary": "DXP and SEO Optimizely",
+      "title": "DXP and SEO - DXP (CMS 12 + COM 14) - Optimizely",
+      "summary": "DXP and SEO - DXP (CMS 12 + COM 14) Optimizely",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ldmZ1YU1HQWN4NWNoT181Zk9ObGZKMDFIdjdPQ3FwalNFRVkwcWY4SzZWR2dnTkZFM1JoN1Mzall0UGh1MDBBUDlpZXZPVTluZXhFV0trbmZTektJZUhlb3NwbnRBUQ?oc=5",
       "domain": "news.google.com",
       "published_at": "2026-10-07T02:10:34+00:00",
@@ -4202,6 +4400,23 @@
       "score": 3
     },
     {
+      "title": "5 cas d'usage IA équipe produit : de la veille à la delivery - Converteo",
+      "summary": "5 cas d'usage IA équipe produit : de la veille à la delivery Converteo",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zVkY0NzlocnNKWWNHdEJGblhLSFZnN0ZIcEg5QmpDbmVJeEVPcHl5NWNYMll2c2Q2SnB3amlqN2l0ZG0yenN4YjFVWnliZ0gtVjRJMVY5V2NlUFZ4VEdpbER2VEFlUQ?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2026-09-28T07:00:00+00:00",
+      "source": "Converteo",
+      "watch": "Converteo",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Converteo · source surveillée",
+      "lane_matches": {},
+      "categories": [
+        "Web Analytics"
+      ],
+      "score": 2
+    },
+    {
       "title": "Transfer UTM Parameters From One Page To Another with Google Tag Manager - Analytics Mania",
       "summary": "Transfer UTM Parameters From One Page To Another with Google Tag Manager Analytics Mania",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRlQ2OHFGNHJKNDZ3c3QzT0M0Ymg1N0ZneUlaZFpEMndSenNKUHVSNDV3Y2d4akNROHZNNV94VVdVY21laFBjdGxCcHM0YkR1YVZBWFVqQTZlYXgzdXkwQ3dnSHlNOXdqbDVuSTAxeE5KY0lFd3pjSU1QMEhfSTR6amFmQW03UQ?oc=5",
@@ -4217,69 +4432,6 @@
         "Web Analytics"
       ],
       "score": 2
-    },
-    {
-      "title": "GA4 receives hits but shows no data - Google Help",
-      "summary": "GA4 receives hits but shows no data Google Help",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT0p3WUJleTU3cWNULTNFRVd6eUZkcmg3dmZsLVlSdTdjZXRQMlNGMEdxR2VZZTBYXzJnRWVRbVZCMWxCY3kySTRMb0lMOXRiVC1xM0JhSWdraWJsZ3Vnc09aenpSN2k3R2Q0cFhQa0YzVEI1Z0tRODg3Q0Y3a2hNd2tELVE1LS1ESjBIaXYwb181YjRXUHpJLUtMdw?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-09-25T07:00:00+00:00",
-      "source": "Google Help",
-      "watch": "Google Analytics Help",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Google Analytics Help · source surveillée",
-      "lane_matches": {
-        "Web Analytics": [
-          "ga4"
-        ]
-      },
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 3
-    },
-    {
-      "title": "How to Optimize for AI Search: A Guide for You and Your AI Agent - Ahrefs",
-      "summary": "How to Optimize for AI Search: A Guide for You and Your AI Agent Ahrefs",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMNUIyWUUxMW9GME5jRFUzeVMtLTN1Tk93bXh1WFNqcUU1N2o3ZVRmdUxycldNWWFhMDdtNXNVWWhjQTBVX3dvdHlFOTR2N01YQklmc0hGUjltUWU4bjlRbUJjYm0?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-09-25T07:00:00+00:00",
-      "source": "Ahrefs",
-      "watch": "Ahrefs AI Search",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Ahrefs AI Search · source surveillée",
-      "lane_matches": {
-        "Web Analytics": [
-          "ai search"
-        ]
-      },
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 3
-    },
-    {
-      "title": "B2B answer engine optimization: How to show up in AI - Semrush",
-      "summary": "B2B answer engine optimization: How to show up in AI Semrush",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XbHlFaWJLSWdtVmE1Nk15US1YUTdISGtURWJ4aVVJSXVvbTY2X0I0dXdEM0V6dC1PT2EwTEloZnJXU2tSNDRwQmJONG1YdlczaEJqM25oTnhldGJmTHU1NEd4MXVPVktwNG4zQg?oc=5",
-      "domain": "news.google.com",
-      "published_at": "2026-09-25T07:00:00+00:00",
-      "source": "Semrush",
-      "watch": "Semrush AI Search",
-      "source_type": "official-watch",
-      "lane": "Web Analytics",
-      "query": "Semrush AI Search · source surveillée",
-      "lane_matches": {
-        "Web Analytics": [
-          "answer engine optimization"
-        ]
-      },
-      "categories": [
-        "Web Analytics"
-      ],
-      "score": 3
     },
     {
       "title": "What is an analytics agent? How AI agents are changing analytics - Mixpanel",
@@ -4377,6 +4529,27 @@
       },
       "categories": [
         "UX / UI"
+      ],
+      "score": 3
+    },
+    {
+      "title": "Search the blog - Amplitude",
+      "summary": "Search the blog Amplitude",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EbjVzRzkwS3BkOWNrbWszLTFUc1NBSDZnNmhXLWY0VERQQmlkRU5LRE85M0t3QTIwRW5xUEpLT0FiNEtEbXBoaQ?oc=5",
+      "domain": "news.google.com",
+      "published_at": "2018-07-04T18:35:34+00:00",
+      "source": "Amplitude",
+      "watch": "Amplitude",
+      "source_type": "official-watch",
+      "lane": "Web Analytics",
+      "query": "Amplitude · source surveillée",
+      "lane_matches": {
+        "Web Analytics": [
+          "amplitude"
+        ]
+      },
+      "categories": [
+        "Web Analytics"
       ],
       "score": 3
     },

@@ -219,7 +219,7 @@ def evolution_table(lane: str, items: list[dict]) -> pd.DataFrame:
 
 stored,news_origin=snapshot("news.json",{"items":[],"generated_at":None})
 items=[i for i in stored.get("items",[]) if i.get("lane") in LANES]
-history=load_history()
+history,history_origin=snapshot("history.json",[])
 min_score=1
 translate_default=False
 cross_items=[i for i in items if i.get("lane")=="Convergence" or len(set(i.get("categories",[])) & set(LANES))>=2]
@@ -227,15 +227,31 @@ with st.sidebar:
     logo=Path(__file__).resolve().parent/"assets"/"ace_logo.svg"
     st.markdown('<img alt="ACE by Orange Business" style="width:100%;height:auto;max-width:290px;display:block;margin:0 0 16px" src="data:image/svg+xml;base64,'+base64.b64encode(logo.read_bytes()).decode()+'">',unsafe_allow_html=True)
     st.markdown("## RadarV369")
-    st.caption("Veille & Upskilling · V7")
-    page=st.radio("Navigation",["Jobs & Concurrents","Web Analytics","UX / UI","CRO & Convergence","Formations","Évolution métiers","Trends","Sources & mises à jour","À propos du Radar"],label_visibility="collapsed")
+    st.caption("Veille & Upskilling · V8")
+    page=st.radio("Navigation",["Vue d’ensemble","Jobs & Concurrents","Benchmark concurrence","Digest Teams / email","Web Analytics","UX / UI","CRO & Convergence","Formations","Évolution métiers","Trends","Sources & mises à jour","À propos du Radar"],label_visibility="collapsed")
     st.divider()
     if st.button("Actualiser les données",use_container_width=True):
         snapshot.clear()
         st.rerun()
     st.link_button("Collectes automatiques", "https://github.com/Badrben16/analytics-ux-radar/actions")
-    st.caption("V7 · données actualisées au rechargement, cache 5 min.")
-if page=="Jobs & Concurrents":
+    st.caption("V8 · données actualisées au rechargement, cache 5 min.")
+if page=="Vue d’ensemble":
+    from overview import render_overview
+    job_data,job_origin=snapshot("jobs.json",{"jobs":[],"sources":[],"generated_at":None})
+    render_overview(stored,job_data,history,news_origin,job_origin,history_origin)
+elif page=="Benchmark concurrence":
+    from benchmark import render_benchmark
+    job_data,_=snapshot("jobs.json",{"jobs":[],"sources":[],"generated_at":None})
+    render_benchmark(job_data)
+elif page=="Digest Teams / email":
+    from digest import make_digest
+    job_data,_=snapshot("jobs.json",{"jobs":[],"sources":[],"generated_at":None})
+    digest_text=make_digest(stored,job_data)
+    st.title("Digest Teams / email")
+    st.caption("Prévisualisation du briefing. Livraison automatique désactivée par défaut ; configuration via GitHub Actions.")
+    st.download_button("Télécharger le digest",digest_text,file_name="radar369-digest.md",mime="text/markdown")
+    st.markdown(digest_text)
+elif page=="Jobs & Concurrents":
     from jobs_ui import render_jobs
     render_jobs()
 elif page=="À propos du Radar":

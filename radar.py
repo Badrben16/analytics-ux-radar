@@ -11,11 +11,12 @@ from urllib.parse import urlparse
 
 import feedparser
 import requests
+from radar_core import atomic_json
 from dateutil import parser as date_parser
 
 from source_catalog import GITHUB_RELEASE_WATCHES, LANE_TERMS, REDDIT_FEEDS, source_query_urls
 
-DATA_PATH = Path("data/news.json")
+DATA_PATH = Path(__file__).resolve().parent / "data" / "news.json"
 USER_AGENT = "RadarV369/2.1 (+https://github.com/Badrben16/analytics-ux-radar)"
 
 
@@ -304,7 +305,7 @@ def save_news(items: list[dict], path: Path = DATA_PATH) -> None:
         "count": len(items),
         "items": items,
     }
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    atomic_json(path, payload)
 
 
 def load_news(path: Path = DATA_PATH) -> dict:

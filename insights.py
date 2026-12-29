@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import json
+import re
+from radar_core import atomic_json
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -8,7 +10,7 @@ from urllib.parse import quote_plus
 
 from source_catalog import EVOLUTION_TOPICS, LANE_TERMS, SKILL_VOCAB
 
-HISTORY_PATH = Path("data/history.json")
+HISTORY_PATH = Path(__file__).resolve().parent / "data" / "history.json"
 
 WORLD_TREND_BASKETS = {
     "Web Analytics": ["Web Analytics", "Product Analytics", "GA4", "AI Search", "Generative Engine Optimization"],
@@ -28,7 +30,11 @@ def google_trends_compare_url(terms: list[str]) -> str:
 
 
 def _contains(text: str, term: str) -> bool:
-    return term.lower() in text.lower()
+    term = term.lower().strip()
+    if not term: return False
+    if len(term) <= 4:
+        return re.search(r"(?<!\w)" + re.escape(term) + r"(?!\w)", text.lower()) is not None
+    return term in text.lower()
 
 
 def _published_age_days(item: dict) -> int:
@@ -73,7 +79,7 @@ def topic_momentum(items: list[dict], top_n: int = 20, lane: str | None = None) 
         age_days = _published_age_days(item)
         weight = 5 if age_days <= 7 else 4 if age_days <= 30 else 2 if age_days <= 90 else 1
         for term in vocabulary:
-            if term.lower() in text:
+            if _contains(text, term):
                 scores[term] += weight
                 raw[term] += 1
     if not scores:
@@ -136,7 +142,7 @@ def save_history_snapshot(items: list[dict], path: Path = HISTORY_PATH) -> None:
     history = [h for h in history if h.get("date") != today]
     history.append(snapshot)
     history = history[-365:]
-    path.write_text(json.dumps(history, ensure_ascii=False, indent=2), encoding="utf-8")
+    atomic_json(path, history)
 
 
 def load_history(path: Path = HISTORY_PATH) -> list[dict]:

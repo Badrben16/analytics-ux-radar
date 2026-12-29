@@ -1,0 +1,34 @@
+name: Radar 369 weekly digest
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 7 * * 1"
+permissions:
+  contents: read
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Export digest (no delivery)
+        run: python -m scripts.digest
+      - uses: actions/upload-artifact@v4
+        with:
+          name: radar369-digest
+          path: radar369-digest.md
+      - name: Deliver configured digest
+        if: vars.RADAR_DIGEST_ENABLED == 'true'
+        env:
+          RADAR_TEAMS_WEBHOOK: ${{ secrets.RADAR_TEAMS_WEBHOOK }}
+          RADAR_SMTP_HOST: ${{ secrets.RADAR_SMTP_HOST }}
+          RADAR_SMTP_PORT: ${{ vars.RADAR_SMTP_PORT || '587' }}
+          RADAR_SMTP_USER: ${{ secrets.RADAR_SMTP_USER }}
+          RADAR_SMTP_PASSWORD: ${{ secrets.RADAR_SMTP_PASSWORD }}
+          RADAR_SMTP_FROM: ${{ secrets.RADAR_SMTP_FROM }}
+          RADAR_SMTP_TO: ${{ secrets.RADAR_SMTP_TO }}
+        run: python -m scripts.digest --send

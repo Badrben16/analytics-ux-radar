@@ -9,6 +9,7 @@ from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 from jobs_radar import WATCH, SOURCES, ROLES
 from snapshots import snapshot
+from radar_core import decision_metrics
 import html, re
 from learning import recommend_modules
 
@@ -19,6 +20,11 @@ def render_jobs():
     st.caption(origin)
     stamp=data.get("generated_at")
     st.caption("Dernière collecte : "+(datetime.fromisoformat(stamp).astimezone(ZoneInfo("Europe/Paris")).strftime("%d/%m/%Y à %H:%M (Paris)") if stamp else "Pas encore exécutée"))
+    coverage=decision_metrics({},data)
+    verified_ids={j.get("id") for j in coverage["evidence_jobs"]}
+    st.caption(f"{coverage['ats_ok']}/{coverage['ats_total']} entreprises avec collecte réussie · {coverage['verified_jobs']} offres actives vérifiées · {coverage['unverified_jobs']} offres actives au dernier relevé mais non vérifiées.")
+    if coverage["unverified_jobs"]:
+        st.warning("Certaines offres actives au dernier relevé proviennent d’une source en erreur ou d’un snapshot ancien.")
     history_jobs=list(data.get("jobs",[]))
     archive_path=Path(__file__).resolve().parent/"data"/"job_archive.json"
     try:
@@ -36,6 +42,7 @@ def render_jobs():
         lanes=st.multiselect("Métiers",list(ROLES),key="jobs_lanes")
         period=st.selectbox("Période",["Offres actuellement disponibles","30 derniers jours","90 derniers jours","12 derniers mois","Tout l’historique disponible"],key="jobs_period_v7")
         date_basis=st.radio("Date utilisée",["Publication connue","Première observation"],horizontal=True,key="jobs_date_basis") if period not in ("Offres actuellement disponibles","Tout l’historique disponible") else "Publication connue"
+        verified_only=st.checkbox("Offres vérifiées uniquement (collecte OK et moins de 48 h)",value=True,key="jobs_verified_only") if period=="Offres actuellement disponibles" else False
         related=st.checkbox("Inclure les métiers proches (MarTech, CRO, Product, Data) si des compétences concordent",value=True,key="jobs_related")
     days={"30 derniers jours":30,"90 derniers jours":90,"12 derniers mois":365}.get(period)
     search=st.text_input("Rechercher un poste, une entreprise ou une compétence",placeholder="Product Designer, Converteo, Figma…").casefold()
@@ -54,6 +61,7 @@ def render_jobs():
         adjacent=related and any(affinity.get(lane,set())&set(j["skills"]) for lane in lanes)
         if not exact and not adjacent: return False
         if period=="Offres actuellement disponibles" and not j.get("active"): return False
+        if verified_only and j.get("id") not in verified_ids: return False
         if cutoff:
             raw=j.get("published_at") if date_basis=="Publication connue" else j.get("first_seen")
             dt=pd.to_datetime(raw,utc=True,errors="coerce")
@@ -65,7 +73,7 @@ def render_jobs():
         st.caption(f"Les offres sans date de publication ne sont pas incluses ({unknown_dates} dans les entreprises sélectionnées).")
     rows=[j for j in rows if not search or search in " ".join([j["title"],j["company"],j["location"],*j["skills"]]).casefold()]
     rows.sort(key=lambda j:(j.get("published_at") or j["first_seen"]),reverse=True)
-    counts=Counter(s for j in rows for s in j["skills"])
+    counts=Counter(s for j in rows for s in set(j["skills"]))
     c1,c2,c3=st.columns(3)
     c1.metric("Offres observées",len(rows))
     c2.metric("Entreprises",len({j["company"] for j in rows}))
@@ -83,7 +91,9 @@ def render_jobs():
                 skills_df=pd.DataFrame([{"Compétence":s,"Offres":n,"Part":n/len(rows)} for s,n in counts.most_common(15)])
                 bars=alt.Chart(skills_df).mark_bar(color="#FF7900",cornerRadiusEnd=4).encode(y=alt.Y("Compétence:N",sort="-x",title=None),x=alt.X("Offres:Q",title="Nombre d’offres",axis=alt.Axis(tickMinStep=1)),tooltip=["Compétence:N","Offres:Q",alt.Tooltip("Part:Q",format=".0%")]).properties(height=max(160,len(skills_df)*26))
                 st.altair_chart(bars,use_container_width=True)
-            st.caption("Nombre d’offres mentionnant la compétence, selon les filtres. Les métiers proches sont inclus uniquement si une compétence concorde.")
+            st.caption(f"Base : {len(rows)} offres filtrées. Nombre et part des offres mentionnant chaque compétence ; chaque compétence compte au plus une fois par offre.")
+            if counts:
+                st.download_button("Exporter les compétences (CSV)",skills_df.to_csv(index=False).encode("utf-8-sig"),"jobs-competences.csv","text/csv")
         if section in ("Offres & fiches de poste","Compétences recherchées"):
             st.subheader(f"Offres associées · {len(matched)}")
             df=pd.DataFrame([{"Entreprise":j["company"],"Poste":j["title"],"Lieu":j["location"],"Publication":str(j["published_at"] or "Non fournie"),"Compétences":", ".join(j["skills"]),"Lien":j["url"]} for j in matched])

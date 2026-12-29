@@ -4,6 +4,7 @@ from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from collections import Counter
 import requests
+from radar_core import atomic_json
 
 PATH = Path(__file__).resolve().parent / "data" / "jobs.json"
 # Candidate ATS identifiers: status is reported separately for each source.
@@ -103,13 +104,16 @@ def collect(kind, slug):
         links=set(by_id.values())
         if not links: raise ValueError("No job links detected; source requires review")
         for u in sorted(links):
+            parsed=False
             for tag in page(u).select('script[type="application/ld+json"]'):
                 try: obj=json.loads(tag.string or tag.get_text())
                 except ValueError: continue
-                for j in (obj if isinstance(obj,list) else obj.get("@graph",[obj])):
+                for j in (obj if isinstance(obj,list) else obj.get("@graph",[obj]) if isinstance(obj,dict) else []):
                     if j.get("@type")!="JobPosting": continue
+                    parsed=True
                     loc=j.get("jobLocation",{})
                     yield re.search(r"/jobs/(\d+)",u).group(1),j.get("title",""),u,j.get("description"),j.get("datePosted"),plain(loc)
+            if not parsed: raise ValueError("JobPosting missing; collection may be incomplete")
 def load():
     if PATH.exists(): return json.loads(PATH.read_text(encoding="utf-8"))
     return {"jobs":[],"sources":[],"generated_at":None}
@@ -124,8 +128,10 @@ def refresh():
             if match: j={**j,"id":j["company"]+":"+match.group(1)}
         jobs[j["id"]]=j
     status=[]
+    prior_status={r.get("company"):r for r in old.get("sources",[])}
     for company,kind,slug in SOURCES:
         seen=set()
+        staged={}
         try:
             rows=list(collect(kind,slug))
             for ident,title,url,desc,published,loc in rows:
@@ -135,14 +141,14 @@ def refresh():
                 key=f"{company}:{ident}"
                 description=plain(desc)
                 skills=[k for k,p in SKILLS.items() if re.search(p,title+" "+description,re.I)]
-                jobs[key]={"id":key,"company":company,"title":title,"url":url,"location":plain(loc),"published_at":published,"first_seen":jobs.get(key,{}).get("first_seen",now),"last_seen":now,"active":True,"lanes":lanes,"skills":skills,"description_available":bool(description),"description_excerpt":description[:180]}
+                staged[key]={"id":key,"company":company,"title":title,"url":url,"location":plain(loc),"published_at":published,"first_seen":jobs.get(key,{}).get("first_seen",now),"last_seen":now,"active":True,"lanes":lanes,"skills":skills,"description_available":bool(description),"description_excerpt":description[:180]}
                 seen.add(key)
+            jobs.update(staged)
             for j in jobs.values():
                 if j["company"]==company and j["id"] not in seen: j["active"]=False
-            status.append({"company":company,"status":"OK","count":len(seen)})
+            status.append({"company":company,"status":"OK","count":len(seen),"last_success":now})
         except Exception as e:
-            status.append({"company":company,"status":"Erreur / à vérifier","detail":str(e)[:180]})
-    PATH.parent.mkdir(exist_ok=True)
-    PATH.write_text(json.dumps({"generated_at":now,"sources":status,"jobs":list(jobs.values())},ensure_ascii=False,indent=2),encoding="utf-8")
-    if not any(s["status"]=="OK" for s in status): raise RuntimeError("All sources failed")
+            status.append({"company":company,"status":"Erreur / à vérifier","detail":str(e)[:180],"last_success":prior_status.get(company,{}).get("last_success")})
+    if not any(s["status"]=="OK" for s in status): raise RuntimeError("All sources failed; last good snapshot preserved")
+    atomic_json(PATH,{"generated_at":now,"sources":status,"jobs":list(jobs.values())})
 if __name__=="__main__": refresh()
